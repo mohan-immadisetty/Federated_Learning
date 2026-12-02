@@ -1,0 +1,189 @@
+{
+  "ragged": {
+    "val_errors": 38,
+    "val_error_families": 2,
+    "families": [
+      {
+        "dup_group": "g14889",
+        "n_val_images": 36,
+        "mean_cos_ragged": 0.6190000176429749,
+        "mean_cos_sethy_blb": 0.6399999856948853
+      },
+      {
+        "dup_group": "g14899",
+        "n_val_images": 2,
+        "mean_cos_ragged": 0.8539999723434448,
+        "mean_cos_sethy_blb": 0.9150000214576721
+      }
+    ],
+    "sethy_blb_val_families": 9,
+    "sethy_blb_val_families_fully_correct": 7,
+    "ragged_train_n": 70,
+    "ragged_train_sources": {
+      "philippines": 70
+    },
+    "ragged_train_max_cos_any_sethy_max": 0.8995908498764038
+  },
+  "medium_flags": 140,
+  "medium_top_pairs": [
+    {
+      "source": "sethy",
+      "canonical_label": "bacterial_leaf_blight",
+      "neighbour_label": "sheath_rot",
+      "n": 43,
+      "max_cos": 0.992
+    },
+    {
+      "source": "philippines",
+      "canonical_label": "sheath_rot",
+      "neighbour_label": "bacterial_leaf_blight",
+      "n": 13,
+      "max_cos": 0.992
+    },
+    {
+      "source": "paddy_doctor",
+      "canonical_label": "healthy",
+      "neighbour_label": "hispa",
+      "n": 11,
+      "max_cos": 0.993
+    },
+    {
+      "source": "paddy_doctor",
+      "canonical_label": "hispa",
+      "neighbour_label": "healthy",
+      "n": 7,
+      "max_cos": 0.989
+    },
+    {
+      "source": "paddy_doctor",
+      "canonical_label": "downy_mildew",
+      "neighbour_label": "blast",
+      "n": 7,
+      "max_cos": 0.99
+    },
+    {
+      "source": "paddy_doctor",
+      "canonical_label": "tungro",
+      "neighbour_label": "downy_mildew",
+      "n": 5,
+      "max_cos": 0.995
+    },
+    {
+      "source": "paddy_doctor",
+      "canonical_label": "downy_mildew",
+      "neighbour_label": "brown_spot",
+      "n": 4,
+      "max_cos": 0.989
+    },
+    {
+      "source": "paddy_doctor",
+      "canonical_label": "tungro",
+      "neighbour_label": "blast",
+      "n": 4,
+      "max_cos": 0.985
+    },
+    {
+      "source": "paddy_doctor",
+      "canonical_label": "downy_mildew",
+      "neighbour_label": "tungro",
+      "n": 4,
+      "max_cos": 0.995
+    },
+    {
+      "source": "paddy_doctor",
+      "canonical_label": "brown_spot",
+      "neighbour_label": "downy_mildew",
+      "n": 4,
+      "max_cos": 0.989
+    },
+    {
+      "source": "paddy_doctor",
+      "canonical_label": "blast",
+      "neighbour_label": "downy_mildew",
+      "n": 4,
+      "max_cos": 0.988
+    },
+    {
+      "source": "paddy_doctor",
+      "canonical_label": "blast",
+      "neighbour_label": "hispa",
+      "n": 3,
+      "max_cos": 0.986
+    }
+  ],
+  "low_flags": 322,
+  "low_top_pairs": [
+    {
+      "source": "sethy",
+      "canonical_label": "blast",
+      "nb": "brown_spot",
+      "n": 31
+    },
+    {
+      "source": "sethy",
+      "canonical_label": "brown_spot",
+      "nb": "bacterial_leaf_blight",
+      "n": 29
+    },
+    {
+      "source": "philippines",
+      "canonical_label": "sheath_rot",
+      "nb": "bacterial_leaf_blight",
+      "n": 23
+    },
+    {
+      "source": "sethy",
+      "canonical_label": "blast",
+      "nb": "bacterial_leaf_blight",
+      "n": 21
+    },
+    {
+      "source": "sethy",
+      "canonical_label": "bacterial_leaf_blight",
+      "nb": "blast",
+      "n": 18
+    },
+    {
+      "source": "paddy_doctor",
+      "canonical_label": "hispa",
+      "nb": "healthy",
+      "n": 12
+    },
+    {
+      "source": "sethy",
+      "canonical_label": "brown_spot",
+      "nb": "blast",
+      "n": 11
+    },
+    {
+      "source": "paddy_doctor",
+      "canonical_label": "bacterial_panicle_blight",
+      "nb": "dead_heart",
+      "n": 9
+    },
+    {
+      "source": "paddy_doctor",
+      "canonical_label": "downy_mildew",
+      "nb": "blast",
+      "n": 8
+    },
+    {
+      "source": "philippines",
+      "canonical_label": "grassy_stunt_virus",
+      "nb": "bakanae",
+      "n": 6
+    },
+    {
+      "source": "paddy_doctor",
+      "canonical_label": "healthy",
+      "nb": "dead_heart",
+      "n": 6
+    },
+    {
+      "source": "bd_rice8",
+      "canonical_label": "blast",
+      "nb": "brown_spot",
+      "n": 6
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+2026-10-14 10:43:04 | Experiment 20261014_104304 -> D:\rice\outputs\fedavg_masked_local_loss_efficientnetv2_s\experiments\20261014_104304 | session arms ['A_standard_ce', 'B_masked_ce'] | seeds [42]
+2026-10-14 10:43:04 | Environment: {"python": "3.12.5", "platform": "Windows-11-10.0.26300-SP0", "torch": "2.5.1+cu121", "torchvision": "0.20.1+cu121", "numpy": "2.4.6", "pandas": "3.0.6", "sklearn": "1.9.1", "pillow": "12.3.0", "cuda": "12.1", "device": "cuda", "amp": true, "gpu": "NVIDIA GeForce RTX 2050", "gpu_mem_total_gib": 4.0, "gpu_mem_free_gib_at_start": 3.23, "selftest_train_img_s": 58.4, "gpu_status_at_start": "1747 MHz, 27.81 W, 55"}
+2026-10-14 10:43:41 | Label space: 19 classes; mapping sha256 da892aa21209; manifest sha256 65bf37f2a790
+2026-10-14 10:43:48 | leakage_policy=report: 444 val/test images excluded from evaluation (both arms)
+2026-10-14 10:43:51 | Config: {"algorithm": "FedAvg", "aggregation_weighting": "number of local training images", "participation_fraction": 1.0, "img_size": 256, "batch_size": 8, "min_batch_size": 2, "max_oom_retries": 2, "rounds": 20, "max_rounds": 30, "warmup_rounds": 1, "warmup_local_epochs": 1, "local_epochs": 2, "head_lr": 0.001, "backbone_lr": 0.0001, "finetune_head_lr": 0.0005, "weight_decay": 0.01, "head_weight_decay": 0.0, "min_lr_ratio": 0.01, "lr_plateau": {"enabled": false, "patience": 3, "factor": 0.5}, "label_smoothing": 0.1, "class_weighting": "auto", "class_weight_ratio": 2.0, "class_weight_power": 0.5, "family_weight_power": 0.5, "grad_clip_norm": 1.0, "use_amp": true, "min_classes_for_masked_loss": 2, "bn_policy": "fedavg", "selection_metric": "val_acc_f1_mean", "patience": 6, "min_delta": 0.0001, "train_probe_per_client": 200, "aug": {"rrc_scale": [0.6, 1.0], "rotation": 15, "brightness": 0.25, "contrast": 0.25, "saturation": 0.2, "hue": 0.02, "blur_p": 0.1, "erasing_p": 0.15}, "num_workers": 0, "loader_threads": 6, "prefetch_batches": 4, "cache_max_side": 384, "cache_jpeg_quality": 95, "full_decode_check": true, "near_dup_reaudit": true, "near_dup_hamming": 4, "near_dup_thumb_mae": 3.0, "leakage_policy": "report", "gpu_min_expected_img_s": 25, "bootstrap_iters": 2000, "min_test_images_per_client": 30, "target_test_acc": 0.9}
+2026-10-14 10:43:52 | [A_standard_ce/s42] start: loss_mode=standard, init hash dd86ed51bdc2
+2026-10-14 10:44:06 | [A_standard_ce/s42] round  1 client bd_rice8     n= 1282 steps= 160 loss 1.9684 acc 0.4211 |dw| 2.739 absentΔ 3.80e-02 91 img/s
+2026-10-14 10:45:23 | [A_standard_ce/s42] round  1 client paddy_doctor n= 7222 steps= 902 loss 1.9649 acc 0.4576 |dw| 5.274 absentΔ 9.37e-02 93 img/s
+2026-10-14 10:45:38 | [A_standard_ce/s42] round  1 client philippines  n= 1357 steps= 169 loss 1.8990 acc 0.5237 |dw| 3.523 absentΔ 4.27e-02 93 img/s
+2026-10-14 10:45:48 | [A_standard_ce/s42] round  1 client riceleafbd   n=  997 steps= 124 loss 1.3278 acc 0.7167 |dw| 2.621 absentΔ 4.27e-02 92 img/s
+2026-10-14 10:46:24 | [A_standard_ce/s42] round  1 client sethy        n= 3354 steps= 419 loss 0.9397 acc 0.8801 |dw| 4.775 absentΔ 1.14e-01 94 img/s
+2026-10-14 10:46:52 | [A_standard_ce/s42] round  1 [head    ] lr x1.000 | train loss 1.6723 acc 0.5785 | probe acc 0.3180 | VAL loss 1.9174 acc 0.3854 mF1 0.1566 score 0.2710 zero-pred 8 oos 0.063 | bd_ric=0.209 paddy_=0.386 philip=0.296 ricele=0.152 sethy=0.592 | 181s *best*
+2026-10-14 10:48:02 | [A_standard_ce/s42] round  2 client bd_rice8     n= 1282 steps= 320 loss 1.5605 acc 0.6059 |dw| 8.637 absentΔ 3.61e-02 37 img/s
+2026-10-14 10:54:33 | [A_standard_ce/s42] round  2 client paddy_doctor n= 7222 steps=1804 loss 1.3772 acc 0.7040 |dw| 19.306 absentΔ 8.86e-02 37 img/s
+2026-10-14 10:55:46 | [A_standard_ce/s42] round  2 client philippines  n= 1357 steps= 338 loss 1.4325 acc 0.6919 |dw| 9.236 absentΔ 3.77e-02 37 img/s
+2026-10-14 10:56:40 | [A_standard_ce/s42] round  2 client riceleafbd   n=  997 steps= 248 loss 1.0165 acc 0.8518 |dw| 7.742 absentΔ 3.16e-02 37 img/s
+2026-10-14 10:59:40 | [A_standard_ce/s42] round  2 client sethy        n= 3354 steps= 838 loss 0.7356 acc 0.9530 |dw| 11.935 absentΔ 8.72e-02 37 img/s
+2026-10-14 11:00:08 | [A_standard_ce/s42] round  2 [finetune] lr x1.000 | train loss 1.2223 acc 0.7631 | probe acc 0.5630 | VAL loss 1.3488 acc 0.6198 mF1 0.3105 score 0.4652 zero-pred 9 oos 0.057 | bd_ric=0.291 paddy_=0.696 philip=0.426 ricele=0.576 sethy=0.683 | 796s *best*
+2026-10-14 11:01:18 | [A_standard_ce/s42] round  3 client bd_rice8     n= 1282 steps= 320 loss 1.3354 acc 0.6926 |dw| 8.150 absentΔ 3.77e-02 37 img/s
+2026-10-14 11:07:39 | [A_standard_ce/s42] round  3 client paddy_doctor n= 7222 steps=1804 loss 1.0415 acc 0.8372 |dw| 17.783 absentΔ 9.11e-02 38 img/s
+2026-10-14 11:08:50 | [A_standard_ce/s42] round  3 client philippines  n= 1357 steps= 338 loss 1.1360 acc 0.8288 |dw| 8.590 absentΔ 4.78e-02 38 img/s
+2026-10-14 11:09:43 | [A_standard_ce/s42] round  3 client riceleafbd   n=  997 steps= 248 loss 0.8712 acc 0.8952 |dw| 6.920 absentΔ 3.70e-02 38 img/s
+2026-10-14 11:12:37 | [A_standard_ce/s42] round  3 client sethy        n= 3354 steps= 838 loss 0.6374 acc 0.9842 |dw| 10.425 absentΔ 5.67e-02 38 img/s
+2026-10-14 11:13:04 | [A_standard_ce/s42] round  3 [finetune] lr x0.992 | train loss 0.9697 acc 0.8621 | probe acc 0.6250 | VAL loss 1.1491 acc 0.6969 mF1 0.3728 score 0.5348 zero-pred 9 oos 0.056 | bd_ric=0.306 paddy_=0.784 philip=0.469 ricele=0.622 sethy=0.786 | 776s *best*
+2026-10-14 11:14:11 | [A_standard_ce/s42] round  4 client bd_rice8     n= 1282 steps= 320 loss 1.2792 acc 0.7180 |dw| 7.873 absentΔ 3.86e-02 38 img/s
+2026-10-14 11:20:28 | [A_standard_ce/s42] round  4 client paddy_doctor n= 7222 steps=1804 loss 0.8919 acc 0.8936 |dw| 16.667 absentΔ 6.08e-02 38 img/s
+2026-10-14 11:21:39 | [A_standard_ce/s42] round  4 client philippines  n= 1357 steps= 338 loss 1.0661 acc 0.8543 |dw| 8.380 absentΔ 4.30e-02 38 img/s
+2026-10-14 11:22:31 | [A_standard_ce/s42] round  4 client riceleafbd   n=  997 steps= 248 loss 0.8258 acc 0.9078 |dw| 6.667 absentΔ 3.64e-02 38 img/s
+2026-10-14 11:25:24 | [A_standard_ce/s42] round  4 client sethy        n= 3354 steps= 838 loss 0.6173 acc 0.9930 |dw| 9.814 absentΔ 6.25e-02 39 img/s
+2026-10-14 11:25:51 | [A_standard_ce/s42] round  4 [finetune] lr x0.970 | train loss 0.8740 acc 0.8984 | probe acc 0.6960 | VAL loss 0.9780 acc 0.7596 mF1 0.4168 score 0.5882 zero-pred 9 oos 0.040 | bd_ric=0.347 paddy_=0.856 philip=0.513 ricele=0.673 sethy=0.849 | 767s *best*
+2026-10-14 11:26:58 | [A_standard_ce/s42] round  5 client bd_rice8     n= 1282 steps= 320 loss 1.2695 acc 0.7367 |dw| 7.709 absentΔ 4.37e-02 38 img/s
+2026-10-14 11:33:15 | [A_standard_ce/s42] round  5 client paddy_doctor n= 7222 steps=1804 loss 0.8325 acc 0.9127 |dw| 15.827 absentΔ 5.38e-02 38 img/s
+2026-10-14 11:34:26 | [A_standard_ce/s42] round  5 client philippines  n= 1357 steps= 338 loss 1.0214 acc 0.8750 |dw| 8.162 absentΔ 4.00e-02 38 img/s
+2026-10-14 11:35:17 | [A_standard_ce/s42] round  5 client riceleafbd   n=  997 steps= 248 loss 0.8086 acc 0.9183 |dw| 6.367 absentΔ 3.82e-02 38 img/s
+2026-10-14 11:38:12 | [A_standard_ce/s42] round  5 client sethy        n= 3354 steps= 838 loss 0.6106 acc 0.9933 |dw| 9.203 absentΔ 5.26e-02 39 img/s
+2026-10-14 11:38:42 | [A_standard_ce/s42] round  5 [finetune] lr x0.934 | train loss 0.8359 acc 0.9126 | probe acc 0.6830 | VAL loss 0.9720 acc 0.7747 mF1 0.4230 score 0.5989 zero-pred 9 oos 0.053 | bd_ric=0.373 paddy_=0.901 philip=0.520 ricele=0.613 sethy=0.815 | 771s *best*
+2026-10-14 11:39:51 | [A_standard_ce/s42] round  6 client bd_rice8     n= 1282 steps= 320 loss 1.2525 acc 0.7391 |dw| 7.352 absentΔ 3.76e-02 37 img/s
+2026-10-14 11:46:18 | [A_standard_ce/s42] round  6 client paddy_doctor n= 7222 steps=1804 loss 0.7910 acc 0.9324 |dw| 14.932 absentΔ 4.87e-02 37 img/s
+2026-10-14 11:47:30 | [A_standard_ce/s42] round  6 client philippines  n= 1357 steps= 338 loss 1.0179 acc 0.8787 |dw| 7.742 absentΔ 5.20e-02 38 img/s
+2026-10-14 11:48:22 | [A_standard_ce/s42] round  6 client riceleafbd   n=  997 steps= 248 loss 0.8105 acc 0.9183 |dw| 6.032 absentΔ 3.48e-02 38 img/s
+2026-10-14 11:51:18 | [A_standard_ce/s42] round  6 client sethy        n= 3354 steps= 838 loss 0.6069 acc 0.9946 |dw| 8.624 absentΔ 5.24e-02 38 img/s
+2026-10-14 11:51:45 | [A_standard_ce/s42] round  6 [finetune] lr x0.884 | train loss 0.8122 acc 0.9236 | probe acc 0.7220 | VAL loss 0.9287 acc 0.7901 mF1 0.4358 score 0.6130 zero-pred 9 oos 0.048 | bd_ric=0.403 paddy_=0.915 philip=0.538 ricele=0.622 sethy=0.829 | 783s *best*
+2026-10-14 11:52:53 | [A_standard_ce/s42] round  7 client bd_rice8     n= 1282 steps= 320 loss 1.2333 acc 0.7406 |dw| 6.852 absentΔ 4.09e-02 38 img/s
+2026-10-14 11:59:15 | [A_standard_ce/s42] round  7 client paddy_doctor n= 7222 steps=1804 loss 0.7545 acc 0.9437 |dw| 13.768 absentΔ 3.79e-02 38 img/s
+2026-10-14 12:00:26 | [A_standard_ce/s42] round  7 client philippines  n= 1357 steps= 338 loss 0.9833 acc 0.9024 |dw| 7.221 absentΔ 3.61e-02 38 img/s
+2026-10-14 12:01:18 | [A_standard_ce/s42] round  7 client riceleafbd   n=  997 steps= 248 loss 0.8095 acc 0.9224 |dw| 5.616 absentΔ 2.83e-02 38 img/s
+2026-10-14 12:04:14 | [A_standard_ce/s42] round  7 client sethy        n= 3354 steps= 838 loss 0.6083 acc 0.9937 |dw| 8.170 absentΔ 5.41e-02 38 img/s
+2026-10-14 12:04:41 | [A_standard_ce/s42] round  7 [finetune] lr x0.823 | train loss 0.7889 acc 0.9318 | probe acc 0.7190 | VAL loss 0.8811 acc 0.8027 mF1 0.4449 score 0.6238 zero-pred 9 oos 0.044 | bd_ric=0.403 paddy_=0.929 philip=0.545 ricele=0.576 sethy=0.866 | 775s *best*
+2026-10-14 12:05:48 | [A_standard_ce/s42] round  8 client bd_rice8     n= 1282 steps= 320 loss 1.2188 acc 0.7453 |dw| 6.342 absentΔ 3.26e-02 38 img/s
+2026-10-14 12:12:10 | [A_standard_ce/s42] round  8 client paddy_doctor n= 7222 steps=1804 loss 0.7234 acc 0.9554 |dw| 12.776 absentΔ 3.27e-02 38 img/s
+2026-10-14 12:13:21 | [A_standard_ce/s42] round  8 client philippines  n= 1357 steps= 338 loss 0.9734 acc 0.8928 |dw| 6.667 absentΔ 3.51e-02 38 img/s
+2026-10-14 12:14:14 | [A_standard_ce/s42] round  8 client riceleafbd   n=  997 steps= 248 loss 0.8099 acc 0.9123 |dw| 5.141 absentΔ 2.74e-02 38 img/s
+2026-10-14 12:17:10 | [A_standard_ce/s42] round  8 client sethy        n= 3354 steps= 838 loss 0.6023 acc 0.9957 |dw| 7.799 absentΔ 4.95e-02 38 img/s
+2026-10-14 12:17:37 | [A_standard_ce/s42] round  8 [finetune] lr x0.752 | train loss 0.7694 acc 0.9369 | probe acc 0.7230 | VAL loss 0.8687 acc 0.8090 mF1 0.4462 score 0.6276 zero-pred 9 oos 0.050 | bd_ric=0.403 paddy_=0.953 philip=0.527 ricele=0.585 sethy=0.842 | 776s *best*
+2026-10-14 12:18:45 | [A_standard_ce/s42] round  9 client bd_rice8     n= 1282 steps= 320 loss 1.2234 acc 0.7508 |dw| 5.750 absentΔ 3.22e-02 38 img/s
+2026-10-14 12:25:06 | [A_standard_ce/s42] round  9 client paddy_doctor n= 7222 steps=1804 loss 0.6986 acc 0.9631 |dw| 11.324 absentΔ 2.97e-02 38 img/s
+2026-10-14 12:26:17 | [A_standard_ce/s42] round  9 client philippines  n= 1357 steps= 338 loss 0.9620 acc 0.9020 |dw| 6.047 absentΔ 3.08e-02 38 img/s
+2026-10-14 12:27:09 | [A_standard_ce/s42] round  9 client riceleafbd   n=  997 steps= 248 loss 0.7976 acc 0.9168 |dw| 4.556 absentΔ 2.71e-02 38 img/s
+2026-10-14 12:30:05 | [A_standard_ce/s42] round  9 client sethy        n= 3354 steps= 838 loss 0.5997 acc 0.9973 |dw| 6.958 absentΔ 4.21e-02 38 img/s
+2026-10-14 12:30:32 | [A_standard_ce/s42] round  9 [finetune] lr x0.674 | train loss 0.7547 acc 0.9430 | probe acc 0.7270 | VAL loss 0.8729 acc 0.8024 mF1 0.4382 score 0.6203 zero-pred 9 oos 0.056 | bd_ric=0.433 paddy_=0.939 philip=0.545 ricele=0.571 sethy=0.827 | 775s (no improvement 1/6)
+2026-10-14 12:31:40 | [A_standard_ce/s42] round 10 client bd_rice8     n= 1282 steps= 320 loss 1.2168 acc 0.7676 |dw| 5.103 absentΔ 2.55e-02 38 img/s
+2026-10-14 12:38:02 | [A_standard_ce/s42] round 10 client paddy_doctor n= 7222 steps=1804 loss 0.6784 acc 0.9704 |dw| 10.145 absentΔ 2.62e-02 38 img/s
+2026-10-14 12:39:14 | [A_standard_ce/s42] round 10 client philippines  n= 1357 steps= 338 loss 0.9575 acc 0.9072 |dw| 5.405 absentΔ 3.34e-02 38 img/s
+2026-10-14 12:40:06 | [A_standard_ce/s42] round 10 client riceleafbd   n=  997 steps= 248 loss 0.8204 acc 0.9103 |dw| 4.040 absentΔ 2.13e-02 38 img/s
+2026-10-14 12:43:01 | [A_standard_ce/s42] round 10 client sethy        n= 3354 steps= 838 loss 0.5989 acc 0.9973 |dw| 6.332 absentΔ 4.48e-02 38 img/s
+2026-10-14 12:43:28 | [A_standard_ce/s42] round 10 [finetune] lr x0.591 | train loss 0.7448 acc 0.9482 | probe acc 0.7340 | VAL loss 0.8469 acc 0.8087 mF1 0.4418 score 0.6252 zero-pred 9 oos 0.056 | bd_ric=0.418 paddy_=0.944 philip=0.531 ricele=0.608 sethy=0.846 | 775s (no improvement 2/6)
+2026-10-14 12:44:35 | [A_standard_ce/s42] round 11 client bd_rice8     n= 1282 steps= 320 loss 1.2315 acc 0.7512 |dw| 4.454 absentΔ 2.46e-02 38 img/s
+2026-10-14 12:50:53 | [A_standard_ce/s42] round 11 client paddy_doctor n= 7222 steps=1804 loss 0.6649 acc 0.9757 |dw| 8.622 absentΔ 2.03e-02 38 img/s
+2026-10-14 12:52:04 | [A_standard_ce/s42] round 11 client philippines  n= 1357 steps= 338 loss 0.9609 acc 0.9083 |dw| 4.719 absentΔ 2.33e-02 38 img/s
+2026-10-14 12:52:56 | [A_standard_ce/s42] round 11 client riceleafbd   n=  997 steps= 248 loss 0.8178 acc 0.9173 |dw| 3.499 absentΔ 1.75e-02 38 img/s
+2026-10-14 12:55:51 | [A_standard_ce/s42] round 11 client sethy        n= 3354 steps= 838 loss 0.5974 acc 0.9970 |dw| 5.349 absentΔ 2.81e-02 38 img/s
+2026-10-14 12:56:18 | [A_standard_ce/s42] round 11 [finetune] lr x0.505 | train loss 0.7391 acc 0.9500 | probe acc 0.7330 | VAL loss 0.8394 acc 0.8143 mF1 0.4501 score 0.6322 zero-pred 9 oos 0.056 | bd_ric=0.422 paddy_=0.955 philip=0.549 ricele=0.608 sethy=0.836 | 770s *best*
+2026-10-14 12:57:25 | [A_standard_ce/s42] round 12 client bd_rice8     n= 1282 steps= 320 loss 1.2276 acc 0.7566 |dw| 3.809 absentΔ 2.59e-02 38 img/s
+2026-10-14 13:03:54 | [A_standard_ce/s42] round 12 client paddy_doctor n= 7222 steps=1804 loss 0.6480 acc 0.9803 |dw| 7.262 absentΔ 1.94e-02 37 img/s
+2026-10-14 13:05:06 | [A_standard_ce/s42] round 12 client philippines  n= 1357 steps= 338 loss 0.9691 acc 0.9061 |dw| 4.070 absentΔ 2.09e-02 38 img/s
+2026-10-14 13:05:58 | [A_standard_ce/s42] round 12 client riceleafbd   n=  997 steps= 248 loss 0.8096 acc 0.9168 |dw| 2.989 absentΔ 1.54e-02 38 img/s
+2026-10-14 13:09:00 | [A_standard_ce/s42] round 12 client sethy        n= 3354 steps= 838 loss 0.5948 acc 0.9981 |dw| 4.476 absentΔ 3.03e-02 37 img/s
+2026-10-14 13:09:28 | [A_standard_ce/s42] round 12 [finetune] lr x0.419 | train loss 0.7297 acc 0.9528 | probe acc 0.7520 | VAL loss 0.8500 acc 0.8080 mF1 0.4449 score 0.6264 zero-pred 9 oos 0.059 | bd_ric=0.418 paddy_=0.945 philip=0.534 ricele=0.627 sethy=0.831 | 789s (no improvement 1/6)
+2026-10-14 13:10:38 | [A_standard_ce/s42] round 13 client bd_rice8     n= 1282 steps= 320 loss 1.2344 acc 0.7641 |dw| 3.155 absentΔ 1.75e-02 37 img/s
+2026-10-14 13:17:10 | [A_standard_ce/s42] round 13 client paddy_doctor n= 7222 steps=1804 loss 0.6422 acc 0.9825 |dw| 5.831 absentΔ 1.68e-02 37 img/s
+2026-10-14 13:18:20 | [A_standard_ce/s42] round 13 client philippines  n= 1357 steps= 338 loss 0.9964 acc 0.9009 |dw| 3.390 absentΔ 1.94e-02 39 img/s
+2026-10-14 13:19:12 | [A_standard_ce/s42] round 13 client riceleafbd   n=  997 steps= 248 loss 0.8306 acc 0.9158 |dw| 2.457 absentΔ 1.28e-02 39 img/s
+2026-10-14 13:22:06 | [A_standard_ce/s42] round 13 client sethy        n= 3354 steps= 838 loss 0.5948 acc 0.9979 |dw| 3.536 absentΔ 2.19e-02 39 img/s
+2026-10-14 13:22:32 | [A_standard_ce/s42] round 13 [finetune] lr x0.336 | train loss 0.7315 acc 0.9539 | probe acc 0.7450 | VAL loss 0.8183 acc 0.8174 mF1 0.4457 score 0.6316 zero-pred 9 oos 0.066 | bd_ric=0.440 paddy_=0.959 philip=0.545 ricele=0.631 sethy=0.825 | 784s (no improvement 2/6)
+2026-10-14 13:23:39 | [A_standard_ce/s42] round 14 client bd_rice8     n= 1282 steps= 320 loss 1.2603 acc 0.7609 |dw| 2.553 absentΔ 1.76e-02 38 img/s
+2026-10-14 13:29:58 | [A_standard_ce/s42] round 14 client paddy_doctor n= 7222 steps=1804 loss 0.6291 acc 0.9860 |dw| 4.487 absentΔ 1.31e-02 38 img/s
+2026-10-14 13:31:08 | [A_standard_ce/s42] round 14 client philippines  n= 1357 steps= 338 loss 0.9832 acc 0.9068 |dw| 2.790 absentΔ 1.74e-02 38 img/s
+2026-10-14 13:32:00 | [A_standard_ce/s42] round 14 client riceleafbd   n=  997 steps= 248 loss 0.8464 acc 0.9068 |dw| 2.031 absentΔ 9.61e-03 38 img/s
+2026-10-14 13:34:53 | [A_standard_ce/s42] round 14 client sethy        n= 3354 steps= 838 loss 0.5922 acc 0.9988 |dw| 2.758 absentΔ 1.76e-02 39 img/s
+2026-10-14 13:35:20 | [A_standard_ce/s42] round 14 [finetune] lr x0.258 | train loss 0.7264 acc 0.9556 | probe acc 0.7500 | VAL loss 0.8242 acc 0.8178 mF1 0.4496 score 0.6337 zero-pred 9 oos 0.060 | bd_ric=0.433 paddy_=0.961 philip=0.542 ricele=0.590 sethy=0.841 | 767s *best*
+2026-10-14 13:36:26 | [A_standard_ce/s42] round 15 client bd_rice8     n= 1282 steps= 320 loss 1.2871 acc 0.7465 |dw| 2.012 absentΔ 1.50e-02 38 img/s
+2026-10-14 13:42:43 | [A_standard_ce/s42] round 15 client paddy_doctor n= 7222 steps=1804 loss 0.6229 acc 0.9886 |dw| 3.286 absentΔ 9.48e-03 38 img/s
+2026-10-14 13:43:54 | [A_standard_ce/s42] round 15 client philippines  n= 1357 steps= 338 loss 1.0606 acc 0.8891 |dw| 2.220 absentΔ 1.19e-02 38 img/s
+2026-10-14 13:44:45 | [A_standard_ce/s42] round 15 client riceleafbd   n=  997 steps= 248 loss 0.8641 acc 0.8962 |dw| 1.535 absentΔ 7.86e-03 38 img/s
+2026-10-14 13:47:39 | [A_standard_ce/s42] round 15 client sethy        n= 3354 steps= 838 loss 0.5931 acc 0.9984 |dw| 2.051 absentΔ 1.37e-02 39 img/s
+2026-10-14 13:48:05 | [A_standard_ce/s42] round 15 [finetune] lr x0.187 | train loss 0.7345 acc 0.9531 | probe acc 0.7470 | VAL loss 0.7765 acc 0.8259 mF1 0.4545 score 0.6402 zero-pred 9 oos 0.053 | bd_ric=0.466 paddy_=0.963 philip=0.545 ricele=0.585 sethy=0.859 | 765s *best*
+2026-10-14 13:49:12 | [A_standard_ce/s42] round 16 client bd_rice8     n= 1282 steps= 320 loss 1.3477 acc 0.7230 |dw| 1.552 absentΔ 1.31e-02 38 img/s
+2026-10-14 13:55:28 | [A_standard_ce/s42] round 16 client paddy_doctor n= 7222 steps=1804 loss 0.6163 acc 0.9897 |dw| 2.201 absentΔ 8.46e-03 38 img/s
+2026-10-14 13:56:38 | [A_standard_ce/s42] round 16 client philippines  n= 1357 steps= 338 loss 1.1459 acc 0.8717 |dw| 1.722 absentΔ 1.02e-02 39 img/s
+2026-10-14 13:57:30 | [A_standard_ce/s42] round 16 client riceleafbd   n=  997 steps= 248 loss 0.8917 acc 0.8861 |dw| 1.158 absentΔ 5.86e-03 39 img/s
+2026-10-14 14:00:24 | [A_standard_ce/s42] round 16 client sethy        n= 3354 steps= 838 loss 0.5942 acc 0.9984 |dw| 1.495 absentΔ 1.07e-02 39 img/s
+2026-10-14 14:00:50 | [A_standard_ce/s42] round 16 [finetune] lr x0.126 | train loss 0.7469 acc 0.9492 | probe acc 0.7610 | VAL loss 0.7688 acc 0.8234 mF1 0.4507 score 0.6371 zero-pred 9 oos 0.055 | bd_ric=0.459 paddy_=0.955 philip=0.542 ricele=0.659 sethy=0.847 | 765s (no improvement 1/6)
+2026-10-14 14:01:57 | [A_standard_ce/s42] round 17 client bd_rice8     n= 1282 steps= 320 loss 1.4582 acc 0.6937 |dw| 1.136 absentΔ 9.76e-03 38 img/s
+2026-10-14 14:08:13 | [A_standard_ce/s42] round 17 client paddy_doctor n= 7222 steps=1804 loss 0.6154 acc 0.9909 |dw| 1.373 absentΔ 5.80e-03 38 img/s
+2026-10-14 14:09:24 | [A_standard_ce/s42] round 17 client philippines  n= 1357 steps= 338 loss 1.2460 acc 0.8602 |dw| 1.226 absentΔ 8.49e-03 39 img/s
+2026-10-14 14:10:15 | [A_standard_ce/s42] round 17 client riceleafbd   n=  997 steps= 248 loss 0.9527 acc 0.8654 |dw| 0.791 absentΔ 4.93e-03 39 img/s
+2026-10-14 14:13:09 | [A_standard_ce/s42] round 17 client sethy        n= 3354 steps= 838 loss 0.5915 acc 0.9991 |dw| 0.960 absentΔ 6.46e-03 39 img/s
+2026-10-14 14:13:35 | [A_standard_ce/s42] round 17 [finetune] lr x0.076 | train loss 0.7697 acc 0.9448 | probe acc 0.7600 | VAL loss 0.7631 acc 0.8259 mF1 0.4524 score 0.6391 zero-pred 8 oos 0.060 | bd_ric=0.455 paddy_=0.960 philip=0.545 ricele=0.659 sethy=0.846 | 765s (no improvement 2/6)
+2026-10-14 14:14:43 | [A_standard_ce/s42] round 18 client bd_rice8     n= 1282 steps= 320 loss 1.6192 acc 0.6477 |dw| 0.768 absentΔ 6.05e-03 38 img/s
+2026-10-14 14:21:03 | [A_standard_ce/s42] round 18 client paddy_doctor n= 7222 steps=1804 loss 0.6150 acc 0.9906 |dw| 0.737 absentΔ 4.12e-03 38 img/s
+2026-10-14 14:22:14 | [A_standard_ce/s42] round 18 client philippines  n= 1357 steps= 338 loss 1.4614 acc 0.7866 |dw| 0.765 absentΔ 5.97e-03 38 img/s
+2026-10-14 14:23:06 | [A_standard_ce/s42] round 18 client riceleafbd   n=  997 steps= 248 loss 1.0670 acc 0.8372 |dw| 0.517 absentΔ 3.10e-03 38 img/s
+2026-10-14 14:26:02 | [A_standard_ce/s42] round 18 client sethy        n= 3354 steps= 838 loss 0.5926 acc 0.9985 |dw| 0.559 absentΔ 3.72e-03 38 img/s
+2026-10-14 14:26:29 | [A_standard_ce/s42] round 18 [finetune] lr x0.040 | train loss 0.8128 acc 0.9313 | probe acc 0.7610 | VAL loss 0.7537 acc 0.8283 mF1 0.4600 score 0.6442 zero-pred 7 oos 0.062 | bd_ric=0.466 paddy_=0.963 philip=0.552 ricele=0.636 sethy=0.849 | 773s *best*
+2026-10-14 14:27:36 | [A_standard_ce/s42] round 19 client bd_rice8     n= 1282 steps= 320 loss 1.7994 acc 0.5867 |dw| 0.368 absentΔ 2.65e-03 38 img/s
+2026-10-14 14:33:56 | [A_standard_ce/s42] round 19 client paddy_doctor n= 7222 steps=1804 loss 0.6107 acc 0.9920 |dw| 0.350 absentΔ 2.70e-03 38 img/s
+2026-10-14 14:35:07 | [A_standard_ce/s42] round 19 client philippines  n= 1357 steps= 338 loss 1.6644 acc 0.7138 |dw| 0.393 absentΔ 2.69e-03 38 img/s
+2026-10-14 14:35:59 | [A_standard_ce/s42] round 19 client riceleafbd   n=  997 steps= 248 loss 1.2233 acc 0.7923 |dw| 0.274 absentΔ 1.70e-03 38 img/s
+2026-10-14 14:38:55 | [A_standard_ce/s42] round 19 client sethy        n= 3354 steps= 838 loss 0.5943 acc 0.9982 |dw| 0.327 absentΔ 1.69e-03 38 img/s
+2026-10-14 14:39:21 | [A_standard_ce/s42] round 19 [finetune] lr x0.018 | train loss 0.8577 acc 0.9163 | probe acc 0.7650 | VAL loss 0.7659 acc 0.8238 mF1 0.4633 score 0.6435 zero-pred 6 oos 0.066 | bd_ric=0.481 paddy_=0.957 philip=0.560 ricele=0.636 sethy=0.832 | 773s (no improvement 1/6)
+2026-10-14 14:40:29 | [A_standard_ce/s42] round 20 client bd_rice8     n= 1282 steps= 320 loss 1.9314 acc 0.5496 |dw| 0.218 absentΔ 1.52e-03 38 img/s
+2026-10-14 14:46:46 | [A_standard_ce/s42] round 20 client paddy_doctor n= 7222 steps=1804 loss 0.6101 acc 0.9927 |dw| 0.204 absentΔ 1.82e-03 38 img/s
+2026-10-14 14:47:56 | [A_standard_ce/s42] round 20 client philippines  n= 1357 steps= 338 loss 1.7721 acc 0.6668 |dw| 0.229 absentΔ 1.49e-03 38 img/s
+2026-10-14 14:48:47 | [A_standard_ce/s42] round 20 client riceleafbd   n=  997 steps= 248 loss 1.2970 acc 0.7661 |dw| 0.174 absentΔ 1.06e-03 39 img/s
+2026-10-14 14:51:41 | [A_standard_ce/s42] round 20 client sethy        n= 3354 steps= 838 loss 0.5939 acc 0.9985 |dw| 0.199 absentΔ 1.38e-03 39 img/s
+2026-10-14 14:52:07 | [A_standard_ce/s42] round 20 [finetune] lr x0.010 | train loss 0.8846 acc 0.9071 | probe acc 0.7630 | VAL loss 0.7512 acc 0.8276 mF1 0.4661 score 0.6469 zero-pred 6 oos 0.064 | bd_ric=0.485 paddy_=0.960 philip=0.560 ricele=0.636 sethy=0.842 | 766s *best*
+2026-10-14 14:52:07 | [A_standard_ce/s42] finished: 20 rounds, 248.3 min; best round 20 (val_acc_f1_mean = 0.6469)
+2026-10-14 14:52:08 | [B_masked_ce/s42] start: loss_mode=masked, init hash dd86ed51bdc2
+2026-10-14 14:52:22 | [B_masked_ce/s42] round  1 client bd_rice8     n= 1282 steps= 160 loss 1.7067 acc 0.3648 |dw| 2.002 absentΔ 0.00e+00 91 img/s
+2026-10-14 14:53:41 | [B_masked_ce/s42] round  1 client paddy_doctor n= 7222 steps= 902 loss 1.8017 acc 0.4311 |dw| 4.466 absentΔ 0.00e+00 92 img/s
+2026-10-14 14:53:56 | [B_masked_ce/s42] round  1 client philippines  n= 1357 steps= 169 loss 1.8015 acc 0.5067 |dw| 3.204 absentΔ 0.00e+00 92 img/s
+2026-10-14 14:54:07 | [B_masked_ce/s42] round  1 client riceleafbd   n=  997 steps= 124 loss 0.8784 acc 0.6028 |dw| 1.531 absentΔ 0.00e+00 92 img/s
+2026-10-14 14:54:43 | [B_masked_ce/s42] round  1 client sethy        n= 3354 steps= 419 loss 0.6027 acc 0.8643 |dw| 2.766 absentΔ 0.00e+00 93 img/s
+2026-10-14 14:55:09 | [B_masked_ce/s42] round  1 [head    ] lr x1.000 | train loss 1.4454 acc 0.5466 | probe acc 0.2960 | VAL loss 2.4424 acc 0.3994 mF1 0.2075 score 0.3035 zero-pred 1 oos 0.167 | bd_ric=0.123 paddy_=0.475 philip=0.307 ricele=0.088 sethy=0.492 | 181s *best*
+2026-10-14 14:56:16 | [B_masked_ce/s42] round  2 client bd_rice8     n= 1282 steps= 320 loss 1.3004 acc 0.5531 |dw| 8.439 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:02:33 | [B_masked_ce/s42] round  2 client paddy_doctor n= 7222 steps=1804 loss 1.2423 acc 0.6920 |dw| 18.962 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:03:44 | [B_masked_ce/s42] round  2 client philippines  n= 1357 steps= 338 loss 1.3543 acc 0.6291 |dw| 9.287 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:04:36 | [B_masked_ce/s42] round  2 client riceleafbd   n=  997 steps= 248 loss 0.6346 acc 0.7203 |dw| 7.279 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:07:30 | [B_masked_ce/s42] round  2 client sethy        n= 3354 steps= 838 loss 0.4440 acc 0.9291 |dw| 11.433 absentΔ 0.00e+00 39 img/s
+2026-10-14 15:07:56 | [B_masked_ce/s42] round  2 [finetune] lr x1.000 | train loss 1.0272 acc 0.7314 | probe acc 0.5450 | VAL loss 1.6384 acc 0.5869 mF1 0.3064 score 0.4467 zero-pred 8 oos 0.115 | bd_ric=0.287 paddy_=0.674 philip=0.394 ricele=0.562 sethy=0.600 | 767s *best*
+2026-10-14 15:09:03 | [B_masked_ce/s42] round  3 client bd_rice8     n= 1282 steps= 320 loss 1.1002 acc 0.6410 |dw| 7.988 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:15:23 | [B_masked_ce/s42] round  3 client paddy_doctor n= 7222 steps=1804 loss 0.9123 acc 0.8404 |dw| 17.307 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:16:35 | [B_masked_ce/s42] round  3 client philippines  n= 1357 steps= 338 loss 1.0478 acc 0.7922 |dw| 8.518 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:17:27 | [B_masked_ce/s42] round  3 client riceleafbd   n=  997 steps= 248 loss 0.5642 acc 0.8387 |dw| 6.891 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:20:23 | [B_masked_ce/s42] round  3 client sethy        n= 3354 steps= 838 loss 0.3830 acc 0.9791 |dw| 10.069 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:20:50 | [B_masked_ce/s42] round  3 [finetune] lr x0.992 | train loss 0.7929 acc 0.8504 | probe acc 0.6290 | VAL loss 1.2104 acc 0.6833 mF1 0.3645 score 0.5239 zero-pred 6 oos 0.124 | bd_ric=0.347 paddy_=0.827 philip=0.448 ricele=0.562 sethy=0.625 | 774s *best*
+2026-10-14 15:21:58 | [B_masked_ce/s42] round  4 client bd_rice8     n= 1282 steps= 320 loss 1.0584 acc 0.6414 |dw| 7.816 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:28:20 | [B_masked_ce/s42] round  4 client paddy_doctor n= 7222 steps=1804 loss 0.7987 acc 0.8896 |dw| 16.543 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:29:31 | [B_masked_ce/s42] round  4 client philippines  n= 1357 steps= 338 loss 0.9425 acc 0.8317 |dw| 8.257 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:30:24 | [B_masked_ce/s42] round  4 client riceleafbd   n=  997 steps= 248 loss 0.5319 acc 0.8538 |dw| 6.615 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:33:19 | [B_masked_ce/s42] round  4 client sethy        n= 3354 steps= 838 loss 0.3719 acc 0.9825 |dw| 9.271 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:33:46 | [B_masked_ce/s42] round  4 [finetune] lr x0.970 | train loss 0.7164 acc 0.8811 | probe acc 0.6550 | VAL loss 1.0260 acc 0.7288 mF1 0.3959 score 0.5624 zero-pred 5 oos 0.118 | bd_ric=0.354 paddy_=0.872 philip=0.484 ricele=0.590 sethy=0.700 | 776s *best*
+2026-10-14 15:34:54 | [B_masked_ce/s42] round  5 client bd_rice8     n= 1282 steps= 320 loss 1.0382 acc 0.6141 |dw| 7.489 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:41:16 | [B_masked_ce/s42] round  5 client paddy_doctor n= 7222 steps=1804 loss 0.7282 acc 0.9170 |dw| 15.732 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:42:27 | [B_masked_ce/s42] round  5 client philippines  n= 1357 steps= 338 loss 0.8930 acc 0.8380 |dw| 8.009 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:43:21 | [B_masked_ce/s42] round  5 client riceleafbd   n=  997 steps= 248 loss 0.5074 acc 0.8740 |dw| 6.338 absentΔ 0.00e+00 37 img/s
+2026-10-14 15:46:18 | [B_masked_ce/s42] round  5 client sethy        n= 3354 steps= 838 loss 0.3667 acc 0.9778 |dw| 9.235 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:46:44 | [B_masked_ce/s42] round  5 [finetune] lr x0.934 | train loss 0.6711 acc 0.8935 | probe acc 0.6670 | VAL loss 0.9335 acc 0.7589 mF1 0.4301 score 0.5945 zero-pred 6 oos 0.099 | bd_ric=0.388 paddy_=0.911 philip=0.523 ricele=0.571 sethy=0.719 | 778s *best*
+2026-10-14 15:47:52 | [B_masked_ce/s42] round  6 client bd_rice8     n= 1282 steps= 320 loss 1.0172 acc 0.6355 |dw| 7.087 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:54:14 | [B_masked_ce/s42] round  6 client paddy_doctor n= 7222 steps=1804 loss 0.6897 acc 0.9311 |dw| 14.895 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:55:26 | [B_masked_ce/s42] round  6 client philippines  n= 1357 steps= 338 loss 0.8765 acc 0.8380 |dw| 7.539 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:56:18 | [B_masked_ce/s42] round  6 client riceleafbd   n=  997 steps= 248 loss 0.5156 acc 0.8664 |dw| 5.952 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:59:14 | [B_masked_ce/s42] round  6 client sethy        n= 3354 steps= 838 loss 0.3640 acc 0.9897 |dw| 8.805 absentΔ 0.00e+00 38 img/s
+2026-10-14 15:59:40 | [B_masked_ce/s42] round  6 [finetune] lr x0.884 | train loss 0.6480 acc 0.9048 | probe acc 0.6610 | VAL loss 0.9740 acc 0.7491 mF1 0.4253 score 0.5872 zero-pred 2 oos 0.130 | bd_ric=0.358 paddy_=0.903 philip=0.542 ricele=0.599 sethy=0.686 | 776s (no improvement 1/6)
+2026-10-14 16:00:48 | [B_masked_ce/s42] round  7 client bd_rice8     n= 1282 steps= 320 loss 0.9727 acc 0.6266 |dw| 6.593 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:07:10 | [B_masked_ce/s42] round  7 client paddy_doctor n= 7222 steps=1804 loss 0.6516 acc 0.9460 |dw| 13.840 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:08:21 | [B_masked_ce/s42] round  7 client philippines  n= 1357 steps= 338 loss 0.8479 acc 0.8421 |dw| 7.059 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:09:13 | [B_masked_ce/s42] round  7 client riceleafbd   n=  997 steps= 248 loss 0.5169 acc 0.8664 |dw| 5.473 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:12:09 | [B_masked_ce/s42] round  7 client sethy        n= 3354 steps= 838 loss 0.3619 acc 0.9878 |dw| 8.058 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:12:36 | [B_masked_ce/s42] round  7 [finetune] lr x0.823 | train loss 0.6215 acc 0.9115 | probe acc 0.6740 | VAL loss 0.9120 acc 0.7754 mF1 0.4741 score 0.6248 zero-pred 4 oos 0.093 | bd_ric=0.399 paddy_=0.929 philip=0.574 ricele=0.558 sethy=0.729 | 775s *best*
+2026-10-14 16:13:43 | [B_masked_ce/s42] round  8 client bd_rice8     n= 1282 steps= 320 loss 0.9788 acc 0.6203 |dw| 6.071 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:20:05 | [B_masked_ce/s42] round  8 client paddy_doctor n= 7222 steps=1804 loss 0.6187 acc 0.9567 |dw| 12.702 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:21:17 | [B_masked_ce/s42] round  8 client philippines  n= 1357 steps= 338 loss 0.8168 acc 0.8572 |dw| 6.437 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:22:09 | [B_masked_ce/s42] round  8 client riceleafbd   n=  997 steps= 248 loss 0.5176 acc 0.8735 |dw| 5.061 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:25:05 | [B_masked_ce/s42] round  8 client sethy        n= 3354 steps= 838 loss 0.3585 acc 0.9936 |dw| 7.502 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:25:32 | [B_masked_ce/s42] round  8 [finetune] lr x0.752 | train loss 0.6016 acc 0.9197 | probe acc 0.7050 | VAL loss 0.8819 acc 0.7807 mF1 0.4760 score 0.6283 zero-pred 5 oos 0.079 | bd_ric=0.433 paddy_=0.919 philip=0.578 ricele=0.562 sethy=0.761 | 776s *best*
+2026-10-14 16:26:40 | [B_masked_ce/s42] round  9 client bd_rice8     n= 1282 steps= 320 loss 0.9550 acc 0.6438 |dw| 5.510 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:33:01 | [B_masked_ce/s42] round  9 client paddy_doctor n= 7222 steps=1804 loss 0.5993 acc 0.9658 |dw| 11.463 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:34:13 | [B_masked_ce/s42] round  9 client philippines  n= 1357 steps= 338 loss 0.8091 acc 0.8450 |dw| 5.829 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:35:05 | [B_masked_ce/s42] round  9 client riceleafbd   n=  997 steps= 248 loss 0.5105 acc 0.8579 |dw| 4.559 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:38:01 | [B_masked_ce/s42] round  9 client sethy        n= 3354 steps= 838 loss 0.3574 acc 0.9934 |dw| 7.155 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:38:28 | [B_masked_ce/s42] round  9 [finetune] lr x0.674 | train loss 0.5881 acc 0.9242 | probe acc 0.7150 | VAL loss 0.9177 acc 0.8013 mF1 0.4805 score 0.6409 zero-pred 3 oos 0.082 | bd_ric=0.429 paddy_=0.936 philip=0.581 ricele=0.594 sethy=0.807 | 776s *best*
+2026-10-14 16:39:36 | [B_masked_ce/s42] round 10 client bd_rice8     n= 1282 steps= 320 loss 0.9339 acc 0.6332 |dw| 4.839 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:45:57 | [B_masked_ce/s42] round 10 client paddy_doctor n= 7222 steps=1804 loss 0.5859 acc 0.9705 |dw| 10.150 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:47:09 | [B_masked_ce/s42] round 10 client philippines  n= 1357 steps= 338 loss 0.7900 acc 0.8676 |dw| 5.156 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:48:01 | [B_masked_ce/s42] round 10 client riceleafbd   n=  997 steps= 248 loss 0.5176 acc 0.8846 |dw| 3.948 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:50:58 | [B_masked_ce/s42] round 10 client sethy        n= 3354 steps= 838 loss 0.3570 acc 0.9945 |dw| 6.351 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:51:25 | [B_masked_ce/s42] round 10 [finetune] lr x0.591 | train loss 0.5780 acc 0.9299 | probe acc 0.7340 | VAL loss 0.8088 acc 0.8139 mF1 0.5182 score 0.6661 zero-pred 2 oos 0.085 | bd_ric=0.444 paddy_=0.953 philip=0.603 ricele=0.604 sethy=0.803 | 776s *best*
+2026-10-14 16:52:32 | [B_masked_ce/s42] round 11 client bd_rice8     n= 1282 steps= 320 loss 0.9433 acc 0.6516 |dw| 4.217 absentΔ 0.00e+00 38 img/s
+2026-10-14 16:58:54 | [B_masked_ce/s42] round 11 client paddy_doctor n= 7222 steps=1804 loss 0.5679 acc 0.9758 |dw| 8.658 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:00:05 | [B_masked_ce/s42] round 11 client philippines  n= 1357 steps= 338 loss 0.7763 acc 0.8787 |dw| 4.458 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:00:57 | [B_masked_ce/s42] round 11 client riceleafbd   n=  997 steps= 248 loss 0.5107 acc 0.8750 |dw| 3.449 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:03:54 | [B_masked_ce/s42] round 11 client sethy        n= 3354 steps= 838 loss 0.3547 acc 0.9961 |dw| 5.226 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:04:20 | [B_masked_ce/s42] round 11 [finetune] lr x0.505 | train loss 0.5674 acc 0.9350 | probe acc 0.7240 | VAL loss 0.8079 acc 0.8181 mF1 0.5329 score 0.6755 zero-pred 1 oos 0.088 | bd_ric=0.481 paddy_=0.965 philip=0.614 ricele=0.512 sethy=0.805 | 776s *best*
+2026-10-14 17:05:28 | [B_masked_ce/s42] round 12 client bd_rice8     n= 1282 steps= 320 loss 0.9230 acc 0.6656 |dw| 3.538 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:11:49 | [B_masked_ce/s42] round 12 client paddy_doctor n= 7222 steps=1804 loss 0.5589 acc 0.9791 |dw| 7.312 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:13:00 | [B_masked_ce/s42] round 12 client philippines  n= 1357 steps= 338 loss 0.7566 acc 0.8732 |dw| 3.751 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:13:52 | [B_masked_ce/s42] round 12 client riceleafbd   n=  997 steps= 248 loss 0.5286 acc 0.8674 |dw| 2.994 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:16:48 | [B_masked_ce/s42] round 12 client sethy        n= 3354 steps= 838 loss 0.3558 acc 0.9955 |dw| 4.313 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:17:15 | [B_masked_ce/s42] round 12 [finetune] lr x0.419 | train loss 0.5606 acc 0.9368 | probe acc 0.7330 | VAL loss 0.8300 acc 0.8132 mF1 0.5297 score 0.6714 zero-pred 2 oos 0.092 | bd_ric=0.474 paddy_=0.956 philip=0.610 ricele=0.544 sethy=0.798 | 775s (no improvement 1/6)
+2026-10-14 17:18:23 | [B_masked_ce/s42] round 13 client bd_rice8     n= 1282 steps= 320 loss 0.9226 acc 0.6891 |dw| 2.857 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:24:44 | [B_masked_ce/s42] round 13 client paddy_doctor n= 7222 steps=1804 loss 0.5493 acc 0.9830 |dw| 5.875 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:25:55 | [B_masked_ce/s42] round 13 client philippines  n= 1357 steps= 338 loss 0.7871 acc 0.8706 |dw| 3.142 absentΔ 0.00e+00 39 img/s
+2026-10-14 17:26:46 | [B_masked_ce/s42] round 13 client riceleafbd   n=  997 steps= 248 loss 0.5122 acc 0.8851 |dw| 2.391 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:29:40 | [B_masked_ce/s42] round 13 client sethy        n= 3354 steps= 838 loss 0.3520 acc 0.9970 |dw| 3.400 absentΔ 0.00e+00 39 img/s
+2026-10-14 17:30:06 | [B_masked_ce/s42] round 13 [finetune] lr x0.336 | train loss 0.5565 acc 0.9422 | probe acc 0.7270 | VAL loss 0.7996 acc 0.8241 mF1 0.5819 score 0.7030 zero-pred 1 oos 0.095 | bd_ric=0.485 paddy_=0.964 philip=0.675 ricele=0.535 sethy=0.798 | 771s *best*
+2026-10-14 17:31:13 | [B_masked_ce/s42] round 14 client bd_rice8     n= 1282 steps= 320 loss 0.9300 acc 0.6711 |dw| 2.262 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:37:30 | [B_masked_ce/s42] round 14 client paddy_doctor n= 7222 steps=1804 loss 0.5408 acc 0.9864 |dw| 4.496 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:38:42 | [B_masked_ce/s42] round 14 client philippines  n= 1357 steps= 338 loss 0.7556 acc 0.8839 |dw| 2.511 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:39:34 | [B_masked_ce/s42] round 14 client riceleafbd   n=  997 steps= 248 loss 0.5490 acc 0.8397 |dw| 1.923 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:42:28 | [B_masked_ce/s42] round 14 client sethy        n= 3354 steps= 838 loss 0.3527 acc 0.9957 |dw| 2.743 absentΔ 0.00e+00 39 img/s
+2026-10-14 17:42:54 | [B_masked_ce/s42] round 14 [finetune] lr x0.258 | train loss 0.5526 acc 0.9401 | probe acc 0.7570 | VAL loss 0.7338 acc 0.8409 mF1 0.5977 score 0.7193 zero-pred 1 oos 0.073 | bd_ric=0.500 paddy_=0.963 philip=0.697 ricele=0.581 sethy=0.847 | 768s *best*
+2026-10-14 17:44:01 | [B_masked_ce/s42] round 15 client bd_rice8     n= 1282 steps= 320 loss 0.9435 acc 0.6707 |dw| 1.717 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:50:18 | [B_masked_ce/s42] round 15 client paddy_doctor n= 7222 steps=1804 loss 0.5335 acc 0.9879 |dw| 3.284 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:51:28 | [B_masked_ce/s42] round 15 client philippines  n= 1357 steps= 338 loss 0.7712 acc 0.8794 |dw| 1.929 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:52:20 | [B_masked_ce/s42] round 15 client riceleafbd   n=  997 steps= 248 loss 0.5543 acc 0.8528 |dw| 1.473 absentΔ 0.00e+00 38 img/s
+2026-10-14 17:55:14 | [B_masked_ce/s42] round 15 client sethy        n= 3354 steps= 838 loss 0.3516 acc 0.9981 |dw| 1.843 absentΔ 0.00e+00 39 img/s
+2026-10-14 17:55:40 | [B_masked_ce/s42] round 15 [finetune] lr x0.187 | train loss 0.5517 acc 0.9418 | probe acc 0.7660 | VAL loss 0.7495 acc 0.8378 mF1 0.6202 score 0.7290 zero-pred 1 oos 0.077 | bd_ric=0.504 paddy_=0.962 philip=0.704 ricele=0.576 sethy=0.832 | 766s *best*
+2026-10-14 17:56:47 | [B_masked_ce/s42] round 16 client bd_rice8     n= 1282 steps= 320 loss 0.9526 acc 0.6629 |dw| 1.223 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:03:04 | [B_masked_ce/s42] round 16 client paddy_doctor n= 7222 steps=1804 loss 0.5293 acc 0.9900 |dw| 2.214 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:04:15 | [B_masked_ce/s42] round 16 client philippines  n= 1357 steps= 338 loss 0.7933 acc 0.8691 |dw| 1.418 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:05:06 | [B_masked_ce/s42] round 16 client riceleafbd   n=  997 steps= 248 loss 0.5803 acc 0.8100 |dw| 1.077 absentΔ 0.00e+00 39 img/s
+2026-10-14 18:08:04 | [B_masked_ce/s42] round 16 client sethy        n= 3354 steps= 838 loss 0.3524 acc 0.9976 |dw| 1.368 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:08:31 | [B_masked_ce/s42] round 16 [finetune] lr x0.126 | train loss 0.5545 acc 0.9381 | probe acc 0.7800 | VAL loss 0.7383 acc 0.8388 mF1 0.6274 score 0.7331 zero-pred 1 oos 0.077 | bd_ric=0.541 paddy_=0.959 philip=0.700 ricele=0.571 sethy=0.831 | 771s *best*
+2026-10-14 18:09:38 | [B_masked_ce/s42] round 17 client bd_rice8     n= 1282 steps= 320 loss 0.9699 acc 0.6465 |dw| 0.789 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:15:57 | [B_masked_ce/s42] round 17 client paddy_doctor n= 7222 steps=1804 loss 0.5255 acc 0.9905 |dw| 1.372 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:17:07 | [B_masked_ce/s42] round 17 client philippines  n= 1357 steps= 338 loss 0.8095 acc 0.8561 |dw| 1.009 absentΔ 0.00e+00 39 img/s
+2026-10-14 18:17:58 | [B_masked_ce/s42] round 17 client riceleafbd   n=  997 steps= 248 loss 0.5935 acc 0.7999 |dw| 0.707 absentΔ 0.00e+00 39 img/s
+2026-10-14 18:20:52 | [B_masked_ce/s42] round 17 client sethy        n= 3354 steps= 838 loss 0.3517 acc 0.9969 |dw| 0.850 absentΔ 0.00e+00 39 img/s
+2026-10-14 18:21:19 | [B_masked_ce/s42] round 17 [finetune] lr x0.076 | train loss 0.5564 acc 0.9348 | probe acc 0.7740 | VAL loss 0.7391 acc 0.8406 mF1 0.6556 score 0.7481 zero-pred 1 oos 0.086 | bd_ric=0.537 paddy_=0.964 philip=0.722 ricele=0.567 sethy=0.820 | 767s *best*
+2026-10-14 18:22:25 | [B_masked_ce/s42] round 18 client bd_rice8     n= 1282 steps= 320 loss 1.0392 acc 0.6242 |dw| 0.460 absentΔ 0.00e+00 39 img/s
+2026-10-14 18:28:44 | [B_masked_ce/s42] round 18 client paddy_doctor n= 7222 steps=1804 loss 0.5256 acc 0.9911 |dw| 0.727 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:29:59 | [B_masked_ce/s42] round 18 client philippines  n= 1357 steps= 338 loss 0.8924 acc 0.8232 |dw| 0.638 absentΔ 0.00e+00 36 img/s
+2026-10-14 18:30:53 | [B_masked_ce/s42] round 18 client riceleafbd   n=  997 steps= 248 loss 0.6498 acc 0.7440 |dw| 0.424 absentΔ 0.00e+00 37 img/s
+2026-10-14 18:33:48 | [B_masked_ce/s42] round 18 client sethy        n= 3354 steps= 838 loss 0.3525 acc 0.9960 |dw| 0.508 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:34:14 | [B_masked_ce/s42] round 18 [finetune] lr x0.040 | train loss 0.5748 acc 0.9258 | probe acc 0.7890 | VAL loss 0.7254 acc 0.8479 mF1 0.6677 score 0.7578 zero-pred 1 oos 0.077 | bd_ric=0.578 paddy_=0.962 philip=0.729 ricele=0.571 sethy=0.837 | 776s *best*
+2026-10-14 18:35:21 | [B_masked_ce/s42] round 19 client bd_rice8     n= 1282 steps= 320 loss 1.0306 acc 0.6102 |dw| 0.221 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:41:39 | [B_masked_ce/s42] round 19 client paddy_doctor n= 7222 steps=1804 loss 0.5229 acc 0.9915 |dw| 0.337 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:42:49 | [B_masked_ce/s42] round 19 client philippines  n= 1357 steps= 338 loss 0.9592 acc 0.8088 |dw| 0.317 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:43:41 | [B_masked_ce/s42] round 19 client riceleafbd   n=  997 steps= 248 loss 0.6749 acc 0.7263 |dw| 0.213 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:46:36 | [B_masked_ce/s42] round 19 client sethy        n= 3354 steps= 838 loss 0.3536 acc 0.9921 |dw| 0.315 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:47:02 | [B_masked_ce/s42] round 19 [finetune] lr x0.018 | train loss 0.5810 acc 0.9212 | probe acc 0.7900 | VAL loss 0.7346 acc 0.8476 mF1 0.6655 score 0.7565 zero-pred 1 oos 0.082 | bd_ric=0.571 paddy_=0.962 philip=0.729 ricele=0.585 sethy=0.834 | 767s (no improvement 1/6)
+2026-10-14 18:48:09 | [B_masked_ce/s42] round 20 client bd_rice8     n= 1282 steps= 320 loss 1.0733 acc 0.6027 |dw| 0.130 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:54:26 | [B_masked_ce/s42] round 20 client paddy_doctor n= 7222 steps=1804 loss 0.5246 acc 0.9915 |dw| 0.205 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:55:38 | [B_masked_ce/s42] round 20 client philippines  n= 1357 steps= 338 loss 0.9689 acc 0.8025 |dw| 0.194 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:56:30 | [B_masked_ce/s42] round 20 client riceleafbd   n=  997 steps= 248 loss 0.7349 acc 0.6905 |dw| 0.127 absentΔ 0.00e+00 38 img/s
+2026-10-14 18:59:25 | [B_masked_ce/s42] round 20 client sethy        n= 3354 steps= 838 loss 0.3534 acc 0.9921 |dw| 0.246 absentΔ 0.00e+00 39 img/s
+2026-10-14 18:59:52 | [B_masked_ce/s42] round 20 [finetune] lr x0.010 | train loss 0.5909 acc 0.9174 | probe acc 0.7940 | VAL loss 0.7302 acc 0.8514 mF1 0.6806 score 0.7660 zero-pred 1 oos 0.078 | bd_ric=0.563 paddy_=0.963 philip=0.755 ricele=0.590 sethy=0.839 | 770s *best*
+2026-10-14 18:59:52 | [B_masked_ce/s42] finished: 20 rounds, 247.7 min; best round 20 (val_acc_f1_mean = 0.7660)
+2026-10-14 19:00:56 | [A_standard_ce/s42] TEST (round 20): pooled acc 0.8496 | macroF1 0.4643 | weightedF1 0.8195 | mean client acc 0.7271 | zero-pred classes 7
+2026-10-14 19:01:55 | [B_masked_ce/s42] TEST (round 20): pooled acc 0.8579 | macroF1 0.6735 | weightedF1 0.8471 | mean client acc 0.7539 | zero-pred classes 0

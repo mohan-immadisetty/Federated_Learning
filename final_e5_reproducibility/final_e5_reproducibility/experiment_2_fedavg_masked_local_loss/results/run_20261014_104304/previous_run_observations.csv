@@ -1,0 +1,10 @@
+id,type,observation,value (re-measured from files)
+O1,V,classes never predicted on test,"8 of 19: bakanae, false_smut, grassy_stunt_virus, leaf_scald, narrow_brown_spot, sheath_blight, sheath_rot, stem_rot"
+O2,V,test macro-F1 / pooled accuracy (selected round 18),0.4766 / 0.8635
+O3,V,val macro-F1 range over rounds,0.1141 - 0.4672
+O4,V,first val-accuracy drop,round 6: 0.8104 -> round 7: 0.8072
+O5,V,"local training acc (augmented, pre-aggregation) at that round / max",0.9326 / 0.9563
+O6,V,FedAvg weight of paddy_doctor + sethy,0.744
+O7,V,per-client test accuracy,"bd_rice8 0.465, paddy_doctor 0.961, philippines 0.564, riceleafbd 0.772, sethy 0.955"
+O8,V,test errors predicting a class ABSENT from the image's own client,131 / 416 errors (31.5%)
+O9,V,change of local training loss over the last 5 rounds (+ = worse),"bd_rice8 +0.774, paddy_doctor -0.006, philippines +1.059, riceleafbd +0.368, sethy +0.005"

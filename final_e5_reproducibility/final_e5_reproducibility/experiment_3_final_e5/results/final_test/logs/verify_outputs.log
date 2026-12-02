@@ -1,0 +1,8 @@
+raw predictions unchanged: True
+e5     seed 42: label-free True | == frozen raw True | recomputed acc 0.9234 mF1 0.8958 strict 0.9159/0.8901 | matches json True
+fedavg seed 42: label-free True | == frozen raw True | recomputed acc 0.8582 mF1 0.6739 strict 0.8446/0.6665 | matches json True
+e5     seed 43: label-free True | == frozen raw True | recomputed acc 0.9345 mF1 0.8981 strict 0.9279/0.8938 | matches json True
+fedavg seed 43: label-free True | == frozen raw True | recomputed acc 0.8596 mF1 0.6847 strict 0.8466/0.6786 | matches json True
+e5     seed 44: label-free True | == frozen raw True | recomputed acc 0.9252 mF1 0.8754 strict 0.9179/0.8719 | matches json True
+fedavg seed 44: label-free True | == frozen raw True | recomputed acc 0.8478 mF1 0.6564 strict 0.8337/0.6490 | matches json True
+VERIFY OUTPUTS PASS

@@ -1,0 +1,14 @@
+{
+  "split": "test",
+  "n": 2793,
+  "checkpoint": "D:\\rice\\outputs\\fedavg_masked_local_loss_efficientnetv2_s\\experiments\\20261014_104304\\B_masked_ce_seed42\\best_global.pth",
+  "checkpoint_sha256": "3cba13a51f45e69bfc4d5934d526a9c7d91765cee01329fa13ed1eccf4d970d9",
+  "arm": "B_masked_ce",
+  "seed": 42,
+  "round": 20,
+  "procedure": "Resize 256x256 on md5 384px cache, ckpt mean/std, eval, fp16 autocast, batch 32 per client in manifest order, avgpool; logits = ckpt classifier, same pass",
+  "label_columns_read": false,
+  "seconds": 19.9,
+  "peak_gpu_gib": 0.25,
+  "file_sha256": "99204d71cbfdfecaae4ef161736b4e894b8b7102e4771004ecad131f3cc1cb4e"
+}

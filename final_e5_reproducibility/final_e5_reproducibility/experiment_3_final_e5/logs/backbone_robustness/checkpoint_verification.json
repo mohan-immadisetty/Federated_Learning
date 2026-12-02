@@ -1,0 +1,80 @@
+{
+  "42": {
+    "path": "D:\\rice\\outputs\\fedavg_masked_local_loss_efficientnetv2_s\\experiments\\20261014_104304\\B_masked_ce_seed42\\best_global.pth",
+    "sha256": "3cba13a51f45e69bfc4d5934d526a9c7d91765cee01329fa13ed1eccf4d970d9",
+    "arm": "B_masked_ce",
+    "seed": 42,
+    "round": 20,
+    "arch": "torchvision.models.efficientnet_v2_s",
+    "num_classes": 19,
+    "mapping_ok": true,
+    "split_ok": true,
+    "classes_ok": true,
+    "train_complete_best_round": 20,
+    "selection_metric": "val_acc_f1_mean",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "img_size": 256,
+    "all_checks_pass": true
+  },
+  "43": {
+    "path": "D:\\rice\\outputs\\fedavg_masked_local_loss_efficientnetv2_s\\experiments\\20261021_132145\\B_masked_ce_seed43\\best_global.pth",
+    "sha256": "f5660938a2d51fbe37a5fe7da6d823388cee4f44aa6ea08ea29f5b52f0302b69",
+    "arm": "B_masked_ce",
+    "seed": 43,
+    "round": 19,
+    "arch": "torchvision.models.efficientnet_v2_s",
+    "num_classes": 19,
+    "mapping_ok": true,
+    "split_ok": true,
+    "classes_ok": true,
+    "train_complete_best_round": 19,
+    "selection_metric": "val_acc_f1_mean",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "img_size": 256,
+    "all_checks_pass": true
+  },
+  "44": {
+    "path": "D:\\rice\\outputs\\fedavg_masked_local_loss_efficientnetv2_s\\experiments\\20261021_132145\\B_masked_ce_seed44\\best_global.pth",
+    "sha256": "4e6ee5d1134f36b3fdfe0eee007bc8358e2fdc0501833c9552e567253c749049",
+    "arm": "B_masked_ce",
+    "seed": 44,
+    "round": 19,
+    "arch": "torchvision.models.efficientnet_v2_s",
+    "num_classes": 19,
+    "mapping_ok": true,
+    "split_ok": true,
+    "classes_ok": true,
+    "train_complete_best_round": 19,
+    "selection_metric": "val_acc_f1_mean",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "img_size": 256,
+    "all_checks_pass": true
+  }
+}

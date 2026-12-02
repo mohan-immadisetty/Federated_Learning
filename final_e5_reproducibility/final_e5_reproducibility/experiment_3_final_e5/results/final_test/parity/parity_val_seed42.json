@@ -1,0 +1,12 @@
+{
+  "features_max_abs": 0.0,
+  "features_min_cos": 0.9999996423721313,
+  "features_pass": true,
+  "e5_val_predictions_identical": true,
+  "fedavg_val_acc": 0.8514365802382621,
+  "fedavg_val_macro_f1": 0.6805974209261345,
+  "notebook_round20_acc": 0.8514365802382621,
+  "notebook_round20_macro_f1": 0.6805974209261345,
+  "fedavg_pass": 1.0,
+  "all_pass": 1.0
+}

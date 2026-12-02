@@ -1,0 +1,8 @@
+{
+  "file": "seed42_validation_selected_federated_linear_head_E5.pth",
+  "dim": 2816,
+  "mean_min": -7.642513275146484,
+  "mean_max": 3.5050113201141357,
+  "std_min": 0.03269458934664726,
+  "std_max": 2.9714698791503906
+}

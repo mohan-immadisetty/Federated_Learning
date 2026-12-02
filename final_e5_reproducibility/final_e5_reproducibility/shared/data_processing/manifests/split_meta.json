@@ -1,0 +1,72 @@
+{
+  "created_at": "2026-10-12T19:07:01",
+  "created_by": "EfficientNetV2_S_Combined_Rice_Datasets.ipynb (split is model-agnostic)",
+  "seed": 42,
+  "method": "StratifiedGroupKFold(n_splits=20, shuffle=True, random_state=42); strata=canonical_class|source; groups=dup_group; 3 folds test, 3 folds val, rest train",
+  "target_fractions": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "sources": [
+    "bd_rice8",
+    "paddy_doctor",
+    "philippines",
+    "riceleafbd",
+    "sethy"
+  ],
+  "class_names": [
+    "bacterial_leaf_blight",
+    "bacterial_leaf_streak",
+    "bacterial_panicle_blight",
+    "bakanae",
+    "blast",
+    "brown_spot",
+    "dead_heart",
+    "downy_mildew",
+    "false_smut",
+    "grassy_stunt_virus",
+    "healthy",
+    "hispa",
+    "leaf_scald",
+    "narrow_brown_spot",
+    "ragged_stunt_virus",
+    "sheath_blight",
+    "sheath_rot",
+    "stem_rot",
+    "tungro"
+  ],
+  "mapping_sha256": "da892aa212099fff2a2698112fe653c21aa4861b630860445ae049f50c7a2874",
+  "manifest_sha256": "65bf37f2a7907459d37404507b8be16759f26dda3294cc458f766022ef94c1f9",
+  "dedupe": {
+    "exact": "md5",
+    "near": "256-bit dihedral dHash <= 8 bits AND 16x16 RGB thumbnail MAE <= 3.0",
+    "groups_with_2plus_images": 1096,
+    "images_in_groups": 7651,
+    "largest_group": 60,
+    "cross_source_groups": 351,
+    "images_in_cross_source_groups": 3760,
+    "mixed_label_groups": 24,
+    "hash_candidates": 56265,
+    "confirmed_pairs": 54731
+  },
+  "files_found": 21731,
+  "non_image_files_ignored": 0,
+  "excluded": {
+    "exact_duplicate": 1349,
+    "label_conflict_exact_duplicate": 46,
+    "label_conflict_near_duplicate": 33
+  },
+  "split_counts": {
+    "train": 14212,
+    "test": 3047,
+    "val": 3044,
+    "excluded": 1428
+  },
+  "versions": {
+    "sklearn": "1.9.1",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "pillow": "12.3.0"
+  }
+}

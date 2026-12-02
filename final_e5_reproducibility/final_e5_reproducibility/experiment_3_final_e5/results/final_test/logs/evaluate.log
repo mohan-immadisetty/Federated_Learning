@@ -1,0 +1,7 @@
+hash gate OK: protocol + 3 raw prediction files + 3 test feature files match committed hashes (labels not yet read)
+test labels read once from combined_manifest.csv -> restricted_labels/test_labels.csv (n=2793, sha f3b4c15656bc)
+FedAvg seed-42 consistency: agreement 0.99928 (2 differ) vs notebook; labels identical True -> matched comparison REPORTED
+seed 42: E5 acc 0.9234 mF1 0.8958 | FedAvg acc 0.8582 mF1 0.6739
+seed 43: E5 acc 0.9345 mF1 0.8981 | FedAvg acc 0.8596 mF1 0.6847
+seed 44: E5 acc 0.9252 mF1 0.8754 | FedAvg acc 0.8478 mF1 0.6564
+outputs written: restricted_labels/test_labels.csv, fedavg_consistency_check.json, test_metrics_by_seed.json, per_class_metrics.csv, per_client_metrics.csv, bootstrap_intervals.json, confusion_matrices.json, final_comparison.csv, test_predictions_e5_seed42.csv, test_predictions_e5_seed43.csv, test_predictions_e5_seed44.csv, test_predictions_fedavg_seed42.csv, test_predictions_fedavg_seed43.csv, test_predictions_fedavg_seed44.csv

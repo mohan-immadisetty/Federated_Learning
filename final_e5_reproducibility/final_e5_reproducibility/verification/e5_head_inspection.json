@@ -1,0 +1,298 @@
+{
+  "seed42_validation_selected_federated_linear_head_E5.pth": {
+    "keys": [
+      "weight",
+      "bias",
+      "feature_set",
+      "feat_mean",
+      "feat_std",
+      "round",
+      "train_manifest",
+      "class_names",
+      "base_checkpoint",
+      "base_checkpoint_sha256",
+      "note"
+    ],
+    "feat_mean": {
+      "shape": [
+        2816
+      ],
+      "dtype": "torch.float32",
+      "min": -7.642513275146484,
+      "max": 3.5050113201141357,
+      "mean": -0.02893776260316372
+    },
+    "feat_std": {
+      "shape": [
+        2816
+      ],
+      "dtype": "torch.float32",
+      "min": 0.03269458934664726,
+      "max": 2.9714698791503906,
+      "mean": 0.5932753086090088
+    },
+    "weight": {
+      "shape": [
+        19,
+        2816
+      ],
+      "dtype": "torch.float32",
+      "min": -0.06370368599891663,
+      "max": 0.07275485247373581,
+      "mean": -0.0009427214390598238
+    },
+    "bias": {
+      "shape": [
+        19
+      ],
+      "dtype": "torch.float32",
+      "min": -0.02142403833568096,
+      "max": 0.021886970847845078,
+      "mean": -0.005406517535448074
+    },
+    "class_names": [
+      "bacterial_leaf_blight",
+      "bacterial_leaf_streak",
+      "bacterial_panicle_blight",
+      "bakanae",
+      "blast",
+      "brown_spot",
+      "dead_heart",
+      "downy_mildew",
+      "false_smut",
+      "grassy_stunt_virus",
+      "healthy",
+      "hispa",
+      "leaf_scald",
+      "narrow_brown_spot",
+      "ragged_stunt_virus",
+      "sheath_blight",
+      "sheath_rot",
+      "stem_rot",
+      "tungro"
+    ],
+    "round": 80
+  },
+  "seed43_best_head.pth": {
+    "keys": [
+      "weight",
+      "bias",
+      "feature_set",
+      "feat_mean",
+      "feat_std",
+      "round",
+      "train_manifest",
+      "class_names",
+      "base_checkpoint",
+      "base_checkpoint_sha256",
+      "note"
+    ],
+    "feat_mean": {
+      "shape": [
+        2816
+      ],
+      "dtype": "torch.float32",
+      "min": -7.642513275146484,
+      "max": 3.5050113201141357,
+      "mean": -0.035961542278528214
+    },
+    "feat_std": {
+      "shape": [
+        2816
+      ],
+      "dtype": "torch.float32",
+      "min": 0.03996466472744942,
+      "max": 2.9714698791503906,
+      "mean": 0.6006395816802979
+    },
+    "weight": {
+      "shape": [
+        19,
+        2816
+      ],
+      "dtype": "torch.float32",
+      "min": -0.1401577740907669,
+      "max": 0.15987223386764526,
+      "mean": -0.0007908733678050339
+    },
+    "bias": {
+      "shape": [
+        19
+      ],
+      "dtype": "torch.float32",
+      "min": -0.034127313643693924,
+      "max": 0.034969866275787354,
+      "mean": -0.008883222006261349
+    },
+    "class_names": [
+      "bacterial_leaf_blight",
+      "bacterial_leaf_streak",
+      "bacterial_panicle_blight",
+      "bakanae",
+      "blast",
+      "brown_spot",
+      "dead_heart",
+      "downy_mildew",
+      "false_smut",
+      "grassy_stunt_virus",
+      "healthy",
+      "hispa",
+      "leaf_scald",
+      "narrow_brown_spot",
+      "ragged_stunt_virus",
+      "sheath_blight",
+      "sheath_rot",
+      "stem_rot",
+      "tungro"
+    ],
+    "round": 250
+  },
+  "seed44_best_head.pth": {
+    "keys": [
+      "weight",
+      "bias",
+      "feature_set",
+      "feat_mean",
+      "feat_std",
+      "round",
+      "train_manifest",
+      "class_names",
+      "base_checkpoint",
+      "base_checkpoint_sha256",
+      "note"
+    ],
+    "feat_mean": {
+      "shape": [
+        2816
+      ],
+      "dtype": "torch.float32",
+      "min": -7.642513275146484,
+      "max": 3.5050113201141357,
+      "mean": -0.025716938078403473
+    },
+    "feat_std": {
+      "shape": [
+        2816
+      ],
+      "dtype": "torch.float32",
+      "min": 0.031176263466477394,
+      "max": 2.9714698791503906,
+      "mean": 0.5921052694320679
+    },
+    "weight": {
+      "shape": [
+        19,
+        2816
+      ],
+      "dtype": "torch.float32",
+      "min": -0.25432589650154114,
+      "max": 0.2714393138885498,
+      "mean": -0.0008342544315382838
+    },
+    "bias": {
+      "shape": [
+        19
+      ],
+      "dtype": "torch.float32",
+      "min": -0.04783675819635391,
+      "max": 0.05083520710468292,
+      "mean": -0.011950080282986164
+    },
+    "class_names": [
+      "bacterial_leaf_blight",
+      "bacterial_leaf_streak",
+      "bacterial_panicle_blight",
+      "bakanae",
+      "blast",
+      "brown_spot",
+      "dead_heart",
+      "downy_mildew",
+      "false_smut",
+      "grassy_stunt_virus",
+      "healthy",
+      "hispa",
+      "leaf_scald",
+      "narrow_brown_spot",
+      "ragged_stunt_virus",
+      "sheath_blight",
+      "sheath_rot",
+      "stem_rot",
+      "tungro"
+    ],
+    "round": 640
+  },
+  "best_validated_federated_linear_head_E5.pth": {
+    "keys": [
+      "weight",
+      "bias",
+      "feature_set",
+      "feat_mean",
+      "feat_std",
+      "round",
+      "train_manifest",
+      "class_names",
+      "base_checkpoint",
+      "base_checkpoint_sha256",
+      "note"
+    ],
+    "feat_mean": {
+      "shape": [
+        2816
+      ],
+      "dtype": "torch.float32",
+      "min": -7.642513275146484,
+      "max": 3.5050113201141357,
+      "mean": -0.02893776260316372
+    },
+    "feat_std": {
+      "shape": [
+        2816
+      ],
+      "dtype": "torch.float32",
+      "min": 0.03269458934664726,
+      "max": 2.9714698791503906,
+      "mean": 0.5932753086090088
+    },
+    "weight": {
+      "shape": [
+        19,
+        2816
+      ],
+      "dtype": "torch.float32",
+      "min": -0.06370368599891663,
+      "max": 0.07275485247373581,
+      "mean": -0.0009427214390598238
+    },
+    "bias": {
+      "shape": [
+        19
+      ],
+      "dtype": "torch.float32",
+      "min": -0.02142403833568096,
+      "max": 0.021886970847845078,
+      "mean": -0.005406517535448074
+    },
+    "class_names": [
+      "bacterial_leaf_blight",
+      "bacterial_leaf_streak",
+      "bacterial_panicle_blight",
+      "bakanae",
+      "blast",
+      "brown_spot",
+      "dead_heart",
+      "downy_mildew",
+      "false_smut",
+      "grassy_stunt_virus",
+      "healthy",
+      "hispa",
+      "leaf_scald",
+      "narrow_brown_spot",
+      "ragged_stunt_virus",
+      "sheath_blight",
+      "sheath_rot",
+      "stem_rot",
+      "tungro"
+    ],
+    "round": 80
+  }
+}

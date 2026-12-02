@@ -1,0 +1,3 @@
+618231fcfbd6990cd48a47e7f5a210063a025ed16a140bb82c743daa575bf298 *rice_v3_pack/features_dinov2-base.npy
+8f7f434d8ff78d2e159a045a845740cc573484b97b7cb06eb1d8c816d13b040a *rice_v3_pack/manifest.csv
+DINOv2 sha OK (coverage of all 14,212 train + 2,854 val md5s verified in audit; head script KeyErrors on any miss)

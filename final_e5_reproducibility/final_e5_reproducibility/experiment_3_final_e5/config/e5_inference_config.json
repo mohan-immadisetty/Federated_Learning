@@ -1,0 +1,28 @@
+{
+  "experiment": "Final E5 (EfficientNetV2-S + DINOv2-base, v1 policy)",
+  "primary_seed42_head": "experiment_3_final_e5/checkpoints/heads/seed42_validation_selected_federated_linear_head_E5.pth",
+  "model_components": "experiment_3_final_e5/checkpoints/model_components/seed42_validation_selected_model_components.json",
+  "feature_normalization": {
+    "note": "feat_mean and feat_std are stored inside the head .pth and also exported as .npy/.json in experiment_3_final_e5/feature_normalization/",
+    "mean_npy": "experiment_3_final_e5/feature_normalization/seed42_validation_selected_federated_linear_head_E5_feat_mean.npy",
+    "std_npy": "experiment_3_final_e5/feature_normalization/seed42_validation_selected_federated_linear_head_E5_feat_std.npy"
+  },
+  "stage1_backbones": {
+    "seed42": "experiment_3_final_e5/checkpoints/backbones/backbone_seed42_best_global.pth",
+    "seed43": "experiment_3_final_e5/checkpoints/backbones/backbone_seed43_best_global.pth",
+    "seed44": "experiment_3_final_e5/checkpoints/backbones/backbone_seed44_best_global.pth"
+  },
+  "external_pretrained_weights": {
+    "efficientnetv2_s": "torchvision EfficientNet_V2_S_Weights.IMAGENET1K_V1",
+    "dinov2_base": "facebook/dinov2-base (Hugging Face)"
+  },
+  "feature_pipeline": {
+    "effnet_input": "Resize 256x256 on md5 384px cache, ImageNet norm, fp16 autocast, avgpool features 1280-d",
+    "dinov2_input": "original image, EXIF transpose, RGB, bicubic 224x224, ImageNet norm, fp16 autocast, [CLS, mean patch] 1536-d",
+    "concat_dim": 2816,
+    "normalization": "z = ([x1,x2]-feat_mean)/feat_std, federatedly computed from training client sums",
+    "classifier": "linear head: logits = z @ weight.T + bias, argmax over 19 classes"
+  },
+  "class_names_file": "shared/data_processing/manifests/class_mapping.csv",
+  "train_manifest": "shared/data_processing/manifests/train_manifest_v1.csv"
+}

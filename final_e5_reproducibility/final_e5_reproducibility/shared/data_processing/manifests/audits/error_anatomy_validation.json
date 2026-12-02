@@ -1,0 +1,44 @@
+{
+  "A_original_checkpoint": {
+    "errors": 424,
+    "out_of_client_space": 224,
+    "top_confusions": {
+      "sethy: bacterial_leaf_blight->tungro": 20,
+      "riceleafbd: bacterial_leaf_blight->blast": 19,
+      "bd_rice8: leaf_scald->tungro": 13,
+      "riceleafbd: tungro->blast": 13,
+      "sethy: bacterial_leaf_blight->bacterial_panicle_blight": 11,
+      "sethy: bacterial_leaf_blight->downy_mildew": 11,
+      "riceleafbd: bacterial_leaf_blight->tungro": 10,
+      "sethy: bacterial_leaf_blight->bacterial_leaf_streak": 10,
+      "bd_rice8: bacterial_leaf_blight->tungro": 9,
+      "bd_rice8: leaf_scald->downy_mildew": 9,
+      "philippines: ragged_stunt_virus->bacterial_panicle_blight": 9,
+      "sethy: bacterial_leaf_blight->dead_heart": 9,
+      "riceleafbd: tungro->bacterial_leaf_blight": 8,
+      "bd_rice8: blast->tungro": 7,
+      "bd_rice8: leaf_scald->blast": 7
+    }
+  },
+  "ccvr_relu_tukey_equal2000": {
+    "errors": 379,
+    "out_of_client_space": 217,
+    "top_confusions": {
+      "sethy: bacterial_leaf_blight->sheath_rot": 44,
+      "sethy: bacterial_leaf_blight->ragged_stunt_virus": 34,
+      "riceleafbd: bacterial_leaf_blight->blast": 14,
+      "riceleafbd: bacterial_leaf_blight->tungro": 9,
+      "riceleafbd: tungro->bacterial_leaf_blight": 9,
+      "riceleafbd: tungro->blast": 8,
+      "riceleafbd: tungro->leaf_scald": 8,
+      "sethy: bacterial_leaf_blight->downy_mildew": 8,
+      "sethy: blast->leaf_scald": 8,
+      "riceleafbd: bacterial_leaf_blight->sheath_blight": 7,
+      "paddy_doctor: hispa->healthy": 6,
+      "riceleafbd: healthy->blast": 6,
+      "riceleafbd: tungro->narrow_brown_spot": 6,
+      "bd_rice8: narrow_brown_spot->brown_spot": 5,
+      "paddy_doctor: downy_mildew->healthy": 5
+    }
+  }
+}

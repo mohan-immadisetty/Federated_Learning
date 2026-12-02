@@ -1,0 +1,28 @@
+DINOv2 embeddings: dim 1536; train 14212, val 3044, test 3047
+split  threshold  images_with_train_neighbor  of_which_already_excluded  new_not_excluded  new_cross_client
+  val      0.950                        1919                        173              1746                82
+  val      0.970                        1374                        163              1211                50
+  val      0.985                         458                        115               343                 8
+ test      0.950                        1899                        231              1668                66
+ test      0.970                        1351                        217              1134                26
+ test      0.985                         461                        152               309                 1
+label audit flags: {('high', 'already excluded from all splits by the original split builder (retain exclusion)'): 79, ('low', 'manual review (do not relabel automatically)'): 322, ('medium', 'manual review'): 140}
+philippines r__ classes vs sethy (train):
+ philippines_class  n  median_max_cos_to_any_sethy  frac_ge_0_90  frac_ge_0_95
+           bakanae 70                        0.529         0.000         0.000
+          stem_rot 70                        0.544         0.000         0.000
+        false_smut 69                        0.682         0.000         0.000
+grassy_stunt_virus 70                        0.702         0.000         0.000
+ragged_stunt_virus 70                        0.586         0.000         0.000
+     sheath_blight 68                        0.718         0.000         0.000
+        sheath_rot 60                        0.618         0.433         0.283
+image quality by source:
+                 n  median_w  median_h  aspect_max  blur_median  blur_p01  brightness_median
+source                                                                                      
+bd_rice8      1559    1200.0    1600.0         3.3        525.4      92.1              114.2
+paddy_doctor  8780     480.0     640.0         1.3       3348.9     467.5              133.9
+philippines   1646     224.0     224.0         1.0        578.0      16.5              128.5
+riceleafbd    1214    1120.0    1600.0         4.4        741.3      74.0              104.2
+sethy         4057     300.0     300.0         1.5        163.1       6.1              124.3
+kNN(k=10) separability on validation, FL_backbone_avgpool: acc 0.9001 macroF1 0.8186
+kNN(k=10) separability on validation, DINOv2_base_frozen: acc 0.8816 macroF1 0.8568

@@ -1,0 +1,16 @@
+bd_rice8      train n= 1282 order=True ids=True y=True max|d|=0.00e+00 mean|d|=0.00e+00 bias=+0.0e+00 min_cos=0.9999996 exact=1.000 -> PASS
+bd_rice8      val   n=  268 order=True ids=True y=True max|d|=0.00e+00 mean|d|=0.00e+00 bias=+0.0e+00 min_cos=0.9999997 exact=1.000 -> PASS
+  base_checkpoint_sha256 equal: True
+paddy_doctor  train n= 7222 order=True ids=True y=True max|d|=0.00e+00 mean|d|=0.00e+00 bias=+0.0e+00 min_cos=0.9999996 exact=1.000 -> PASS
+paddy_doctor  val   n= 1502 order=True ids=True y=True max|d|=0.00e+00 mean|d|=0.00e+00 bias=+0.0e+00 min_cos=0.9999996 exact=1.000 -> PASS
+  base_checkpoint_sha256 equal: True
+philippines   train n= 1357 order=True ids=True y=True max|d|=0.00e+00 mean|d|=0.00e+00 bias=+0.0e+00 min_cos=0.9999996 exact=1.000 -> PASS
+philippines   val   n=  277 order=True ids=True y=True max|d|=0.00e+00 mean|d|=0.00e+00 bias=+0.0e+00 min_cos=0.9999997 exact=1.000 -> PASS
+  base_checkpoint_sha256 equal: True
+riceleafbd    train n=  997 order=True ids=True y=True max|d|=0.00e+00 mean|d|=0.00e+00 bias=+0.0e+00 min_cos=0.9999996 exact=1.000 -> PASS
+riceleafbd    val   n=  217 order=True ids=True y=True max|d|=0.00e+00 mean|d|=0.00e+00 bias=+0.0e+00 min_cos=0.9999996 exact=1.000 -> PASS
+  base_checkpoint_sha256 equal: True
+sethy         train n= 3354 order=True ids=True y=True max|d|=0.00e+00 mean|d|=0.00e+00 bias=+0.0e+00 min_cos=0.9999996 exact=1.000 -> PASS
+sethy         val   n=  590 order=True ids=True y=True max|d|=0.00e+00 mean|d|=0.00e+00 bias=+0.0e+00 min_cos=0.9999997 exact=1.000 -> PASS
+  base_checkpoint_sha256 equal: True
+PARITY PASS

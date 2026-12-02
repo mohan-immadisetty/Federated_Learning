@@ -1,0 +1,6 @@
+test bd_rice8: 252
+test paddy_doctor: 1466
+test philippines: 278
+test riceleafbd: 214
+test sethy: 583
+{"split": "test", "n": 2793, "checkpoint": "D:\\rice\\outputs\\fedavg_masked_local_loss_efficientnetv2_s\\experiments\\20261021_132145\\B_masked_ce_seed44\\best_global.pth", "checkpoint_sha256": "4e6ee5d1134f36b3fdfe0eee007bc8358e2fdc0501833c9552e567253c749049", "arm": "B_masked_ce", "seed": 44, "round": 19, "procedure": "Resize 256x256 on md5 384px cache, ckpt mean/std, eval, fp16 autocast, batch 32 per client in manifest order, avgpool; logits = ckpt classifier, same pass", "label_columns_read": false, "seconds": 14.5, "peak_gpu_gib": 0.25}

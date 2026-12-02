@@ -1,0 +1,9 @@
+{
+  "arm": "B_masked_ce",
+  "seed": 44,
+  "rounds_run": 20,
+  "best_round": 19,
+  "stopped_early": false,
+  "train_minutes": 248.29,
+  "init_hash": "41750a8e8cc41621247afbfbfbfb7e1378ccd8b052f090c061e246c778c8c6da"
+}

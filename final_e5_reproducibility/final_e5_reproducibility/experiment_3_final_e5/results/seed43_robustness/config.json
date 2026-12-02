@@ -1,0 +1,39 @@
+{
+  "exp_id": "E5_bb_seed43",
+  "created": "2026-10-21T22:59:03",
+  "args": {
+    "exp_id": "E5_bb_seed43",
+    "features": "concat",
+    "train_manifest": "v1",
+    "lr": 0.001,
+    "max_rounds": 3000,
+    "eval_every": 10,
+    "patience_rounds": 300,
+    "weight_decay": 0.0,
+    "family_weight_power": 0.5,
+    "seed": 42,
+    "note": "Option D: frozen E5 config; EffNet backbone = FedAvg B_masked_ce seed 43 (20261021_132145, round 19); head seed 42 (no-op)",
+    "fl_cache_dir": "D:\\rice\\outputs\\model_improvement_research\\experiments\\E5_backbone_seed43_44_20261021\\features\\seed43",
+    "base_ckpt": "D:\\rice\\outputs\\fedavg_masked_local_loss_efficientnetv2_s\\experiments\\20261021_132145\\B_masked_ce_seed43\\best_global.pth"
+  },
+  "algorithm": "FedSGD + server Adam (FedAdam, 1 local full-batch gradient step, full participation)",
+  "feature_dim": 2816,
+  "train_manifest_sha": "5cceb15f0f60befc836bdd1c3463dba5e63e8504254e0db46843a28fa0f5d132",
+  "n_train": {
+    "bd_rice8": 1282,
+    "paddy_doctor": 7222,
+    "philippines": 1331,
+    "riceleafbd": 997,
+    "sethy": 3230
+  },
+  "rounds_run": 550,
+  "best_round": 250,
+  "upload_per_client_per_round_kb": 209.1,
+  "total_upload_mb_to_best": 255.2,
+  "strict_subset": {
+    "rule": "val images with DINOv2 cosine < 0.985 to every v0 training image",
+    "n": 2511
+  },
+  "runtime_s": 30.3,
+  "test_used": false
+}

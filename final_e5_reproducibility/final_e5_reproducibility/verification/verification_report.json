@@ -1,0 +1,121 @@
+{
+  "package": "D:\\rice\\final_e5_reproducibility",
+  "file_count": 346,
+  "total_bytes": 2406173200,
+  "required_checks": [
+    {
+      "check": "required_files_present",
+      "ok": true,
+      "detail": {
+        "missing": []
+      }
+    },
+    {
+      "check": "e5_backbones_present",
+      "ok": true,
+      "detail": {
+        "paths": [
+          "experiment_3_final_e5\\checkpoints\\backbones\\backbone_seed42_best_global.pth",
+          "experiment_3_final_e5\\checkpoints\\backbones\\backbone_seed43_best_global.pth",
+          "experiment_3_final_e5\\checkpoints\\backbones\\backbone_seed44_best_global.pth"
+        ]
+      }
+    },
+    {
+      "check": "normalization_stats_present",
+      "ok": true,
+      "detail": {
+        "files": [
+          "best_validated_federated_linear_head_E5_feat_mean.npy",
+          "seed42_validation_selected_federated_linear_head_E5_feat_mean.npy",
+          "seed43_best_head_feat_mean.npy",
+          "seed44_best_head_feat_mean.npy",
+          "best_validated_federated_linear_head_E5_feat_std.npy",
+          "seed42_validation_selected_federated_linear_head_E5_feat_std.npy",
+          "seed43_best_head_feat_std.npy",
+          "seed44_best_head_feat_std.npy"
+        ]
+      }
+    },
+    {
+      "check": "exp1_outputs_present",
+      "ok": true,
+      "detail": "seed42 test_predictions.csv"
+    },
+    {
+      "check": "exp2_seed42_outputs_present",
+      "ok": true,
+      "detail": "seed42 test_predictions.csv"
+    },
+    {
+      "check": "exp2_seed43_outputs_present",
+      "ok": true,
+      "detail": "seed43 round_history.csv"
+    },
+    {
+      "check": "e5_final_test_present",
+      "ok": true,
+      "detail": "final_test test_metrics_by_seed.json"
+    },
+    {
+      "check": "python_compile_static",
+      "ok": true,
+      "detail": {
+        "errors": [],
+        "checked": 33
+      }
+    },
+    {
+      "check": "absolute_path_scan",
+      "ok": true,
+      "detail": {
+        "files_with_absolute_or_colab_paths": [
+          "experiment_1_fedavg_standard_ce\\config\\experiment_config_seed42.json",
+          "experiment_1_fedavg_standard_ce\\results\\run_20261014_104304\\experiment_config.json",
+          "experiment_1_fedavg_standard_ce\\results\\run_20261014_104304\\experiment_results.json",
+          "experiment_2_fedavg_masked_local_loss\\code\\FedAvg_Masked_Local_Loss_EfficientNetV2S.ipynb",
+          "experiment_2_fedavg_masked_local_loss\\code\\FedAvg_Masked_Local_Loss_EfficientNetV2S.workspace.ipynb",
+          "experiment_2_fedavg_masked_local_loss\\config\\experiment_config_seed42.json",
+          "experiment_2_fedavg_masked_local_loss\\config\\experiment_config_seed43_44.json",
+          "experiment_2_fedavg_masked_local_loss\\results\\run_20261014_104304\\experiment_config.json",
+          "experiment_2_fedavg_masked_local_loss\\results\\run_20261014_104304\\experiment_results.json",
+          "experiment_2_fedavg_masked_local_loss\\results\\run_20261021_132145\\experiment_config.json",
+          "experiment_3_final_e5\\config\\E5_bb_seed43_config.json",
+          "experiment_3_final_e5\\config\\E5_bb_seed44_config.json",
+          "experiment_3_final_e5\\feature_normalization\\best_validated_model_components.json",
+          "experiment_3_final_e5\\feature_normalization\\seed42_validation_selected_model_components.json",
+          "experiment_3_final_e5\\checkpoints\\model_components\\best_validated_model_components.json",
+          "experiment_3_final_e5\\checkpoints\\model_components\\seed42_validation_selected_model_components.json",
+          "experiment_3_final_e5\\logs\\backbone_robustness\\checkpoint_verification.json",
+          "experiment_3_final_e5\\results\\final_test\\artifact_manifest.json",
+          "experiment_3_final_e5\\results\\seed43_robustness\\config.json",
+          "experiment_3_final_e5\\results\\seed44_robustness\\config.json",
+          "experiment_3_final_e5\\results\\final_test\\features\\test_seed42_effnet.json",
+          "experiment_3_final_e5\\results\\final_test\\features\\test_seed43_effnet.json",
+          "experiment_3_final_e5\\results\\final_test\\features\\test_seed44_effnet.json",
+          "experiment_3_final_e5\\results\\final_test\\parity\\val_seed42_effnet.json",
+          "experiment_3_final_e5\\results\\final_test\\preflight\\preflight_report.json",
+          "experiment_3_final_e5\\results\\final_test\\backbone_robustness_features\\seed43\\extraction_info.json",
+          "experiment_3_final_e5\\results\\final_test\\backbone_robustness_features\\seed44\\extraction_info.json",
+          "experiment_3_final_e5\\results\\seed42_validation\\repro_check\\config.json",
+          "experiment_3_final_e5\\results\\seed43_robustness\\_verification\\verification.json",
+          "experiment_3_final_e5\\results\\seed44_robustness\\_verification\\verification.json"
+        ],
+        "count": 30
+      }
+    }
+  ],
+  "missing_or_unverifiable": [
+    "Raw image datasets are not included (external).",
+    "Pretrained EfficientNetV2-S ImageNet weights not redistributed (external).",
+    "Pretrained DINOv2-base weights not redistributed (external).",
+    "Historical scripts/configs/logs contain original D:\\rice\\... paths; rerun requires local path remapping.",
+    "Restricted E5 test labels are included from evidence package; redistribution/public release must be checked against dataset/journal policy.",
+    "No retraining or output regeneration performed; package is copy-only verification bundle."
+  ],
+  "notes": [
+    "Absolute-path scan is informational: copied historical logs/configs/scripts may contain original machine paths; this is expected and documented.",
+    "Fixed package-local copy corruption in research_extract_fl_features.py (stray first-line prefix). Original source files in D:\\rice were not modified by this fix; the issue was detected in copied files and corrected inside final_e5_reproducibility only.",
+    "Removed __pycache__ directories from the final package and regenerated checksums/tree."
+  ]
+}

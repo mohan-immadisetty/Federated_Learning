@@ -1,0 +1,52 @@
+  OK   combined_manifest sha
+  OK   class_mapping.csv sha
+  OK   19 classes in split_meta  [da892aa21209]
+  OK   manifest v1 sha
+  OK   DINOv2 features sha
+  OK   DINOv2 run_info: dinov2-base, 224px, 21731 rows, md5_verified
+  OK   seed42 backbone sha  [3cba13a51f45]
+  OK   seed42 backbone identity (arm/seed/round/arch/mapping/split/classes)
+  OK   seed42 head sha  [557380ece804]
+  OK   seed42 head content (concat, v1, 19x2816, mean/std 2816, classes, round==config best_round)
+  OK   seed42 head -> backbone association
+  OK   seed42 head frozen E5 config
+  OK   seed42 train/val cache -> backbone association
+  OK   seed43 backbone sha  [f5660938a2d5]
+  OK   seed43 backbone identity (arm/seed/round/arch/mapping/split/classes)
+  OK   seed43 head sha  [0f09d0de59b0]
+  OK   seed43 head content (concat, v1, 19x2816, mean/std 2816, classes, round==config best_round)
+  OK   seed43 head -> backbone association
+  OK   seed43 head frozen E5 config
+  OK   seed43 train/val cache -> backbone association
+  OK   seed44 backbone sha  [4e6ee5d1134f]
+  OK   seed44 backbone identity (arm/seed/round/arch/mapping/split/classes)
+  OK   seed44 head sha  [6467f875c307]
+  OK   seed44 head content (concat, v1, 19x2816, mean/std 2816, classes, round==config best_round)
+  OK   seed44 head -> backbone association
+  OK   seed44 head frozen E5 config
+  OK   seed44 train/val cache -> backbone association
+  OK   re-audit exclusion list identical in both FedAvg experiments  [444]
+  OK   test before exclusion = 3047  [3047]
+  OK   test exclusions from list = 254 (all in test split)
+  OK   val after exclusion = 2854
+  OK   official test n = 2793  [2793]
+  OK   test image_path and md5 unique
+  OK   excluded leak images belong only to val/test
+  OK   no md5 shared train/val
+  OK   no dup_group shared train/val
+  OK   no md5 shared train/test
+  OK   no dup_group shared train/test
+  OK   no md5 shared val/test
+  OK   no dup_group shared val/test
+  OK   no image_path in two splits
+  FAIL rice_v3_pack/manifest.csv md5 unique and idx 0..21730
+  OK   DINOv2 covers every official test md5
+  OK   DINOv2 covers every v0 train md5
+  OK   384-px md5 image cache present for every test image
+  OK   official test IDs == FedAvg notebook seed-42 test IDs
+  OK   official test IDs == head_only_test_evaluation IDs
+  OK   strict rule excludes 309 official test images  [309]
+  OK   strict exclusions == Stage-1 audit list (cos>=0.985, not already excluded)  [309]
+  OK   no pre-existing EfficientNet test features (fresh extraction required)  [0]
+{"test_split_before_exclusion": 3047, "excluded_by_reaudit": 254, "official": 2793, "strict": 2484, "strict_excluded": 309, "families_official": 2147, "per_client": {"bd_rice8": 252, "paddy_doctor": 1466, "philippines": 278, "riceleafbd": 214, "sethy": 583}}
+PREFLIGHT FAIL

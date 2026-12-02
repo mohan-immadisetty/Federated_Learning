@@ -1,0 +1,10 @@
+[wrapper] WS -> D:\rice\outputs\model_improvement_research\experiments\E5_backbone_seed43_44_20261021
+[E5_bb_seed43] round    0 val acc 0.1293 mF1 0.0121 | strict acc 0.1402 mF1 0.0129 | best rNone mF1 -1.0000
+[E5_bb_seed43] round  100 val acc 0.9306 mF1 0.8905 | strict acc 0.9247 mF1 0.8956 | best r100 mF1 0.8905
+[E5_bb_seed43] round  200 val acc 0.9352 mF1 0.8986 | strict acc 0.9295 mF1 0.9055 | best r140 mF1 0.8988
+[E5_bb_seed43] round  300 val acc 0.9373 mF1 0.9007 | strict acc 0.9315 mF1 0.9074 | best r250 mF1 0.9012
+[E5_bb_seed43] round  400 val acc 0.9366 mF1 0.8993 | strict acc 0.9311 mF1 0.9061 | best r250 mF1 0.9012
+[E5_bb_seed43] round  500 val acc 0.9366 mF1 0.8993 | strict acc 0.9311 mF1 0.9061 | best r250 mF1 0.9012
+[E5_bb_seed43] stop: no val macro-F1 gain for 300 rounds
+[E5_bb_seed43] BEST round 250: val acc 0.9366 mF1 0.9012 wF1 0.9397 zeroRec 0 | strict (n=2511) acc 0.9307 mF1 0.9079 | clients {"bd_rice8": 0.851, "paddy_doctor": 0.968, "philippines": 0.946, "riceleafbd": 0.899, "sethy": 0.905} | 30.3s
+exit 0 wall 37 s

@@ -1,0 +1,31 @@
+{
+  "checkpoint": "D:\\rice\\outputs\\fedavg_masked_local_loss_efficientnetv2_s\\experiments\\20261021_132145\\B_masked_ce_seed44\\best_global.pth",
+  "checkpoint_sha256": "4e6ee5d1134f36b3fdfe0eee007bc8358e2fdc0501833c9552e567253c749049",
+  "arm": "B_masked_ce",
+  "seed": 44,
+  "round": 19,
+  "counts": {
+    "bd_rice8": {
+      "train": 1282,
+      "val": 268
+    },
+    "paddy_doctor": {
+      "train": 7222,
+      "val": 1502
+    },
+    "philippines": {
+      "train": 1357,
+      "val": 277
+    },
+    "riceleafbd": {
+      "train": 997,
+      "val": 217
+    },
+    "sethy": {
+      "train": 3354,
+      "val": 590
+    }
+  },
+  "test_images": 0,
+  "peak_gpu_gib": 0.242
+}

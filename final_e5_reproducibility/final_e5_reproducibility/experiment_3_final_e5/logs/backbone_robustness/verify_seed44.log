@@ -1,0 +1,16 @@
+  OK  frozen_args_identical
+  OK  train_manifest_sha
+  OK  feature_dim_2816
+  OK  test_used_false
+  OK  n_train_identical
+  OK  head_backbone_sha
+  OK  head_round_eq_config
+  OK  head_shape
+  OK  n_val_2854_unique
+  OK  val_ids_identical_to_E5
+  OK  labels_identical_to_E5
+  OK  strict_ids_identical_to_E5
+  OK  official_metrics_match_json
+  OK  strict_metrics_match_json
+{"rec": {"official": {"n": 2854, "correct": 2687, "accuracy": 0.9414856341976173, "macro_f1": 0.8935147027896534, "n_classes_with_support": 19}, "strict": {"n": 2511, "correct": 2350, "accuracy": 0.9358821186778176, "macro_f1": 0.8935502675419646, "n_classes_with_support": 19}}, "per_client": {"bd_rice8": 0.8992537313432836, "paddy_doctor": 0.9700399467376831, "philippines": 0.9422382671480144, "riceleafbd": 0.9170506912442397, "sethy": 0.8966101694915254}, "best_round": 640, "rounds_run": 940}
+VERIFY PASS

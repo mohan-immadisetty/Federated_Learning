@@ -1,0 +1,2 @@
+seed,acc_diff,acc_diff_ci,macro_f1_diff,macro_f1_diff_ci,b_wins_both_bootstrap_share,acc_supported,f1_supported
+42,0.008234872896527023,"(np.float64(-0.0067), np.float64(0.0229))",0.2092470481226455,"(np.float64(0.1669), np.float64(0.2407))",0.867,False,True

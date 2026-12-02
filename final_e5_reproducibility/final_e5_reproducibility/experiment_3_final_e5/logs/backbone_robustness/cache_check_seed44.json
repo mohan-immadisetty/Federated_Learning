@@ -1,0 +1,144 @@
+{
+  "all_pass": true,
+  "checkpoint_sha256": "4e6ee5d1134f36b3fdfe0eee007bc8358e2fdc0501833c9552e567253c749049",
+  "results": {
+    "bd_rice8/train": {
+      "n": 1282,
+      "ids_same_order": true,
+      "labels_same": true,
+      "shape": [
+        1282,
+        1280
+      ],
+      "dtype": "torch.float16",
+      "finite": true,
+      "mean_cos_vs_seed42": 0.49235114455223083,
+      "pass": true
+    },
+    "bd_rice8/val": {
+      "n": 268,
+      "ids_same_order": true,
+      "labels_same": true,
+      "shape": [
+        268,
+        1280
+      ],
+      "dtype": "torch.float16",
+      "finite": true,
+      "mean_cos_vs_seed42": 0.48326531052589417,
+      "pass": true
+    },
+    "paddy_doctor/train": {
+      "n": 7222,
+      "ids_same_order": true,
+      "labels_same": true,
+      "shape": [
+        7222,
+        1280
+      ],
+      "dtype": "torch.float16",
+      "finite": true,
+      "mean_cos_vs_seed42": 0.5812028050422668,
+      "pass": true
+    },
+    "paddy_doctor/val": {
+      "n": 1502,
+      "ids_same_order": true,
+      "labels_same": true,
+      "shape": [
+        1502,
+        1280
+      ],
+      "dtype": "torch.float16",
+      "finite": true,
+      "mean_cos_vs_seed42": 0.5749618411064148,
+      "pass": true
+    },
+    "philippines/train": {
+      "n": 1357,
+      "ids_same_order": true,
+      "labels_same": true,
+      "shape": [
+        1357,
+        1280
+      ],
+      "dtype": "torch.float16",
+      "finite": true,
+      "mean_cos_vs_seed42": 0.5382954478263855,
+      "pass": true
+    },
+    "philippines/val": {
+      "n": 277,
+      "ids_same_order": true,
+      "labels_same": true,
+      "shape": [
+        277,
+        1280
+      ],
+      "dtype": "torch.float16",
+      "finite": true,
+      "mean_cos_vs_seed42": 0.517852783203125,
+      "pass": true
+    },
+    "riceleafbd/train": {
+      "n": 997,
+      "ids_same_order": true,
+      "labels_same": true,
+      "shape": [
+        997,
+        1280
+      ],
+      "dtype": "torch.float16",
+      "finite": true,
+      "mean_cos_vs_seed42": 0.47649550437927246,
+      "pass": true
+    },
+    "riceleafbd/val": {
+      "n": 217,
+      "ids_same_order": true,
+      "labels_same": true,
+      "shape": [
+        217,
+        1280
+      ],
+      "dtype": "torch.float16",
+      "finite": true,
+      "mean_cos_vs_seed42": 0.4780700206756592,
+      "pass": true
+    },
+    "sethy/train": {
+      "n": 3354,
+      "ids_same_order": true,
+      "labels_same": true,
+      "shape": [
+        3354,
+        1280
+      ],
+      "dtype": "torch.float16",
+      "finite": true,
+      "mean_cos_vs_seed42": 0.6163727045059204,
+      "pass": true
+    },
+    "sethy/val": {
+      "n": 590,
+      "ids_same_order": true,
+      "labels_same": true,
+      "shape": [
+        590,
+        1280
+      ],
+      "dtype": "torch.float16",
+      "finite": true,
+      "mean_cos_vs_seed42": 0.5619628429412842,
+      "pass": true
+    }
+  },
+  "file_sha256": {
+    "extraction_info.json": "b0dd4b5c0c8ff1a5245daa56084ba8e2024dccb223781113d6394be7381e39ed",
+    "features_bd_rice8.pt": "613434a32b39ec44578956e08d44166777bba687685e6ae87dc2ad20864d11d8",
+    "features_paddy_doctor.pt": "415fbc5adae2e4321f3618fe3c1fce81ef99371c3014e7b0ceff8d21576c7b2b",
+    "features_philippines.pt": "635d7a16628bb8c9222a73dbcefcce6c4ca2b32a8ec152c7e0f1897157f0eae2",
+    "features_riceleafbd.pt": "bda0b25b8da81a5c4b95f8523ba36bd9af7c86453eca8d72e9935b7b471b5716",
+    "features_sethy.pt": "ac998cf29dc850831355794611b1ea4932d9e40d3511dc4377ac8fa413a54ab1"
+  }
+}

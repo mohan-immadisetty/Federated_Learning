@@ -1,0 +1,490 @@
+{
+  "created": "2026-10-21T12:52:00",
+  "hashes": {
+    "combined_manifest.csv": "65bf37f2a7907459d37404507b8be16759f26dda3294cc458f766022ef94c1f9",
+    "class_mapping.csv": "4b8790d30a8604b3e586fe277e232d964fef6d5b6508e47b06100820d5585ed4",
+    "split_meta.json": "d7ffd670f71a963623b2a5f7d0166e177e6343bb5af1dc9bb71894c4f8903c8a",
+    "train.csv": "8e0f3fa44c420cfebf11739defd0ee4ed57019ca48c69e808fbecb05f394934a",
+    "val.csv": "1320f5d1625f0d1df67ce50ced63ae36a72571d416de312ada37793b3566d019",
+    "test.csv": "11c741df2ded06fa6d4086c8a8620786649c214958dbc8542f07a193ed6adafc"
+  },
+  "split_sizes": {
+    "train": 14212,
+    "val": 3044,
+    "val_filtered": 2854,
+    "test": 3047,
+    "excluded": 1428
+  },
+  "test_per_client": {
+    "bd_rice8": 275,
+    "paddy_doctor": 1553,
+    "philippines": 291,
+    "riceleafbd": 215,
+    "sethy": 713
+  },
+  "class_totals": [
+    {
+      "class_name": "bacterial_leaf_blight",
+      "train": 1796,
+      "train_independent_families": 873,
+      "val": 370,
+      "val_filtered": 369,
+      "n_clients": 5,
+      "families_per_image": 0.486
+    },
+    {
+      "class_name": "bacterial_leaf_streak",
+      "train": 336,
+      "train_independent_families": 335,
+      "val": 71,
+      "val_filtered": 68,
+      "n_clients": 2,
+      "families_per_image": 0.997
+    },
+    {
+      "class_name": "bacterial_panicle_blight",
+      "train": 234,
+      "train_independent_families": 234,
+      "val": 51,
+      "val_filtered": 51,
+      "n_clients": 1,
+      "families_per_image": 1.0
+    },
+    {
+      "class_name": "bakanae",
+      "train": 70,
+      "train_independent_families": 70,
+      "val": 15,
+      "val_filtered": 15,
+      "n_clients": 1,
+      "families_per_image": 1.0
+    },
+    {
+      "class_name": "blast",
+      "train": 2239,
+      "train_independent_families": 1527,
+      "val": 480,
+      "val_filtered": 471,
+      "n_clients": 4,
+      "families_per_image": 0.682
+    },
+    {
+      "class_name": "brown_spot",
+      "train": 2109,
+      "train_independent_families": 1287,
+      "val": 454,
+      "val_filtered": 421,
+      "n_clients": 5,
+      "families_per_image": 0.61
+    },
+    {
+      "class_name": "dead_heart",
+      "train": 1000,
+      "train_independent_families": 1000,
+      "val": 216,
+      "val_filtered": 208,
+      "n_clients": 1,
+      "families_per_image": 1.0
+    },
+    {
+      "class_name": "downy_mildew",
+      "train": 432,
+      "train_independent_families": 430,
+      "val": 93,
+      "val_filtered": 90,
+      "n_clients": 1,
+      "families_per_image": 0.995
+    },
+    {
+      "class_name": "false_smut",
+      "train": 69,
+      "train_independent_families": 62,
+      "val": 15,
+      "val_filtered": 15,
+      "n_clients": 1,
+      "families_per_image": 0.899
+    },
+    {
+      "class_name": "grassy_stunt_virus",
+      "train": 70,
+      "train_independent_families": 70,
+      "val": 15,
+      "val_filtered": 15,
+      "n_clients": 1,
+      "families_per_image": 1.0
+    },
+    {
+      "class_name": "healthy",
+      "train": 1694,
+      "train_independent_families": 1625,
+      "val": 366,
+      "val_filtered": 360,
+      "n_clients": 4,
+      "families_per_image": 0.959
+    },
+    {
+      "class_name": "hispa",
+      "train": 1266,
+      "train_independent_families": 1259,
+      "val": 274,
+      "val_filtered": 256,
+      "n_clients": 2,
+      "families_per_image": 0.994
+    },
+    {
+      "class_name": "leaf_scald",
+      "train": 161,
+      "train_independent_families": 159,
+      "val": 35,
+      "val_filtered": 34,
+      "n_clients": 1,
+      "families_per_image": 0.988
+    },
+    {
+      "class_name": "narrow_brown_spot",
+      "train": 185,
+      "train_independent_families": 162,
+      "val": 37,
+      "val_filtered": 37,
+      "n_clients": 2,
+      "families_per_image": 0.876
+    },
+    {
+      "class_name": "ragged_stunt_virus",
+      "train": 70,
+      "train_independent_families": 70,
+      "val": 15,
+      "val_filtered": 15,
+      "n_clients": 1,
+      "families_per_image": 1.0
+    },
+    {
+      "class_name": "sheath_blight",
+      "train": 268,
+      "train_independent_families": 266,
+      "val": 57,
+      "val_filtered": 56,
+      "n_clients": 2,
+      "families_per_image": 0.993
+    },
+    {
+      "class_name": "sheath_rot",
+      "train": 60,
+      "train_independent_families": 49,
+      "val": 14,
+      "val_filtered": 11,
+      "n_clients": 1,
+      "families_per_image": 0.817
+    },
+    {
+      "class_name": "stem_rot",
+      "train": 70,
+      "train_independent_families": 70,
+      "val": 15,
+      "val_filtered": 15,
+      "n_clients": 1,
+      "families_per_image": 1.0
+    },
+    {
+      "class_name": "tungro",
+      "train": 2083,
+      "train_independent_families": 1301,
+      "val": 451,
+      "val_filtered": 347,
+      "n_clients": 4,
+      "families_per_image": 0.625
+    }
+  ],
+  "near_dup": [
+    {
+      "split": "val",
+      "threshold": 0.95,
+      "images_with_train_neighbor": 1919,
+      "of_which_already_excluded": 173,
+      "new_not_excluded": 1746,
+      "new_cross_client": 82
+    },
+    {
+      "split": "val",
+      "threshold": 0.97,
+      "images_with_train_neighbor": 1374,
+      "of_which_already_excluded": 163,
+      "new_not_excluded": 1211,
+      "new_cross_client": 50
+    },
+    {
+      "split": "val",
+      "threshold": 0.985,
+      "images_with_train_neighbor": 458,
+      "of_which_already_excluded": 115,
+      "new_not_excluded": 343,
+      "new_cross_client": 8
+    },
+    {
+      "split": "test",
+      "threshold": 0.95,
+      "images_with_train_neighbor": 1899,
+      "of_which_already_excluded": 231,
+      "new_not_excluded": 1668,
+      "new_cross_client": 66
+    },
+    {
+      "split": "test",
+      "threshold": 0.97,
+      "images_with_train_neighbor": 1351,
+      "of_which_already_excluded": 217,
+      "new_not_excluded": 1134,
+      "new_cross_client": 26
+    },
+    {
+      "split": "test",
+      "threshold": 0.985,
+      "images_with_train_neighbor": 461,
+      "of_which_already_excluded": 152,
+      "new_not_excluded": 309,
+      "new_cross_client": 1
+    }
+  ],
+  "philippines_vs_sethy": [
+    {
+      "philippines_class": "bakanae",
+      "n": 70,
+      "median_max_cos_to_any_sethy": 0.5286741256713867,
+      "frac_ge_0_90": 0.0,
+      "frac_ge_0_95": 0.0
+    },
+    {
+      "philippines_class": "stem_rot",
+      "n": 70,
+      "median_max_cos_to_any_sethy": 0.5437420010566711,
+      "frac_ge_0_90": 0.0,
+      "frac_ge_0_95": 0.0
+    },
+    {
+      "philippines_class": "false_smut",
+      "n": 69,
+      "median_max_cos_to_any_sethy": 0.6815450191497803,
+      "frac_ge_0_90": 0.0,
+      "frac_ge_0_95": 0.0
+    },
+    {
+      "philippines_class": "grassy_stunt_virus",
+      "n": 70,
+      "median_max_cos_to_any_sethy": 0.7020163536071777,
+      "frac_ge_0_90": 0.0,
+      "frac_ge_0_95": 0.0
+    },
+    {
+      "philippines_class": "ragged_stunt_virus",
+      "n": 70,
+      "median_max_cos_to_any_sethy": 0.5859861969947815,
+      "frac_ge_0_90": 0.0,
+      "frac_ge_0_95": 0.0
+    },
+    {
+      "philippines_class": "sheath_blight",
+      "n": 68,
+      "median_max_cos_to_any_sethy": 0.7184582948684692,
+      "frac_ge_0_90": 0.0,
+      "frac_ge_0_95": 0.0
+    },
+    {
+      "philippines_class": "sheath_rot",
+      "n": 60,
+      "median_max_cos_to_any_sethy": 0.6182321310043335,
+      "frac_ge_0_90": 0.43333333333333335,
+      "frac_ge_0_95": 0.2833333333333333
+    }
+  ],
+  "sheath_rot_train_n": 60,
+  "sheath_rot_max_cos_sethy_blb_quantiles": {
+    "0.1": 0.221,
+    "0.5": 0.617,
+    "0.9": 0.987
+  },
+  "sheath_rot_nearest_other_class_counts": {
+    "bacterial_leaf_blight": 31,
+    "sheath_blight": 6,
+    "stem_rot": 6,
+    "leaf_scald": 4,
+    "brown_spot": 4,
+    "bakanae": 3,
+    "hispa": 2,
+    "blast": 2,
+    "dead_heart": 1,
+    "healthy": 1
+  },
+  "label_flags": {
+    "high": 79,
+    "low": 322,
+    "medium": 140
+  },
+  "label_flags_by_class": {
+    "bacterial_leaf_blight": 85,
+    "bacterial_leaf_streak": 3,
+    "bacterial_panicle_blight": 10,
+    "blast": 94,
+    "brown_spot": 68,
+    "dead_heart": 3,
+    "downy_mildew": 32,
+    "grassy_stunt_virus": 6,
+    "healthy": 33,
+    "hispa": 39,
+    "leaf_scald": 4,
+    "narrow_brown_spot": 6,
+    "ragged_stunt_virus": 2,
+    "sheath_blight": 9,
+    "sheath_rot": 36,
+    "stem_rot": 1,
+    "tungro": 31
+  },
+  "quality": [
+    {
+      "source": "bd_rice8",
+      "n": 1559,
+      "median_w": 1200.0,
+      "median_h": 1600.0,
+      "aspect_max": 3.2564102564102564,
+      "blur_median": 525.3597412109375,
+      "blur_p01": 92.11129333496093,
+      "brightness_median": 114.15989685058594
+    },
+    {
+      "source": "paddy_doctor",
+      "n": 8780,
+      "median_w": 480.0,
+      "median_h": 640.0,
+      "aspect_max": 1.3333333333333333,
+      "blur_median": 3348.9161376953125,
+      "blur_p01": 467.4528417968751,
+      "brightness_median": 133.85604858398438
+    },
+    {
+      "source": "philippines",
+      "n": 1646,
+      "median_w": 224.0,
+      "median_h": 224.0,
+      "aspect_max": 1.0,
+      "blur_median": 577.9750061035156,
+      "blur_p01": 16.51511745452881,
+      "brightness_median": 128.51004028320312
+    },
+    {
+      "source": "riceleafbd",
+      "n": 1214,
+      "median_w": 1120.0,
+      "median_h": 1600.0,
+      "aspect_max": 4.408163265306122,
+      "blur_median": 741.2689819335938,
+      "blur_p01": 73.97783828735352,
+      "brightness_median": 104.1542854309082
+    },
+    {
+      "source": "sethy",
+      "n": 4057,
+      "median_w": 300.0,
+      "median_h": 300.0,
+      "aspect_max": 1.5068027210884354,
+      "blur_median": 163.1444549560547,
+      "blur_p01": 6.109887886047363,
+      "brightness_median": 124.26905822753906
+    }
+  ],
+  "separability": {
+    "FL_backbone_avgpool": {
+      "acc": 0.9001401541695866,
+      "macro_f1": 0.8185836486550684,
+      "per_class_recall": {
+        "bacterial_leaf_blight": 0.726,
+        "bacterial_leaf_streak": 1.0,
+        "bacterial_panicle_blight": 0.98,
+        "bakanae": 0.933,
+        "blast": 0.915,
+        "brown_spot": 0.948,
+        "dead_heart": 0.995,
+        "downy_mildew": 0.9,
+        "false_smut": 0.867,
+        "grassy_stunt_virus": 1.0,
+        "healthy": 0.953,
+        "hispa": 0.973,
+        "leaf_scald": 0.735,
+        "narrow_brown_spot": 0.595,
+        "ragged_stunt_virus": 0.6,
+        "sheath_blight": 0.768,
+        "sheath_rot": 0.455,
+        "stem_rot": 0.6,
+        "tungro": 0.916
+      }
+    },
+    "DINOv2_base_frozen": {
+      "acc": 0.8815697266993693,
+      "macro_f1": 0.8568144473219874,
+      "per_class_recall": {
+        "bacterial_leaf_blight": 0.816,
+        "bacterial_leaf_streak": 0.912,
+        "bacterial_panicle_blight": 0.902,
+        "bakanae": 1.0,
+        "blast": 0.879,
+        "brown_spot": 0.865,
+        "dead_heart": 0.99,
+        "downy_mildew": 0.833,
+        "false_smut": 1.0,
+        "grassy_stunt_virus": 1.0,
+        "healthy": 0.9,
+        "hispa": 0.934,
+        "leaf_scald": 0.559,
+        "narrow_brown_spot": 0.649,
+        "ragged_stunt_virus": 0.933,
+        "sheath_blight": 0.804,
+        "sheath_rot": 0.455,
+        "stem_rot": 1.0,
+        "tungro": 0.916
+      }
+    }
+  },
+  "error_anatomy": {
+    "A_original_checkpoint": {
+      "errors": 424,
+      "out_of_client_space": 224,
+      "top_confusions": {
+        "sethy: bacterial_leaf_blight->tungro": 20,
+        "riceleafbd: bacterial_leaf_blight->blast": 19,
+        "bd_rice8: leaf_scald->tungro": 13,
+        "riceleafbd: tungro->blast": 13,
+        "sethy: bacterial_leaf_blight->bacterial_panicle_blight": 11,
+        "sethy: bacterial_leaf_blight->downy_mildew": 11,
+        "riceleafbd: bacterial_leaf_blight->tungro": 10,
+        "sethy: bacterial_leaf_blight->bacterial_leaf_streak": 10,
+        "bd_rice8: bacterial_leaf_blight->tungro": 9,
+        "bd_rice8: leaf_scald->downy_mildew": 9,
+        "philippines: ragged_stunt_virus->bacterial_panicle_blight": 9,
+        "sethy: bacterial_leaf_blight->dead_heart": 9,
+        "riceleafbd: tungro->bacterial_leaf_blight": 8,
+        "bd_rice8: blast->tungro": 7,
+        "bd_rice8: leaf_scald->blast": 7
+      }
+    },
+    "ccvr_relu_tukey_equal2000": {
+      "errors": 379,
+      "out_of_client_space": 217,
+      "top_confusions": {
+        "sethy: bacterial_leaf_blight->sheath_rot": 44,
+        "sethy: bacterial_leaf_blight->ragged_stunt_virus": 34,
+        "riceleafbd: bacterial_leaf_blight->blast": 14,
+        "riceleafbd: bacterial_leaf_blight->tungro": 9,
+        "riceleafbd: tungro->bacterial_leaf_blight": 9,
+        "riceleafbd: tungro->blast": 8,
+        "riceleafbd: tungro->leaf_scald": 8,
+        "sethy: bacterial_leaf_blight->downy_mildew": 8,
+        "sethy: blast->leaf_scald": 8,
+        "riceleafbd: bacterial_leaf_blight->sheath_blight": 7,
+        "paddy_doctor: hispa->healthy": 6,
+        "riceleafbd: healthy->blast": 6,
+        "riceleafbd: tungro->narrow_brown_spot": 6,
+        "bd_rice8: narrow_brown_spot->brown_spot": 5,
+        "paddy_doctor: downy_mildew->healthy": 5
+      }
+    }
+  },
+  "seconds": 65.6
+}

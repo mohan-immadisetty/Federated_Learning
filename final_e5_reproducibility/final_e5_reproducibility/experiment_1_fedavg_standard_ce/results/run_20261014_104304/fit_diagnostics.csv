@@ -1,0 +1,3 @@
+arm,seed,selected_round,last_round,probe_acc,val_acc,gap_probe_minus_val,local_train_acc,drift_local_minus_probe,overfit_signal,underfit_signal,best_is_last,test_minus_val_acc
+A_standard_ce,42,20,20,0.763,0.8276103714085494,-0.06461037140854942,0.9070656319719768,0.14406563197197675,False,True,True,0.02201368874182652
+B_masked_ce,42,20,20,0.794,0.8514365802382621,-0.057436580238262036,0.9174362603156171,0.12343626031561705,False,False,True,0.0064223528086408965

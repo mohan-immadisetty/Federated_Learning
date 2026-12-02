@@ -1,0 +1,7 @@
+start 2026-10-21 22:55:02
+bd_rice8: train 1282, val 268
+paddy_doctor: train 7222, val 1502
+philippines: train 1357, val 277
+riceleafbd: train 997, val 217
+sethy: train 3354, val 590
+exit 0 wall 85 s

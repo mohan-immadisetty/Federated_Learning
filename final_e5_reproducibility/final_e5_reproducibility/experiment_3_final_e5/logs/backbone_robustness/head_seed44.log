@@ -1,0 +1,14 @@
+[wrapper] WS -> D:\rice\outputs\model_improvement_research\experiments\E5_backbone_seed43_44_20261021
+[E5_bb_seed44] round    0 val acc 0.1293 mF1 0.0121 | strict acc 0.1402 mF1 0.0129 | best rNone mF1 -1.0000
+[E5_bb_seed44] round  100 val acc 0.9303 mF1 0.8825 | strict acc 0.9231 mF1 0.8822 | best r100 mF1 0.8825
+[E5_bb_seed44] round  200 val acc 0.9352 mF1 0.8875 | strict acc 0.9283 mF1 0.8863 | best r150 mF1 0.8881
+[E5_bb_seed44] round  300 val acc 0.9366 mF1 0.8891 | strict acc 0.9299 mF1 0.8883 | best r300 mF1 0.8891
+[E5_bb_seed44] round  400 val acc 0.9390 mF1 0.8914 | strict acc 0.9327 mF1 0.8908 | best r400 mF1 0.8914
+[E5_bb_seed44] round  500 val acc 0.9397 mF1 0.8914 | strict acc 0.9339 mF1 0.8913 | best r450 mF1 0.8914
+[E5_bb_seed44] round  600 val acc 0.9408 mF1 0.8932 | strict acc 0.9351 mF1 0.8932 | best r530 mF1 0.8932
+[E5_bb_seed44] round  700 val acc 0.9411 mF1 0.8924 | strict acc 0.9355 mF1 0.8923 | best r640 mF1 0.8935
+[E5_bb_seed44] round  800 val acc 0.9408 mF1 0.8921 | strict acc 0.9351 mF1 0.8919 | best r640 mF1 0.8935
+[E5_bb_seed44] round  900 val acc 0.9408 mF1 0.8918 | strict acc 0.9351 mF1 0.8917 | best r640 mF1 0.8935
+[E5_bb_seed44] stop: no val macro-F1 gain for 300 rounds
+[E5_bb_seed44] BEST round 640: val acc 0.9415 mF1 0.8935 wF1 0.9424 zeroRec 0 | strict (n=2511) acc 0.9359 mF1 0.8936 | clients {"bd_rice8": 0.899, "paddy_doctor": 0.97, "philippines": 0.942, "riceleafbd": 0.917, "sethy": 0.897} | 44.2s
+exit 0 wall 50 s

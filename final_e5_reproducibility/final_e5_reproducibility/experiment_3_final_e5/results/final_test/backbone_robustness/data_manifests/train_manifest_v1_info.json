@@ -1,0 +1,24 @@
+{
+  "version": "v1",
+  "base": "combined_manifest.csv split=='train' (v0)",
+  "rule": "Training-manifest candidate v1: exclude cross-source label-conflicting near-copies (philippines sheath_rot <-> sethy BLB).\n\nRule (fixed before any model comparison; TRAINING images only; val/test untouched):\n  a philippines `sheath_rot` training image whose nearest sethy `bacterial_leaf_blight` training image has DINOv2-base cosine\n  >= 0.90 is a cross-source near-copy carrying a conflicting label. Following the split builder's existing policy for\n  label-conflicting duplicate families (\"label_conflict_near_duplicate\": exclude every member), both the flagged\n  sheath_rot image and every sethy BLB training image with cosine >= 0.90 to a flagged image are excluded from training.\nThreshold evidence (stage1 audit): 0 of 417 images of the other philippines r__ classes reach 0.90 to any sethy image; the\nflagged sheath_rot similarities are 0.908-0.992 and the next unflagged one is 0.751 (clear gap); 3 pairs inspected visually\nare the same photographs.\nNo label is changed. Originals are not modified.\n",
+  "threshold": 0.9,
+  "n_v0": 14212,
+  "n_v1": 14062,
+  "excluded": [
+    {
+      "source": "philippines",
+      "canonical_class": "sheath_rot",
+      "n": 26
+    },
+    {
+      "source": "sethy",
+      "canonical_class": "bacterial_leaf_blight",
+      "n": 124
+    }
+  ],
+  "sha256_v0": "0a55ae278bd7895a74487e6ab3ba380dc03afb5369b9316be51d81cd5b640b4f",
+  "sha256_v1": "5cceb15f0f60befc836bdd1c3463dba5e63e8504254e0db46843a28fa0f5d132",
+  "val_and_test_changed": false,
+  "labels_changed": false
+}

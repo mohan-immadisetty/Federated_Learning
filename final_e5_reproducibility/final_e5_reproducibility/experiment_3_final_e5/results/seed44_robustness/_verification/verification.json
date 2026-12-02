@@ -1,0 +1,57 @@
+{
+  "run": "outputs\\model_improvement_research\\experiments\\E5_backbone_seed43_44_20261021\\experiments\\E5_bb_seed44",
+  "all_pass": true,
+  "checks": {
+    "frozen_args_identical": true,
+    "train_manifest_sha": true,
+    "feature_dim_2816": true,
+    "test_used_false": true,
+    "n_train_identical": true,
+    "head_backbone_sha": true,
+    "head_round_eq_config": true,
+    "head_shape": true,
+    "n_val_2854_unique": true,
+    "val_ids_identical_to_E5": true,
+    "labels_identical_to_E5": 1.0,
+    "strict_ids_identical_to_E5": true,
+    "official_metrics_match_json": true,
+    "strict_metrics_match_json": true
+  },
+  "frozen_arg_differences": {},
+  "recomputed": {
+    "official": {
+      "n": 2854,
+      "correct": 2687,
+      "accuracy": 0.9414856341976173,
+      "macro_f1": 0.8935147027896534,
+      "n_classes_with_support": 19
+    },
+    "strict": {
+      "n": 2511,
+      "correct": 2350,
+      "accuracy": 0.9358821186778176,
+      "macro_f1": 0.8935502675419646,
+      "n_classes_with_support": 19
+    }
+  },
+  "per_client_accuracy": {
+    "bd_rice8": 0.8992537313432836,
+    "paddy_doctor": 0.9700399467376831,
+    "philippines": 0.9422382671480144,
+    "riceleafbd": 0.9170506912442397,
+    "sethy": 0.8966101694915254
+  },
+  "best_round": 640,
+  "rounds_run": 940,
+  "runtime_s": 44.2,
+  "fl_cache_dir": "D:\\rice\\outputs\\model_improvement_research\\experiments\\E5_backbone_seed43_44_20261021\\features\\seed44",
+  "base_ckpt": "D:\\rice\\outputs\\fedavg_masked_local_loss_efficientnetv2_s\\experiments\\20261021_132145\\B_masked_ce_seed44\\best_global.pth",
+  "file_sha256": {
+    "best_head.pth": "6467f875c3079af525f299b82118208df5862462428e4d115d73af7f1cef096e",
+    "best_validation_metrics.json": "0fc27ae169a829e997c66e823edda7572b89d6bd4a71f7eeffec5d8058a1cdd2",
+    "config.json": "d6540efb215b42442f8d515717579904acefb2b8085afd8ed2a0516ca4832caa",
+    "confusion_matrix.json": "eed9cbbb5cc8d231720b160481d39371acf88bed088bd79594b03892534bf8c7",
+    "validation_curve.csv": "83f489fc63e8cd617eddb3a7f8be79a4576af04972376a590f43a1a1b1bc2ebf",
+    "validation_predictions.csv": "c2a8262a1781e8a5434a04d99908922f5f9b0e776a02d1dc792c7d2becf613c0"
+  }
+}

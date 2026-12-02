@@ -1,0 +1,41 @@
+original_dataset,original_class,canonical_class,mapping_status,mapping_justification,n_sources_with_class,images_found
+bd_rice8,Bacterial Leaf Blight,bacterial_leaf_blight,verified_merge,Bacterial leaf blight (Xanthomonas oryzae pv. oryzae); name variant only; images show yellow-to-grey lesions from leaf tips/margins in all sources.,5,208
+bd_rice8,Brown Spot,brown_spot,verified_merge,Brown spot (Bipolaris oryzae); spelling variant only; oval brown lesions in all sources; not merged with narrow brown spot.,5,274
+bd_rice8,Healthy Rice Leaf,healthy,verified_merge,"Healthy rice; 'normal', 'Healthy Rice Leaf', 'healthy_rice_plant', 'Healthy Leaf' differ only in framing (plant vs. leaf).",4,187
+bd_rice8,Leaf Blast,blast,verified_merge,"Rice blast (Magnaporthe oryzae); 'Leaf Blast', 'rice_blast', 'Blast' and 'blast' all show diamond/spindle leaf lesions.",4,310
+bd_rice8,Leaf scald,leaf_scald,verified_single_source,"Only one source has this class; distinct disease/pest, kept as its own canonical class (not merged, not dropped).",1,231
+bd_rice8,Narrow Brown Leaf Spot,narrow_brown_spot,verified_merge,Narrow brown (leaf) spot (Cercospora janseana); same disease name; short linear brown lesions; distinct from brown spot.,2,163
+bd_rice8,Rice Hispa,hispa,verified_merge,Rice hispa (Dicladispa armigera) feeding damage; 'Rice Hispa' and 'hispa' are the same pest; white streaks/blotches.,2,225
+bd_rice8,Sheath Blight,sheath_blight,verified_merge,Sheath blight (Rhizoctonia solani); same disease name in both sources; kept separate from sheath rot.,2,288
+paddy_doctor,bacterial_leaf_blight,bacterial_leaf_blight,verified_merge,Bacterial leaf blight (Xanthomonas oryzae pv. oryzae); name variant only; images show yellow-to-grey lesions from leaf tips/margins in all sources.,5,479
+paddy_doctor,bacterial_leaf_streak,bacterial_leaf_streak,verified_merge,Bacterial leaf streak (X. oryzae pv. oryzicola); same disease in both sources; kept separate from bacterial leaf blight.,2,380
+paddy_doctor,bacterial_panicle_blight,bacterial_panicle_blight,verified_single_source,"Only one source has this class; distinct disease/pest, kept as its own canonical class (not merged, not dropped).",1,337
+paddy_doctor,blast,blast,verified_merge,"Rice blast (Magnaporthe oryzae); 'Leaf Blast', 'rice_blast', 'Blast' and 'blast' all show diamond/spindle leaf lesions.",4,1738
+paddy_doctor,brown_spot,brown_spot,verified_merge,Brown spot (Bipolaris oryzae); spelling variant only; oval brown lesions in all sources; not merged with narrow brown spot.,5,965
+paddy_doctor,dead_heart,dead_heart,verified_single_source,"Only one source has this class; distinct disease/pest, kept as its own canonical class (not merged, not dropped).",1,1442
+paddy_doctor,downy_mildew,downy_mildew,verified_single_source,"Only one source has this class; distinct disease/pest, kept as its own canonical class (not merged, not dropped).",1,620
+paddy_doctor,hispa,hispa,verified_merge,Rice hispa (Dicladispa armigera) feeding damage; 'Rice Hispa' and 'hispa' are the same pest; white streaks/blotches.,2,1594
+paddy_doctor,normal,healthy,verified_merge,"Healthy rice; 'normal', 'Healthy Rice Leaf', 'healthy_rice_plant', 'Healthy Leaf' differ only in framing (plant vs. leaf).",4,1764
+paddy_doctor,tungro,tungro,verified_merge,"Rice tungro (RTBV/RTSV virus complex); 'Tungro', 'tungro_virus', 'Tungro Virus' are one disease; yellow-orange leaves.",4,1088
+philippines,bacterial_leaf_blight,bacterial_leaf_blight,verified_merge,Bacterial leaf blight (Xanthomonas oryzae pv. oryzae); name variant only; images show yellow-to-grey lesions from leaf tips/margins in all sources.,5,234
+philippines,bacterial_leaf_streak,bacterial_leaf_streak,verified_merge,Bacterial leaf streak (X. oryzae pv. oryzicola); same disease in both sources; kept separate from bacterial leaf blight.,2,99
+philippines,bakanae,bakanae,verified_single_source,"Only one source has this class; distinct disease/pest, kept as its own canonical class (not merged, not dropped).",1,100
+philippines,brown_spot,brown_spot,verified_merge,Brown spot (Bipolaris oryzae); spelling variant only; oval brown lesions in all sources; not merged with narrow brown spot.,5,250
+philippines,grassy_stunt_virus,grassy_stunt_virus,verified_single_source,"Only one source has this class; distinct disease/pest, kept as its own canonical class (not merged, not dropped).",1,100
+philippines,healthy_rice_plant,healthy,verified_merge,"Healthy rice; 'normal', 'Healthy Rice Leaf', 'healthy_rice_plant', 'Healthy Leaf' differ only in framing (plant vs. leaf).",4,240
+philippines,narrow_brown_spot,narrow_brown_spot,verified_merge,Narrow brown (leaf) spot (Cercospora janseana); same disease name; short linear brown lesions; distinct from brown spot.,2,98
+philippines,ragged_stunt_virus,ragged_stunt_virus,verified_single_source,"Only one source has this class; distinct disease/pest, kept as its own canonical class (not merged, not dropped).",1,100
+philippines,rice_blast,blast,verified_merge,"Rice blast (Magnaporthe oryzae); 'Leaf Blast', 'rice_blast', 'Blast' and 'blast' all show diamond/spindle leaf lesions.",4,237
+philippines,rice_false_smut,false_smut,verified_single_source,"Only one source has this class; distinct disease/pest, kept as its own canonical class (not merged, not dropped).",1,99
+philippines,sheath_blight,sheath_blight,verified_merge,Sheath blight (Rhizoctonia solani); same disease name in both sources; kept separate from sheath rot.,2,98
+philippines,sheath_rot,sheath_rot,verified_single_source,"Only one source has this class; distinct disease/pest, kept as its own canonical class (not merged, not dropped).",1,91
+philippines,stem_rot,stem_rot,verified_single_source,"Only one source has this class; distinct disease/pest, kept as its own canonical class (not merged, not dropped).",1,100
+philippines,tungro_virus,tungro,verified_merge,"Rice tungro (RTBV/RTSV virus complex); 'Tungro', 'tungro_virus', 'Tungro Virus' are one disease; yellow-orange leaves.",4,100
+riceleafbd,Bacterial Leaf Blight,bacterial_leaf_blight,verified_merge,Bacterial leaf blight (Xanthomonas oryzae pv. oryzae); name variant only; images show yellow-to-grey lesions from leaf tips/margins in all sources.,5,422
+riceleafbd,Brown Spot,brown_spot,verified_merge,Brown spot (Bipolaris oryzae); spelling variant only; oval brown lesions in all sources; not merged with narrow brown spot.,5,356
+riceleafbd,Healthy Leaf,healthy,verified_merge,"Healthy rice; 'normal', 'Healthy Rice Leaf', 'healthy_rice_plant', 'Healthy Leaf' differ only in framing (plant vs. leaf).",4,252
+riceleafbd,Tungro Virus,tungro,verified_merge,"Rice tungro (RTBV/RTSV virus complex); 'Tungro', 'tungro_virus', 'Tungro Virus' are one disease; yellow-orange leaves.",4,530
+sethy,Bacterialblight,bacterial_leaf_blight,verified_merge,Bacterial leaf blight (Xanthomonas oryzae pv. oryzae); name variant only; images show yellow-to-grey lesions from leaf tips/margins in all sources.,5,1584
+sethy,Blast,blast,verified_merge,"Rice blast (Magnaporthe oryzae); 'Leaf Blast', 'rice_blast', 'Blast' and 'blast' all show diamond/spindle leaf lesions.",4,1440
+sethy,Brownspot,brown_spot,verified_merge,Brown spot (Bipolaris oryzae); spelling variant only; oval brown lesions in all sources; not merged with narrow brown spot.,5,1600
+sethy,Tungro,tungro,verified_merge,"Rice tungro (RTBV/RTSV virus complex); 'Tungro', 'tungro_virus', 'Tungro Virus' are one disease; yellow-orange leaves.",4,1308

@@ -1,0 +1,12 @@
+bd_rice8 train {'n': 1282, 'ids_same_order': True, 'labels_same': True, 'shape': [1282, 1280], 'dtype': 'torch.float16', 'finite': True, 'mean_cos_vs_seed42': 0.49235114455223083, 'pass': True}
+bd_rice8 val {'n': 268, 'ids_same_order': True, 'labels_same': True, 'shape': [268, 1280], 'dtype': 'torch.float16', 'finite': True, 'mean_cos_vs_seed42': 0.48326531052589417, 'pass': True}
+paddy_doctor train {'n': 7222, 'ids_same_order': True, 'labels_same': True, 'shape': [7222, 1280], 'dtype': 'torch.float16', 'finite': True, 'mean_cos_vs_seed42': 0.5812028050422668, 'pass': True}
+paddy_doctor val {'n': 1502, 'ids_same_order': True, 'labels_same': True, 'shape': [1502, 1280], 'dtype': 'torch.float16', 'finite': True, 'mean_cos_vs_seed42': 0.5749618411064148, 'pass': True}
+philippines train {'n': 1357, 'ids_same_order': True, 'labels_same': True, 'shape': [1357, 1280], 'dtype': 'torch.float16', 'finite': True, 'mean_cos_vs_seed42': 0.5382954478263855, 'pass': True}
+philippines val {'n': 277, 'ids_same_order': True, 'labels_same': True, 'shape': [277, 1280], 'dtype': 'torch.float16', 'finite': True, 'mean_cos_vs_seed42': 0.517852783203125, 'pass': True}
+riceleafbd train {'n': 997, 'ids_same_order': True, 'labels_same': True, 'shape': [997, 1280], 'dtype': 'torch.float16', 'finite': True, 'mean_cos_vs_seed42': 0.47649550437927246, 'pass': True}
+riceleafbd val {'n': 217, 'ids_same_order': True, 'labels_same': True, 'shape': [217, 1280], 'dtype': 'torch.float16', 'finite': True, 'mean_cos_vs_seed42': 0.4780700206756592, 'pass': True}
+sethy train {'n': 3354, 'ids_same_order': True, 'labels_same': True, 'shape': [3354, 1280], 'dtype': 'torch.float16', 'finite': True, 'mean_cos_vs_seed42': 0.6163727045059204, 'pass': True}
+sethy val {'n': 590, 'ids_same_order': True, 'labels_same': True, 'shape': [590, 1280], 'dtype': 'torch.float16', 'finite': True, 'mean_cos_vs_seed42': 0.5619628429412842, 'pass': True}
+cache backbone sha == checkpoint sha: True
+IDS CHECK PASS

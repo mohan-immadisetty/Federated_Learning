@@ -1,0 +1,52 @@
+{
+  "FL_backbone_avgpool": {
+    "acc": 0.9001401541695866,
+    "macro_f1": 0.8185836486550684,
+    "per_class_recall": {
+      "bacterial_leaf_blight": 0.726,
+      "bacterial_leaf_streak": 1.0,
+      "bacterial_panicle_blight": 0.98,
+      "bakanae": 0.933,
+      "blast": 0.915,
+      "brown_spot": 0.948,
+      "dead_heart": 0.995,
+      "downy_mildew": 0.9,
+      "false_smut": 0.867,
+      "grassy_stunt_virus": 1.0,
+      "healthy": 0.953,
+      "hispa": 0.973,
+      "leaf_scald": 0.735,
+      "narrow_brown_spot": 0.595,
+      "ragged_stunt_virus": 0.6,
+      "sheath_blight": 0.768,
+      "sheath_rot": 0.455,
+      "stem_rot": 0.6,
+      "tungro": 0.916
+    }
+  },
+  "DINOv2_base_frozen": {
+    "acc": 0.8815697266993693,
+    "macro_f1": 0.8568144473219874,
+    "per_class_recall": {
+      "bacterial_leaf_blight": 0.816,
+      "bacterial_leaf_streak": 0.912,
+      "bacterial_panicle_blight": 0.902,
+      "bakanae": 1.0,
+      "blast": 0.879,
+      "brown_spot": 0.865,
+      "dead_heart": 0.99,
+      "downy_mildew": 0.833,
+      "false_smut": 1.0,
+      "grassy_stunt_virus": 1.0,
+      "healthy": 0.9,
+      "hispa": 0.934,
+      "leaf_scald": 0.559,
+      "narrow_brown_spot": 0.649,
+      "ragged_stunt_virus": 0.933,
+      "sheath_blight": 0.804,
+      "sheath_rot": 0.455,
+      "stem_rot": 1.0,
+      "tungro": 0.916
+    }
+  }
+}

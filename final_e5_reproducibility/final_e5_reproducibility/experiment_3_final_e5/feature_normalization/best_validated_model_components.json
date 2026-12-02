@@ -1,0 +1,53 @@
+{
+  "status": "best VALIDATED configuration (validation only; NOT test-evaluated; single FL-backbone training seed)",
+  "experiment": "E5_concat_v1_lr1e-3",
+  "head": {
+    "file": "federated_linear_head_E5.pth",
+    "sha256": "557380ece80465dac994676ba7fc2d790c1a2397abbb0e4ea16285e5335f845a",
+    "shape": [
+      19,
+      2816
+    ],
+    "round": 80,
+    "training": "FedSGD + server Adam lr 1e-3, full participation, 5 clients, train manifest v1"
+  },
+  "inference": [
+    "x1 = avgpool features (1280) of EfficientNetV2-S from FL checkpoint (eval mode, Resize 256x256 on the md5 384px cache, ImageNet norm, fp16 autocast)",
+    "x2 = DINOv2-base [CLS, mean patch] (1536): original image, EXIF transpose, RGB, bicubic 224x224, ImageNet norm, fp16 autocast",
+    "z = ([x1, x2] - feat_mean) / feat_std  (stored in the head file; computed federatedly from client sums)",
+    "logits = z @ weight.T + bias ; prediction = argmax over all 19 classes (unmasked)"
+  ],
+  "backbone_1": {
+    "path": "D:\\rice\\outputs\\fedavg_masked_local_loss_efficientnetv2_s\\experiments\\20261014_104304\\B_masked_ce_seed42\\best_global.pth",
+    "sha256": "3cba13a51f45e69bfc4d5934d526a9c7d91765cee01329fa13ed1eccf4d970d9",
+    "trained": "FedAvg + masked local loss, 20 rounds, seed 42 (experiment 20261014_104304)"
+  },
+  "backbone_2": {
+    "model": "facebook/dinov2-base (Hugging Face), frozen, public self-supervised weights; no rice data",
+    "precomputed_features": "D:\rice\rice_v3_pack\features_dinov2-base.npy",
+    "features_sha256": "618231fcfbd6990cd48a47e7f5a210063a025ed16a140bb82c743daa575bf298",
+    "reproducibility_check": "20 val images re-extracted: min cosine 0.999999 vs precomputed"
+  },
+  "class_names": [
+    "bacterial_leaf_blight",
+    "bacterial_leaf_streak",
+    "bacterial_panicle_blight",
+    "bakanae",
+    "blast",
+    "brown_spot",
+    "dead_heart",
+    "downy_mildew",
+    "false_smut",
+    "grassy_stunt_virus",
+    "healthy",
+    "hispa",
+    "leaf_scald",
+    "narrow_brown_spot",
+    "ragged_stunt_virus",
+    "sheath_blight",
+    "sheath_rot",
+    "stem_rot",
+    "tungro"
+  ],
+  "train_manifest": "data_manifests/train_manifest_v1.csv"
+}

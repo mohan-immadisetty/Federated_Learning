@@ -1,0 +1,1352 @@
+image_path,source,max_cos_train,nn_train,nn_train_source,already_excluded
+D:\Rice\data\bd_rice8\Bacterial Leaf Blight\testing__Bacterial_leaf_Blight (32).jpg,bd_rice8,0.97733235,D:\Rice\data\bd_rice8\Bacterial Leaf Blight\training__Bacterial_leaf_Blight (278).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Bacterial Leaf Blight\training__Bacterial_leaf_Blight (237).jpg,bd_rice8,0.99069035,D:\Rice\data\bd_rice8\Bacterial Leaf Blight\training__Bacterial_leaf_Blight (239).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Bacterial Leaf Blight\training__Bacterial_leaf_Blight (250).jpg,bd_rice8,0.97027946,D:\Rice\data\bd_rice8\Bacterial Leaf Blight\training__Bacterial_leaf_Blight (249).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Bacterial Leaf Blight\training__Bacterial_leaf_Blight (282).jpg,bd_rice8,0.98929644,D:\Rice\data\bd_rice8\Bacterial Leaf Blight\training__Bacterial_leaf_Blight (283).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Bacterial Leaf Blight\training__Bacterial_leaf_Blight (287).jpg,bd_rice8,0.9806132,D:\Rice\data\bd_rice8\Bacterial Leaf Blight\testing__Bacterial_leaf_Blight (40).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Bacterial Leaf Blight\validation__Bacterial_leaf_Blight (17).jpg,bd_rice8,0.9830837,D:\Rice\data\bd_rice8\Bacterial Leaf Blight\validation__Bacterial_leaf_Blight (16).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Bacterial Leaf Blight\validation__Bacterial_leaf_Blight (3).jpg,bd_rice8,0.99121594,D:\Rice\data\bd_rice8\Bacterial Leaf Blight\validation__Bacterial_leaf_Blight (4).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\testing__Brown_spot (1).jpg,bd_rice8,0.9828091,D:\Rice\data\bd_rice8\Brown Spot\testing__Brown_spot (2).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\testing__Brown_spot (35).jpg,bd_rice8,0.9832475,D:\Rice\data\bd_rice8\Brown Spot\testing__Brown_spot (36).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\testing__Brown_spot (37).jpg,bd_rice8,0.9743053,D:\Rice\data\bd_rice8\Leaf scald\testing__Leaf_scald (40).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (10).jpg,bd_rice8,0.99588746,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (9).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (107).jpg,bd_rice8,0.9943962,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (106).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (112).jpg,bd_rice8,0.9783653,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (110).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (113).jpg,bd_rice8,0.98708284,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (111).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (131).jpg,bd_rice8,0.98252153,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (133).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (155).jpg,bd_rice8,0.97150064,D:\Rice\data\bd_rice8\Brown Spot\testing__Brown_spot (39).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (184).jpg,bd_rice8,0.98048186,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (183).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (25).jpg,bd_rice8,0.9946041,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (27).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (3).jpg,bd_rice8,0.9958947,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (2).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (31).jpg,bd_rice8,0.98322225,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (32).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (33).jpg,bd_rice8,0.99180055,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (34).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (36).jpg,bd_rice8,0.99306846,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (35).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (49).jpg,bd_rice8,0.9938568,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (46).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (51).jpg,bd_rice8,0.99256593,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (50).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (53).jpg,bd_rice8,0.98175174,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (58).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (54).jpg,bd_rice8,0.9784674,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (58).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (55).jpg,bd_rice8,0.977595,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (58).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (56).jpg,bd_rice8,0.9805275,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (58).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (75).jpg,bd_rice8,0.9900675,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (73).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (93).jpg,bd_rice8,0.997851,D:\Rice\data\bd_rice8\Brown Spot\training__Brown_spot (89).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Brown Spot\validation__Brown_spot (3).jpg,bd_rice8,0.97827244,D:\Rice\data\bd_rice8\Brown Spot\validation__Brown_spot (5).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Healthy Rice Leaf\testing__Healthy_rice_leaf (19).jpg,bd_rice8,0.9710675,D:\Rice\data\bd_rice8\Healthy Rice Leaf\validation__Healthy_rice_leaf (8).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Healthy Rice Leaf\training__Healthy_rice_leaf (116).jpg,bd_rice8,0.99585533,D:\Rice\data\bd_rice8\Healthy Rice Leaf\training__Healthy_rice_leaf (115).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Healthy Rice Leaf\training__Healthy_rice_leaf (125).jpg,bd_rice8,0.99540067,D:\Rice\data\bd_rice8\Healthy Rice Leaf\training__Healthy_rice_leaf (115).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Healthy Rice Leaf\training__Healthy_rice_leaf (195).jpg,bd_rice8,0.9763284,D:\Rice\data\bd_rice8\Healthy Rice Leaf\training__Healthy_rice_leaf (197).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Healthy Rice Leaf\training__Healthy_rice_leaf (199).jpg,bd_rice8,0.9701346,D:\Rice\data\bd_rice8\Healthy Rice Leaf\training__Healthy_rice_leaf (197).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Healthy Rice Leaf\training__Healthy_rice_leaf (216).jpg,bd_rice8,0.9772504,D:\Rice\data\bd_rice8\Healthy Rice Leaf\training__Healthy_rice_leaf (217).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Healthy Rice Leaf\training__Healthy_rice_leaf (222).jpg,bd_rice8,0.97420675,D:\Rice\data\bd_rice8\Healthy Rice Leaf\training__Healthy_rice_leaf (220).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Healthy Rice Leaf\training__Healthy_rice_leaf (81).jpg,bd_rice8,0.98090005,D:\Rice\data\bd_rice8\Healthy Rice Leaf\testing__Healthy_rice_leaf (15).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Healthy Rice Leaf\validation__Healthy_rice_leaf (11).jpg,bd_rice8,0.97581124,D:\Rice\data\bd_rice8\Healthy Rice Leaf\training__Healthy_rice_leaf (194).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Healthy Rice Leaf\validation__Healthy_rice_leaf (6).jpg,bd_rice8,0.9934823,D:\Rice\data\bd_rice8\Healthy Rice Leaf\training__Healthy_rice_leaf (105).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Leaf Blast\testing__Leaf_blast (57).jpg,bd_rice8,0.980101,D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (173).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Leaf Blast\testing__Leaf_blast (59).jpg,bd_rice8,0.9712996,D:\Rice\data\bd_rice8\Leaf Blast\validation__Leaf_blast (26).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (161).jpg,bd_rice8,0.97152686,D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (162).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (178).jpg,bd_rice8,0.97437745,D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (174).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (191).jpg,bd_rice8,0.97944444,D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (190).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (196).jpg,bd_rice8,0.97451675,D:\Rice\data\bd_rice8\Leaf Blast\validation__Leaf_blast (27).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (215).jpg,bd_rice8,0.99777675,D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (216).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (217).jpg,bd_rice8,0.9975966,D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (216).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (49).jpg,bd_rice8,0.9775441,D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (48).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (7).jpg,bd_rice8,0.9959587,D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (10).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (8).jpg,bd_rice8,0.9957329,D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (10).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (85).jpg,bd_rice8,0.9889181,D:\Rice\data\bd_rice8\Leaf Blast\training__Leaf_blast (84).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Leaf Blast\validation__Leaf_blast (4).jpg,bd_rice8,0.98396474,D:\Rice\data\bd_rice8\Leaf Blast\validation__Leaf_blast (3).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Leaf scald\testing__Leaf_scald (26).jpg,bd_rice8,0.99542266,D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (182).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Leaf scald\testing__Leaf_scald (39).jpg,bd_rice8,0.9729267,D:\Rice\data\bd_rice8\Leaf scald\testing__Leaf_scald (40).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (152).jpg,bd_rice8,0.97071606,D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (151).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (159).jpg,bd_rice8,0.983794,D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (160).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (166).jpg,bd_rice8,0.99124277,D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (167).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (168).jpg,bd_rice8,0.9960823,D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (170).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (178).jpg,bd_rice8,0.9921611,D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (182).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (181).jpg,bd_rice8,0.9941694,D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (182).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (183).jpg,bd_rice8,0.9925693,D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (182).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (184).jpg,bd_rice8,0.99534553,D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (182).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (206).jpg,bd_rice8,0.98356634,D:\Rice\data\bd_rice8\Leaf scald\testing__Leaf_scald (31).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (71).jpg,bd_rice8,0.98706704,D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (70).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (92).jpg,bd_rice8,0.98502386,D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (93).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Leaf scald\validation__Leaf_scald (7).jpg,bd_rice8,0.971597,D:\Rice\data\bd_rice8\Leaf scald\training__Leaf_scald (140).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Narrow Brown Leaf Spot\training__Narrow_brown_leaf_spot (36).jpg,bd_rice8,0.9707747,D:\Rice\data\bd_rice8\Leaf scald\testing__Leaf_scald (11).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Narrow Brown Leaf Spot\training__Narrow_brown_leaf_spot (58).jpg,bd_rice8,0.9901249,D:\Rice\data\bd_rice8\Narrow Brown Leaf Spot\training__Narrow_brown_leaf_spot (59).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Rice Hispa\training__Rice_hispa (122).jpg,bd_rice8,0.98574024,D:\Rice\data\bd_rice8\Rice Hispa\training__Rice_hispa (136).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Rice Hispa\training__Rice_hispa (163).jpg,bd_rice8,0.9915249,D:\Rice\data\bd_rice8\Rice Hispa\training__Rice_hispa (162).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Rice Hispa\training__Rice_hispa (174).jpg,bd_rice8,0.9986495,D:\Rice\data\bd_rice8\Rice Hispa\training__Rice_hispa (166).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Rice Hispa\training__Rice_hispa (176).jpg,bd_rice8,0.9835393,D:\Rice\data\bd_rice8\Rice Hispa\training__Rice_hispa (177).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Rice Hispa\training__Rice_hispa (182).jpg,bd_rice8,0.9961704,D:\Rice\data\bd_rice8\Rice Hispa\training__Rice_hispa (180).jpg,bd_rice8,True
+D:\Rice\data\bd_rice8\Rice Hispa\training__Rice_hispa (217).jpg,bd_rice8,0.9761801,D:\Rice\data\bd_rice8\Rice Hispa\training__Rice_hispa (216).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Rice Hispa\training__Rice_hispa (221).jpg,bd_rice8,0.9726895,D:\Rice\data\bd_rice8\Rice Hispa\training__Rice_hispa (222).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Rice Hispa\validation__Rice_hispa (12).jpg,bd_rice8,0.9811232,D:\Rice\data\bd_rice8\Rice Hispa\training__Rice_hispa (230).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Sheath Blight\testing__Sheath_Blight (15).jpg,bd_rice8,0.97544694,D:\Rice\data\bd_rice8\Sheath Blight\testing__Sheath_Blight (14).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Sheath Blight\testing__Sheath_Blight (25).jpg,bd_rice8,0.971271,D:\Rice\data\bd_rice8\Sheath Blight\testing__Sheath_Blight (19).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Sheath Blight\testing__Sheath_Blight (45).jpg,bd_rice8,0.9741708,D:\Rice\data\bd_rice8\Sheath Blight\training__Sheath_blight (206).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Sheath Blight\training__Sheath_blight (157).jpg,bd_rice8,0.98636955,D:\Rice\data\bd_rice8\Sheath Blight\testing__Sheath_Blight (30).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Sheath Blight\training__Sheath_blight (238).jpg,bd_rice8,0.9805718,D:\Rice\data\bd_rice8\Sheath Blight\training__Sheath_blight (237).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Sheath Blight\training__Sheath_blight (295).jpg,bd_rice8,0.9814103,D:\Rice\data\bd_rice8\Sheath Blight\training__Sheath_blight (294).jpg,bd_rice8,False
+D:\Rice\data\bd_rice8\Sheath Blight\validation__Sheath_blight (18).jpg,bd_rice8,0.9781777,D:\Rice\data\bd_rice8\Sheath Blight\validation__Sheath_blight (19).jpg,bd_rice8,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\100445.jpg,paddy_doctor,0.98146844,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\107423.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\100447.jpg,paddy_doctor,0.9907224,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\102117.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\100982.jpg,paddy_doctor,0.97544676,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\101938.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\101406.jpg,paddy_doctor,0.98445934,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\108422.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\101544.jpg,paddy_doctor,0.9738991,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\100956.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\102127.jpg,paddy_doctor,0.98087037,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\109320.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\102726.jpg,paddy_doctor,0.9808971,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\109818.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\102981.jpg,paddy_doctor,0.9754294,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\102166.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\103230.jpg,paddy_doctor,0.9787464,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\104776.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\103389.jpg,paddy_doctor,0.9818329,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\104401.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\103606.jpg,paddy_doctor,0.9905459,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\105851.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\103920.jpg,paddy_doctor,0.9850129,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\108541.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\104271.jpg,paddy_doctor,0.98502386,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\109795.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\104657.jpg,paddy_doctor,0.9871212,D:\Rice\data\paddy_doctor\hispa\102754.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\104975.jpg,paddy_doctor,0.97105896,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\108868.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\105125.jpg,paddy_doctor,0.97344637,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\104576.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\105250.jpg,paddy_doctor,0.9819773,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\103686.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\105272.jpg,paddy_doctor,0.9848038,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\102582.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\105677.jpg,paddy_doctor,0.9858945,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\103355.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\106089.jpg,paddy_doctor,0.986981,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\101930.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\106092.jpg,paddy_doctor,0.9708414,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\104494.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\106754.jpg,paddy_doctor,0.98494965,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\100925.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\107064.jpg,paddy_doctor,0.97398823,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\106599.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\107873.jpg,paddy_doctor,0.98358613,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\107474.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\108039.jpg,paddy_doctor,0.9723185,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\109460.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\108102.jpg,paddy_doctor,0.9811329,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\109214.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\108183.jpg,paddy_doctor,0.98060685,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\107254.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\108199.jpg,paddy_doctor,0.9729384,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\106645.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\108673.jpg,paddy_doctor,0.97760236,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\108748.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\108696.jpg,paddy_doctor,0.97440976,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\103056.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\108697.jpg,paddy_doctor,0.9822243,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\108422.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\108765.jpg,paddy_doctor,0.9808203,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\107423.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\108929.jpg,paddy_doctor,0.97043294,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\107904.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\109173.jpg,paddy_doctor,0.98946637,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\106292.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\109275.jpg,paddy_doctor,0.98403674,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\102206.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\109422.jpg,paddy_doctor,0.98788303,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\102667.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\109674.jpg,paddy_doctor,0.9728792,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\105324.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\109844.jpg,paddy_doctor,0.97986096,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\109972.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\110382.jpg,paddy_doctor,0.98287934,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\105273.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_blight\110400.jpg,paddy_doctor,0.974853,D:\Rice\data\philippines\bacterial_leaf_blight\x__BLB (91).jpg,philippines,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\100081.jpg,paddy_doctor,0.9878147,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\104405.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\100409.jpg,paddy_doctor,0.97561014,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\100869.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\100494.jpg,paddy_doctor,0.99072677,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\105219.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\100552.jpg,paddy_doctor,0.9750323,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\107224.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\101422.jpg,paddy_doctor,0.9860771,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\107892.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\101461.jpg,paddy_doctor,0.9749116,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\108864.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\101631.jpg,paddy_doctor,0.9835095,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\109268.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\101874.jpg,paddy_doctor,0.97749734,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\103399.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\102295.jpg,paddy_doctor,0.9828348,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\100150.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\102442.jpg,paddy_doctor,0.9771316,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\107841.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\102545.jpg,paddy_doctor,0.9882184,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\101151.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\102984.jpg,paddy_doctor,0.9803596,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\107051.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\103843.jpg,paddy_doctor,0.9728043,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\101316.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\104389.jpg,paddy_doctor,0.97379345,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\102865.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\104447.jpg,paddy_doctor,0.98626834,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\104530.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\104487.jpg,paddy_doctor,0.9857632,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\104005.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\104881.jpg,paddy_doctor,0.9712132,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\110173.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\105230.jpg,paddy_doctor,0.9831892,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\101600.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\105323.jpg,paddy_doctor,0.9864455,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\106848.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\105403.jpg,paddy_doctor,0.99083906,D:\Rice\data\paddy_doctor\downy_mildew\100655.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\105457.jpg,paddy_doctor,0.98123544,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\109268.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\105588.jpg,paddy_doctor,0.9720935,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\102159.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\105589.jpg,paddy_doctor,0.9906759,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\106848.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\107278.jpg,paddy_doctor,0.9764453,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\103322.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\107554.jpg,paddy_doctor,0.97197026,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\108089.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\107644.jpg,paddy_doctor,0.97742295,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\107479.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\107666.jpg,paddy_doctor,0.9917094,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\107150.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\108241.jpg,paddy_doctor,0.97582173,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\100869.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\108253.jpg,paddy_doctor,0.98920995,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\107305.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\108321.jpg,paddy_doctor,0.98375034,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\105772.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\108482.jpg,paddy_doctor,0.9783792,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\108477.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\108486.jpg,paddy_doctor,0.9815439,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\108342.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\109008.jpg,paddy_doctor,0.9782691,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\104135.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\109594.jpg,paddy_doctor,0.9871433,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\107984.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\109623.jpg,paddy_doctor,0.98720974,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\107341.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\109906.jpg,paddy_doctor,0.9849315,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\108370.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_leaf_streak\110112.jpg,paddy_doctor,0.9955859,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\100084.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\100251.jpg,paddy_doctor,0.981107,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\103639.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\100377.jpg,paddy_doctor,0.97044617,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\106318.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\100828.jpg,paddy_doctor,0.9705818,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\101139.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\101073.jpg,paddy_doctor,0.9705531,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\100601.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\101267.jpg,paddy_doctor,0.97891736,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\107214.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\101906.jpg,paddy_doctor,0.9832773,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\103932.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\101964.jpg,paddy_doctor,0.9729982,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\110185.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\102136.jpg,paddy_doctor,0.977354,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\109434.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\102464.jpg,paddy_doctor,0.9862249,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\106578.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\103725.jpg,paddy_doctor,0.9755064,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\103968.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\103735.jpg,paddy_doctor,0.98411536,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\109270.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\103817.jpg,paddy_doctor,0.97759396,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\102477.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\104192.jpg,paddy_doctor,0.98486406,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\100495.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\104320.jpg,paddy_doctor,0.97677904,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\108408.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\104465.jpg,paddy_doctor,0.98976713,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\101192.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\104636.jpg,paddy_doctor,0.97650695,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\101031.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\105145.jpg,paddy_doctor,0.9784547,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\104980.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\105578.jpg,paddy_doctor,0.9704223,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\108878.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\105746.jpg,paddy_doctor,0.9798443,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\109270.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\106686.jpg,paddy_doctor,0.97462094,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\104127.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\107403.jpg,paddy_doctor,0.9779892,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\109076.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\107854.jpg,paddy_doctor,0.99093306,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\101192.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\108083.jpg,paddy_doctor,0.97587264,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\105646.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\108172.jpg,paddy_doctor,0.9729879,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\105377.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\109263.jpg,paddy_doctor,0.9701501,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\102955.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\110190.jpg,paddy_doctor,0.9705758,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\110121.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\bacterial_panicle_blight\110376.jpg,paddy_doctor,0.97216743,D:\Rice\data\paddy_doctor\bacterial_panicle_blight\107358.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100039.jpg,paddy_doctor,0.9823594,D:\Rice\data\paddy_doctor\blast\106172.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100080.jpg,paddy_doctor,0.98462594,D:\Rice\data\paddy_doctor\blast\109019.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100104.jpg,paddy_doctor,0.9818051,D:\Rice\data\paddy_doctor\blast\108997.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100123.jpg,paddy_doctor,0.9886978,D:\Rice\data\paddy_doctor\blast\108498.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100161.jpg,paddy_doctor,0.97633314,D:\Rice\data\paddy_doctor\blast\105006.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100215.jpg,paddy_doctor,0.9846507,D:\Rice\data\paddy_doctor\blast\102615.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100348.jpg,paddy_doctor,0.9714902,D:\Rice\data\paddy_doctor\blast\102611.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100379.jpg,paddy_doctor,0.98420024,D:\Rice\data\paddy_doctor\blast\100774.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100442.jpg,paddy_doctor,0.9725219,D:\Rice\data\paddy_doctor\blast\109188.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100498.jpg,paddy_doctor,0.9819626,D:\Rice\data\paddy_doctor\blast\101465.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100501.jpg,paddy_doctor,0.98070836,D:\Rice\data\paddy_doctor\blast\107985.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100590.jpg,paddy_doctor,0.9759182,D:\Rice\data\paddy_doctor\blast\100629.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100604.jpg,paddy_doctor,0.9816124,D:\Rice\data\paddy_doctor\blast\107225.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100642.jpg,paddy_doctor,0.99039537,D:\Rice\data\paddy_doctor\blast\106489.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100674.jpg,paddy_doctor,0.9837911,D:\Rice\data\paddy_doctor\blast\106443.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100719.jpg,paddy_doctor,0.9719413,D:\Rice\data\paddy_doctor\blast\107240.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100726.jpg,paddy_doctor,0.97779703,D:\Rice\data\paddy_doctor\blast\101045.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100745.jpg,paddy_doctor,0.9831512,D:\Rice\data\paddy_doctor\blast\101019.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100756.jpg,paddy_doctor,0.9901775,D:\Rice\data\paddy_doctor\blast\105204.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100952.jpg,paddy_doctor,0.9729815,D:\Rice\data\paddy_doctor\blast\108942.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\100984.jpg,paddy_doctor,0.9911601,D:\Rice\data\paddy_doctor\blast\101754.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\blast\100993.jpg,paddy_doctor,0.9854115,D:\Rice\data\paddy_doctor\blast\103742.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\101007.jpg,paddy_doctor,0.9856367,D:\Rice\data\paddy_doctor\blast\102218.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\101085.jpg,paddy_doctor,0.99577904,D:\Rice\data\paddy_doctor\blast\107440.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\blast\101171.jpg,paddy_doctor,0.9745723,D:\Rice\data\paddy_doctor\blast\103013.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\101172.jpg,paddy_doctor,0.98897177,D:\Rice\data\paddy_doctor\blast\105944.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\101182.jpg,paddy_doctor,0.9783179,D:\Rice\data\paddy_doctor\blast\107524.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\101220.jpg,paddy_doctor,0.97770745,D:\Rice\data\paddy_doctor\blast\101285.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\101226.jpg,paddy_doctor,0.9710853,D:\Rice\data\paddy_doctor\blast\109148.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\101250.jpg,paddy_doctor,0.9776816,D:\Rice\data\paddy_doctor\blast\101079.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\101290.jpg,paddy_doctor,0.9731971,D:\Rice\data\paddy_doctor\blast\106040.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\101323.jpg,paddy_doctor,0.9853939,D:\Rice\data\paddy_doctor\blast\100812.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\101472.jpg,paddy_doctor,0.9807732,D:\Rice\data\paddy_doctor\blast\100522.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\blast\101498.jpg,paddy_doctor,0.98605514,D:\Rice\data\paddy_doctor\blast\105458.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\101537.jpg,paddy_doctor,0.98654324,D:\Rice\data\paddy_doctor\blast\104757.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\101630.jpg,paddy_doctor,0.9785695,D:\Rice\data\paddy_doctor\blast\106775.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\101688.jpg,paddy_doctor,0.9830938,D:\Rice\data\paddy_doctor\blast\101045.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\101755.jpg,paddy_doctor,0.98073256,D:\Rice\data\paddy_doctor\blast\100127.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\101947.jpg,paddy_doctor,0.9850575,D:\Rice\data\paddy_doctor\blast\101435.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\blast\101971.jpg,paddy_doctor,0.9848758,D:\Rice\data\paddy_doctor\blast\108763.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\101988.jpg,paddy_doctor,0.98105204,D:\Rice\data\paddy_doctor\blast\109564.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102005.jpg,paddy_doctor,0.98523986,D:\Rice\data\paddy_doctor\blast\104516.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102034.jpg,paddy_doctor,0.98847014,D:\Rice\data\paddy_doctor\blast\106069.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102055.jpg,paddy_doctor,0.9835488,D:\Rice\data\paddy_doctor\blast\103990.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102066.jpg,paddy_doctor,0.9705973,D:\Rice\data\paddy_doctor\blast\103295.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\blast\102069.jpg,paddy_doctor,0.98696166,D:\Rice\data\paddy_doctor\blast\103514.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102091.jpg,paddy_doctor,0.9780921,D:\Rice\data\paddy_doctor\blast\106148.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102188.jpg,paddy_doctor,0.9813282,D:\Rice\data\paddy_doctor\blast\107577.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102198.jpg,paddy_doctor,0.97833735,D:\Rice\data\paddy_doctor\blast\103305.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102244.jpg,paddy_doctor,0.9809341,D:\Rice\data\paddy_doctor\blast\107218.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102466.jpg,paddy_doctor,0.97307986,D:\Rice\data\paddy_doctor\blast\102558.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102478.jpg,paddy_doctor,0.98450285,D:\Rice\data\paddy_doctor\blast\104351.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102514.jpg,paddy_doctor,0.9896033,D:\Rice\data\paddy_doctor\blast\109602.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\blast\102562.jpg,paddy_doctor,0.97946334,D:\Rice\data\paddy_doctor\blast\106398.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102571.jpg,paddy_doctor,0.9709073,D:\Rice\data\paddy_doctor\blast\109326.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102685.jpg,paddy_doctor,0.97554505,D:\Rice\data\paddy_doctor\blast\109019.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102687.jpg,paddy_doctor,0.975018,D:\Rice\data\paddy_doctor\blast\108742.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102745.jpg,paddy_doctor,0.9731142,D:\Rice\data\paddy_doctor\blast\102349.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102746.jpg,paddy_doctor,0.9702091,D:\Rice\data\paddy_doctor\blast\102393.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102828.jpg,paddy_doctor,0.9884491,D:\Rice\data\paddy_doctor\blast\106607.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102832.jpg,paddy_doctor,0.9740009,D:\Rice\data\paddy_doctor\blast\102621.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102853.jpg,paddy_doctor,0.97739375,D:\Rice\data\paddy_doctor\blast\109780.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102877.jpg,paddy_doctor,0.9819965,D:\Rice\data\paddy_doctor\blast\105995.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102892.jpg,paddy_doctor,0.972032,D:\Rice\data\paddy_doctor\blast\103327.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102923.jpg,paddy_doctor,0.979322,D:\Rice\data\paddy_doctor\blast\108941.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\102958.jpg,paddy_doctor,0.9796461,D:\Rice\data\paddy_doctor\blast\108890.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103024.jpg,paddy_doctor,0.9834368,D:\Rice\data\paddy_doctor\blast\104226.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103149.jpg,paddy_doctor,0.98156685,D:\Rice\data\paddy_doctor\blast\109732.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103293.jpg,paddy_doctor,0.9763067,D:\Rice\data\paddy_doctor\blast\106909.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103298.jpg,paddy_doctor,0.9702263,D:\Rice\data\paddy_doctor\blast\102453.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103341.jpg,paddy_doctor,0.97791004,D:\Rice\data\paddy_doctor\blast\103877.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103379.jpg,paddy_doctor,0.98393595,D:\Rice\data\paddy_doctor\blast\107881.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103479.jpg,paddy_doctor,0.9783423,D:\Rice\data\paddy_doctor\blast\108890.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103490.jpg,paddy_doctor,0.99051416,D:\Rice\data\paddy_doctor\blast\106245.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\blast\103491.jpg,paddy_doctor,0.9751229,D:\Rice\data\paddy_doctor\blast\107123.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103504.jpg,paddy_doctor,0.99058586,D:\Rice\data\paddy_doctor\downy_mildew\102283.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103550.jpg,paddy_doctor,0.98504484,D:\Rice\data\paddy_doctor\blast\109505.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103611.jpg,paddy_doctor,0.9729633,D:\Rice\data\paddy_doctor\blast\104643.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103612.jpg,paddy_doctor,0.97384727,D:\Rice\data\paddy_doctor\blast\109505.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103745.jpg,paddy_doctor,0.9709309,D:\Rice\data\paddy_doctor\blast\101019.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103746.jpg,paddy_doctor,0.9820949,D:\Rice\data\paddy_doctor\blast\102724.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103764.jpg,paddy_doctor,0.97195804,D:\Rice\data\paddy_doctor\blast\109359.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103780.jpg,paddy_doctor,0.97674227,D:\Rice\data\paddy_doctor\blast\101186.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103902.jpg,paddy_doctor,0.9799359,D:\Rice\data\paddy_doctor\blast\105462.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\103975.jpg,paddy_doctor,0.97689325,D:\Rice\data\paddy_doctor\blast\103938.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\104139.jpg,paddy_doctor,0.98070633,D:\Rice\data\paddy_doctor\blast\103020.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\104156.jpg,paddy_doctor,0.97268474,D:\Rice\data\paddy_doctor\blast\106847.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\104158.jpg,paddy_doctor,0.9767296,D:\Rice\data\paddy_doctor\blast\105552.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\104264.jpg,paddy_doctor,0.9757249,D:\Rice\data\paddy_doctor\blast\101698.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\104356.jpg,paddy_doctor,0.97616416,D:\Rice\data\paddy_doctor\blast\101125.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\104413.jpg,paddy_doctor,0.9853163,D:\Rice\data\paddy_doctor\blast\101125.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\104476.jpg,paddy_doctor,0.9758003,D:\Rice\data\paddy_doctor\blast\103844.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\104477.jpg,paddy_doctor,0.9808615,D:\Rice\data\paddy_doctor\blast\102949.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\104618.jpg,paddy_doctor,0.9840802,D:\Rice\data\paddy_doctor\blast\108044.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\104651.jpg,paddy_doctor,0.98375076,D:\Rice\data\paddy_doctor\blast\106775.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\104720.jpg,paddy_doctor,0.98175544,D:\Rice\data\paddy_doctor\blast\105936.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\104733.jpg,paddy_doctor,0.9791727,D:\Rice\data\paddy_doctor\blast\108398.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\104747.jpg,paddy_doctor,0.98223937,D:\Rice\data\paddy_doctor\blast\104571.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105009.jpg,paddy_doctor,0.9855719,D:\Rice\data\paddy_doctor\blast\101935.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105131.jpg,paddy_doctor,0.9880346,D:\Rice\data\paddy_doctor\blast\107692.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105234.jpg,paddy_doctor,0.97650903,D:\Rice\data\paddy_doctor\blast\101772.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105347.jpg,paddy_doctor,0.97676164,D:\Rice\data\paddy_doctor\blast\101707.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105396.jpg,paddy_doctor,0.98209816,D:\Rice\data\paddy_doctor\blast\106245.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105418.jpg,paddy_doctor,0.9702504,D:\Rice\data\paddy_doctor\blast\107240.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105432.jpg,paddy_doctor,0.9727884,D:\Rice\data\paddy_doctor\blast\106059.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105467.jpg,paddy_doctor,0.9897284,D:\Rice\data\paddy_doctor\blast\102007.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105488.jpg,paddy_doctor,0.97355914,D:\Rice\data\paddy_doctor\blast\104575.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105498.jpg,paddy_doctor,0.97642195,D:\Rice\data\paddy_doctor\blast\105226.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105688.jpg,paddy_doctor,0.98520815,D:\Rice\data\paddy_doctor\blast\100801.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105796.jpg,paddy_doctor,0.98047745,D:\Rice\data\paddy_doctor\blast\110261.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105803.jpg,paddy_doctor,0.9701421,D:\Rice\data\paddy_doctor\blast\100277.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105889.jpg,paddy_doctor,0.984852,D:\Rice\data\paddy_doctor\blast\106775.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105918.jpg,paddy_doctor,0.9888891,D:\Rice\data\paddy_doctor\blast\104225.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105920.jpg,paddy_doctor,0.97968835,D:\Rice\data\paddy_doctor\blast\104249.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105925.jpg,paddy_doctor,0.98911947,D:\Rice\data\paddy_doctor\blast\106067.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\105938.jpg,paddy_doctor,0.9754607,D:\Rice\data\paddy_doctor\blast\102114.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\106023.jpg,paddy_doctor,0.98981684,D:\Rice\data\paddy_doctor\blast\104757.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\106130.jpg,paddy_doctor,0.9711442,D:\Rice\data\paddy_doctor\blast\102909.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\106276.jpg,paddy_doctor,0.9848076,D:\Rice\data\paddy_doctor\blast\108225.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\106357.jpg,paddy_doctor,0.976256,D:\Rice\data\paddy_doctor\blast\102949.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\106473.jpg,paddy_doctor,0.98630935,D:\Rice\data\paddy_doctor\blast\107731.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\106493.jpg,paddy_doctor,0.98690933,D:\Rice\data\paddy_doctor\blast\103652.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\106513.jpg,paddy_doctor,0.9750661,D:\Rice\data\paddy_doctor\blast\106176.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\106536.jpg,paddy_doctor,0.974368,D:\Rice\data\paddy_doctor\blast\105886.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\106560.jpg,paddy_doctor,0.97010964,D:\Rice\data\paddy_doctor\blast\108181.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\106604.jpg,paddy_doctor,0.9841724,D:\Rice\data\paddy_doctor\blast\106048.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\106850.jpg,paddy_doctor,0.9770107,D:\Rice\data\paddy_doctor\blast\104369.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107099.jpg,paddy_doctor,0.9831382,D:\Rice\data\paddy_doctor\blast\101080.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107208.jpg,paddy_doctor,0.98444515,D:\Rice\data\paddy_doctor\blast\100673.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107222.jpg,paddy_doctor,0.98180306,D:\Rice\data\paddy_doctor\blast\107456.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107248.jpg,paddy_doctor,0.9765394,D:\Rice\data\paddy_doctor\blast\106832.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107327.jpg,paddy_doctor,0.97878706,D:\Rice\data\paddy_doctor\blast\102515.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107391.jpg,paddy_doctor,0.97975826,D:\Rice\data\paddy_doctor\blast\103272.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107412.jpg,paddy_doctor,0.98047763,D:\Rice\data\paddy_doctor\blast\101042.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107430.jpg,paddy_doctor,0.98220015,D:\Rice\data\paddy_doctor\blast\109747.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107503.jpg,paddy_doctor,0.98259866,D:\Rice\data\paddy_doctor\blast\109022.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107590.jpg,paddy_doctor,0.97009104,D:\Rice\data\paddy_doctor\blast\107692.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107604.jpg,paddy_doctor,0.9860765,D:\Rice\data\paddy_doctor\blast\103990.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107664.jpg,paddy_doctor,0.9817211,D:\Rice\data\paddy_doctor\blast\102453.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107817.jpg,paddy_doctor,0.98861885,D:\Rice\data\paddy_doctor\blast\101045.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107858.jpg,paddy_doctor,0.9832079,D:\Rice\data\paddy_doctor\blast\109780.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107880.jpg,paddy_doctor,0.9796474,D:\Rice\data\paddy_doctor\blast\105277.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107905.jpg,paddy_doctor,0.97458756,D:\Rice\data\paddy_doctor\blast\102395.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\107975.jpg,paddy_doctor,0.9752525,D:\Rice\data\paddy_doctor\blast\100288.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108068.jpg,paddy_doctor,0.97206515,D:\Rice\data\paddy_doctor\blast\107645.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108075.jpg,paddy_doctor,0.97042817,D:\Rice\data\paddy_doctor\blast\107114.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108147.jpg,paddy_doctor,0.98749924,D:\Rice\data\paddy_doctor\blast\105497.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108174.jpg,paddy_doctor,0.97286844,D:\Rice\data\paddy_doctor\blast\102079.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108175.jpg,paddy_doctor,0.98838085,D:\Rice\data\paddy_doctor\blast\103506.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108217.jpg,paddy_doctor,0.9845084,D:\Rice\data\paddy_doctor\blast\101045.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108247.jpg,paddy_doctor,0.98371035,D:\Rice\data\paddy_doctor\blast\102515.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108293.jpg,paddy_doctor,0.9776173,D:\Rice\data\paddy_doctor\blast\103272.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108294.jpg,paddy_doctor,0.9841814,D:\Rice\data\paddy_doctor\blast\108744.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108316.jpg,paddy_doctor,0.9733204,D:\Rice\data\paddy_doctor\blast\103118.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108418.jpg,paddy_doctor,0.9773701,D:\Rice\data\paddy_doctor\blast\100154.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108451.jpg,paddy_doctor,0.97316694,D:\Rice\data\paddy_doctor\blast\102192.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108669.jpg,paddy_doctor,0.9865289,D:\Rice\data\paddy_doctor\blast\109354.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108722.jpg,paddy_doctor,0.97829986,D:\Rice\data\paddy_doctor\blast\103374.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108753.jpg,paddy_doctor,0.98829204,D:\Rice\data\paddy_doctor\blast\102949.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108761.jpg,paddy_doctor,0.9786941,D:\Rice\data\paddy_doctor\blast\109387.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108867.jpg,paddy_doctor,0.9725027,D:\Rice\data\paddy_doctor\blast\103854.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108943.jpg,paddy_doctor,0.9711336,D:\Rice\data\paddy_doctor\blast\109188.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108964.jpg,paddy_doctor,0.97664434,D:\Rice\data\paddy_doctor\blast\109421.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\108987.jpg,paddy_doctor,0.9784099,D:\Rice\data\paddy_doctor\blast\105028.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109038.jpg,paddy_doctor,0.9895324,D:\Rice\data\paddy_doctor\blast\109603.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109048.jpg,paddy_doctor,0.98685926,D:\Rice\data\paddy_doctor\blast\106405.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109070.jpg,paddy_doctor,0.9871936,D:\Rice\data\paddy_doctor\blast\106621.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109078.jpg,paddy_doctor,0.9767461,D:\Rice\data\paddy_doctor\blast\100292.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109083.jpg,paddy_doctor,0.9771617,D:\Rice\data\paddy_doctor\blast\102813.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109218.jpg,paddy_doctor,0.98003256,D:\Rice\data\paddy_doctor\blast\106550.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109432.jpg,paddy_doctor,0.99060804,D:\Rice\data\paddy_doctor\blast\103421.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109507.jpg,paddy_doctor,0.9784672,D:\Rice\data\paddy_doctor\blast\105509.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109508.jpg,paddy_doctor,0.97656924,D:\Rice\data\paddy_doctor\blast\105162.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109529.jpg,paddy_doctor,0.98245233,D:\Rice\data\paddy_doctor\blast\105552.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109546.jpg,paddy_doctor,0.97177327,D:\Rice\data\paddy_doctor\blast\103758.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109657.jpg,paddy_doctor,0.9717856,D:\Rice\data\paddy_doctor\blast\108398.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109687.jpg,paddy_doctor,0.9794805,D:\Rice\data\paddy_doctor\blast\100154.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109699.jpg,paddy_doctor,0.9842558,D:\Rice\data\paddy_doctor\blast\108956.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109717.jpg,paddy_doctor,0.9790457,D:\Rice\data\paddy_doctor\blast\101984.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109725.jpg,paddy_doctor,0.9936293,D:\Rice\data\paddy_doctor\blast\108044.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\blast\109728.jpg,paddy_doctor,0.9782979,D:\Rice\data\paddy_doctor\blast\104832.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109874.jpg,paddy_doctor,0.97967446,D:\Rice\data\paddy_doctor\blast\102674.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109903.jpg,paddy_doctor,0.9702822,D:\Rice\data\paddy_doctor\blast\105538.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109909.jpg,paddy_doctor,0.9833688,D:\Rice\data\paddy_doctor\blast\110186.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\blast\109937.jpg,paddy_doctor,0.99063206,D:\Rice\data\paddy_doctor\blast\103354.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109968.jpg,paddy_doctor,0.98192346,D:\Rice\data\paddy_doctor\blast\101817.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\109996.jpg,paddy_doctor,0.9736228,D:\Rice\data\paddy_doctor\blast\102946.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\110051.jpg,paddy_doctor,0.9848587,D:\Rice\data\paddy_doctor\blast\107195.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\blast\110101.jpg,paddy_doctor,0.9893347,D:\Rice\data\paddy_doctor\blast\102178.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\110189.jpg,paddy_doctor,0.97137487,D:\Rice\data\paddy_doctor\blast\105325.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\110293.jpg,paddy_doctor,0.99353075,D:\Rice\data\paddy_doctor\blast\104760.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\110326.jpg,paddy_doctor,0.97226393,D:\Rice\data\paddy_doctor\blast\106172.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\blast\110360.jpg,paddy_doctor,0.97796524,D:\Rice\data\paddy_doctor\blast\103142.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\100041.jpg,paddy_doctor,0.98494875,D:\Rice\data\paddy_doctor\brown_spot\100702.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\100096.jpg,paddy_doctor,0.98253024,D:\Rice\data\paddy_doctor\brown_spot\107072.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\100201.jpg,paddy_doctor,0.98430467,D:\Rice\data\paddy_doctor\brown_spot\100710.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\100275.jpg,paddy_doctor,0.9744758,D:\Rice\data\paddy_doctor\brown_spot\109194.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\100361.jpg,paddy_doctor,0.9824019,D:\Rice\data\paddy_doctor\brown_spot\104104.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\100380.jpg,paddy_doctor,0.97149885,D:\Rice\data\paddy_doctor\brown_spot\108564.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\100475.jpg,paddy_doctor,0.97931,D:\Rice\data\paddy_doctor\brown_spot\103592.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\100528.jpg,paddy_doctor,0.9860761,D:\Rice\data\paddy_doctor\brown_spot\103592.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\100736.jpg,paddy_doctor,0.9952627,D:\Rice\data\paddy_doctor\brown_spot\103687.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\brown_spot\100871.jpg,paddy_doctor,0.97449666,D:\Rice\data\paddy_doctor\brown_spot\106549.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\100895.jpg,paddy_doctor,0.9791058,D:\Rice\data\paddy_doctor\brown_spot\108087.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\101070.jpg,paddy_doctor,0.974312,D:\Rice\data\paddy_doctor\brown_spot\100384.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\101135.jpg,paddy_doctor,0.9714542,D:\Rice\data\paddy_doctor\brown_spot\108235.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\101195.jpg,paddy_doctor,0.99174684,D:\Rice\data\paddy_doctor\brown_spot\109194.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\brown_spot\101265.jpg,paddy_doctor,0.98110497,D:\Rice\data\paddy_doctor\brown_spot\103446.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\101356.jpg,paddy_doctor,0.9779384,D:\Rice\data\paddy_doctor\brown_spot\109694.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\101668.jpg,paddy_doctor,0.98683345,D:\Rice\data\paddy_doctor\brown_spot\102390.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\101713.jpg,paddy_doctor,0.98319465,D:\Rice\data\paddy_doctor\brown_spot\107923.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\101879.jpg,paddy_doctor,0.9818332,D:\Rice\data\paddy_doctor\brown_spot\107624.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\101985.jpg,paddy_doctor,0.97762215,D:\Rice\data\paddy_doctor\brown_spot\103915.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\102077.jpg,paddy_doctor,0.99259263,D:\Rice\data\paddy_doctor\brown_spot\108871.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\brown_spot\102303.jpg,paddy_doctor,0.9811682,D:\Rice\data\paddy_doctor\brown_spot\109523.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\102402.jpg,paddy_doctor,0.98025453,D:\Rice\data\paddy_doctor\brown_spot\102812.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\102447.jpg,paddy_doctor,0.9707767,D:\Rice\data\paddy_doctor\brown_spot\103120.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\102527.jpg,paddy_doctor,0.99277383,D:\Rice\data\paddy_doctor\brown_spot\109694.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\102956.jpg,paddy_doctor,0.9731043,D:\Rice\data\paddy_doctor\brown_spot\106080.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\103334.jpg,paddy_doctor,0.97740185,D:\Rice\data\paddy_doctor\brown_spot\109539.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\103489.jpg,paddy_doctor,0.97705454,D:\Rice\data\paddy_doctor\brown_spot\102348.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\103509.jpg,paddy_doctor,0.9725787,D:\Rice\data\paddy_doctor\brown_spot\107469.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\103635.jpg,paddy_doctor,0.9702896,D:\Rice\data\paddy_doctor\brown_spot\105353.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\103892.jpg,paddy_doctor,0.9869828,D:\Rice\data\paddy_doctor\brown_spot\104580.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\103897.jpg,paddy_doctor,0.98546803,D:\Rice\data\paddy_doctor\brown_spot\108107.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\104204.jpg,paddy_doctor,0.97902817,D:\Rice\data\paddy_doctor\brown_spot\104493.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\104353.jpg,paddy_doctor,0.9866984,D:\Rice\data\paddy_doctor\brown_spot\101273.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\brown_spot\104564.jpg,paddy_doctor,0.97585124,D:\Rice\data\paddy_doctor\brown_spot\108807.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\104689.jpg,paddy_doctor,0.9752416,D:\Rice\data\paddy_doctor\brown_spot\109141.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\104709.jpg,paddy_doctor,0.9747762,D:\Rice\data\paddy_doctor\brown_spot\108235.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\104932.jpg,paddy_doctor,0.99377555,D:\Rice\data\paddy_doctor\brown_spot\108807.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\brown_spot\104987.jpg,paddy_doctor,0.9899135,D:\Rice\data\paddy_doctor\brown_spot\106660.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\105126.jpg,paddy_doctor,0.9760699,D:\Rice\data\paddy_doctor\brown_spot\105176.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\105214.jpg,paddy_doctor,0.97277653,D:\Rice\data\paddy_doctor\brown_spot\100470.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\105590.jpg,paddy_doctor,0.97944856,D:\Rice\data\paddy_doctor\blast\100439.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\105668.jpg,paddy_doctor,0.9789963,D:\Rice\data\paddy_doctor\brown_spot\100067.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\106071.jpg,paddy_doctor,0.97206604,D:\Rice\data\paddy_doctor\brown_spot\104002.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\106079.jpg,paddy_doctor,0.97074586,D:\Rice\data\paddy_doctor\brown_spot\104560.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\106204.jpg,paddy_doctor,0.9746668,D:\Rice\data\paddy_doctor\brown_spot\105169.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\106343.jpg,paddy_doctor,0.9763739,D:\Rice\data\paddy_doctor\brown_spot\107457.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\106421.jpg,paddy_doctor,0.98631334,D:\Rice\data\paddy_doctor\brown_spot\103633.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\106617.jpg,paddy_doctor,0.9934792,D:\Rice\data\paddy_doctor\brown_spot\103835.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\106627.jpg,paddy_doctor,0.9955992,D:\Rice\data\paddy_doctor\brown_spot\103687.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\brown_spot\106682.jpg,paddy_doctor,0.9719432,D:\Rice\data\paddy_doctor\brown_spot\103726.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\106774.jpg,paddy_doctor,0.98243636,D:\Rice\data\paddy_doctor\brown_spot\108346.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\106810.jpg,paddy_doctor,0.98981124,D:\Rice\data\paddy_doctor\downy_mildew\109265.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\106840.jpg,paddy_doctor,0.97222364,D:\Rice\data\paddy_doctor\brown_spot\104560.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\107250.jpg,paddy_doctor,0.98114085,D:\Rice\data\paddy_doctor\brown_spot\107972.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\107464.jpg,paddy_doctor,0.9905486,D:\Rice\data\paddy_doctor\brown_spot\103425.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\107558.jpg,paddy_doctor,0.9852,D:\Rice\data\paddy_doctor\brown_spot\103438.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\107584.jpg,paddy_doctor,0.9944632,D:\Rice\data\paddy_doctor\brown_spot\104350.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\107589.jpg,paddy_doctor,0.97709495,D:\Rice\data\paddy_doctor\brown_spot\100384.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\107595.jpg,paddy_doctor,0.98214453,D:\Rice\data\paddy_doctor\brown_spot\100652.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\107661.jpg,paddy_doctor,0.9744271,D:\Rice\data\paddy_doctor\brown_spot\108107.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\107709.jpg,paddy_doctor,0.9920437,D:\Rice\data\paddy_doctor\brown_spot\107871.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\brown_spot\107870.jpg,paddy_doctor,0.9803514,D:\Rice\data\paddy_doctor\brown_spot\101407.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\108356.jpg,paddy_doctor,0.98594517,D:\Rice\data\paddy_doctor\brown_spot\101636.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\108745.jpg,paddy_doctor,0.9839314,D:\Rice\data\paddy_doctor\brown_spot\104093.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\108770.jpg,paddy_doctor,0.982449,D:\Rice\data\paddy_doctor\dead_heart\104042.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\108780.jpg,paddy_doctor,0.9871763,D:\Rice\data\paddy_doctor\brown_spot\104104.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\108808.jpg,paddy_doctor,0.9736073,D:\Rice\data\paddy_doctor\brown_spot\104247.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\108897.jpg,paddy_doctor,0.97383195,D:\Rice\data\paddy_doctor\brown_spot\107701.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\109259.jpg,paddy_doctor,0.9851469,D:\Rice\data\paddy_doctor\brown_spot\104675.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\109585.jpg,paddy_doctor,0.9775455,D:\Rice\data\paddy_doctor\brown_spot\103004.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\109845.jpg,paddy_doctor,0.9853221,D:\Rice\data\paddy_doctor\brown_spot\100574.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\110068.jpg,paddy_doctor,0.98736215,D:\Rice\data\paddy_doctor\brown_spot\106076.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\110211.jpg,paddy_doctor,0.9744737,D:\Rice\data\paddy_doctor\brown_spot\102932.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\brown_spot\110216.jpg,paddy_doctor,0.9831659,D:\Rice\data\paddy_doctor\brown_spot\108107.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\100026.jpg,paddy_doctor,0.9822583,D:\Rice\data\paddy_doctor\dead_heart\106555.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\100029.jpg,paddy_doctor,0.9814867,D:\Rice\data\paddy_doctor\dead_heart\104892.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\100089.jpg,paddy_doctor,0.9889411,D:\Rice\data\paddy_doctor\dead_heart\100779.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\100108.jpg,paddy_doctor,0.9767843,D:\Rice\data\paddy_doctor\dead_heart\101451.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\100206.jpg,paddy_doctor,0.9800837,D:\Rice\data\paddy_doctor\dead_heart\100644.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\100587.jpg,paddy_doctor,0.980386,D:\Rice\data\paddy_doctor\dead_heart\106066.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\100631.jpg,paddy_doctor,0.97695434,D:\Rice\data\paddy_doctor\dead_heart\107621.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\100684.jpg,paddy_doctor,0.9797504,D:\Rice\data\paddy_doctor\dead_heart\108296.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\100688.jpg,paddy_doctor,0.9875253,D:\Rice\data\paddy_doctor\dead_heart\104974.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\100798.jpg,paddy_doctor,0.9836254,D:\Rice\data\paddy_doctor\dead_heart\100087.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\100963.jpg,paddy_doctor,0.9850302,D:\Rice\data\paddy_doctor\dead_heart\108937.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\101133.jpg,paddy_doctor,0.9737919,D:\Rice\data\paddy_doctor\dead_heart\101737.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\101136.jpg,paddy_doctor,0.9769762,D:\Rice\data\paddy_doctor\dead_heart\103546.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\101191.jpg,paddy_doctor,0.9738494,D:\Rice\data\paddy_doctor\dead_heart\103349.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\101196.jpg,paddy_doctor,0.9822321,D:\Rice\data\paddy_doctor\dead_heart\108537.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\101248.jpg,paddy_doctor,0.9754076,D:\Rice\data\paddy_doctor\dead_heart\108695.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\101578.jpg,paddy_doctor,0.97909176,D:\Rice\data\paddy_doctor\dead_heart\100346.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\101582.jpg,paddy_doctor,0.9802383,D:\Rice\data\paddy_doctor\dead_heart\100578.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\101864.jpg,paddy_doctor,0.98754084,D:\Rice\data\paddy_doctor\dead_heart\103802.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\101870.jpg,paddy_doctor,0.9731645,D:\Rice\data\paddy_doctor\dead_heart\100423.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\102029.jpg,paddy_doctor,0.98133695,D:\Rice\data\paddy_doctor\dead_heart\102012.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\102134.jpg,paddy_doctor,0.9875979,D:\Rice\data\paddy_doctor\dead_heart\102234.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\102142.jpg,paddy_doctor,0.9784204,D:\Rice\data\paddy_doctor\dead_heart\105972.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\102343.jpg,paddy_doctor,0.9845955,D:\Rice\data\paddy_doctor\dead_heart\105946.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\dead_heart\102368.jpg,paddy_doctor,0.9851906,D:\Rice\data\paddy_doctor\dead_heart\105784.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\102388.jpg,paddy_doctor,0.98884106,D:\Rice\data\paddy_doctor\dead_heart\102076.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\102513.jpg,paddy_doctor,0.97439915,D:\Rice\data\paddy_doctor\dead_heart\100166.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\102666.jpg,paddy_doctor,0.9860064,D:\Rice\data\paddy_doctor\dead_heart\109504.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\102702.jpg,paddy_doctor,0.97757643,D:\Rice\data\paddy_doctor\dead_heart\107077.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\102905.jpg,paddy_doctor,0.98699474,D:\Rice\data\paddy_doctor\dead_heart\100672.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\102953.jpg,paddy_doctor,0.9938426,D:\Rice\data\paddy_doctor\dead_heart\101297.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\dead_heart\102997.jpg,paddy_doctor,0.9916543,D:\Rice\data\paddy_doctor\dead_heart\105956.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\103047.jpg,paddy_doctor,0.9700594,D:\Rice\data\paddy_doctor\dead_heart\107266.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\103184.jpg,paddy_doctor,0.98811245,D:\Rice\data\paddy_doctor\dead_heart\109057.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\103329.jpg,paddy_doctor,0.9817275,D:\Rice\data\paddy_doctor\dead_heart\109057.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\dead_heart\103388.jpg,paddy_doctor,0.9869717,D:\Rice\data\paddy_doctor\dead_heart\101138.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\103407.jpg,paddy_doctor,0.9850786,D:\Rice\data\paddy_doctor\dead_heart\109238.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\103613.jpg,paddy_doctor,0.9793187,D:\Rice\data\paddy_doctor\dead_heart\102121.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\103684.jpg,paddy_doctor,0.9888814,D:\Rice\data\paddy_doctor\dead_heart\100209.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\103689.jpg,paddy_doctor,0.9878632,D:\Rice\data\paddy_doctor\dead_heart\101065.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\103717.jpg,paddy_doctor,0.97264034,D:\Rice\data\paddy_doctor\dead_heart\103802.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\103730.jpg,paddy_doctor,0.98214895,D:\Rice\data\paddy_doctor\dead_heart\109764.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\103820.jpg,paddy_doctor,0.98813546,D:\Rice\data\paddy_doctor\dead_heart\107129.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\dead_heart\103864.jpg,paddy_doctor,0.9830024,D:\Rice\data\paddy_doctor\dead_heart\109540.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\103957.jpg,paddy_doctor,0.9818171,D:\Rice\data\paddy_doctor\dead_heart\110005.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\103969.jpg,paddy_doctor,0.98677385,D:\Rice\data\paddy_doctor\dead_heart\108460.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\104009.jpg,paddy_doctor,0.98464024,D:\Rice\data\paddy_doctor\dead_heart\101188.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\104076.jpg,paddy_doctor,0.97069764,D:\Rice\data\paddy_doctor\dead_heart\107141.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\104239.jpg,paddy_doctor,0.97635967,D:\Rice\data\paddy_doctor\dead_heart\107186.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\104408.jpg,paddy_doctor,0.9778937,D:\Rice\data\paddy_doctor\dead_heart\109180.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\104514.jpg,paddy_doctor,0.975767,D:\Rice\data\paddy_doctor\dead_heart\100106.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\104517.jpg,paddy_doctor,0.9780421,D:\Rice\data\paddy_doctor\dead_heart\105240.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\104836.jpg,paddy_doctor,0.9822512,D:\Rice\data\paddy_doctor\dead_heart\110405.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\104844.jpg,paddy_doctor,0.97462827,D:\Rice\data\paddy_doctor\dead_heart\100106.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\105071.jpg,paddy_doctor,0.971723,D:\Rice\data\paddy_doctor\dead_heart\108047.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\105093.jpg,paddy_doctor,0.97149616,D:\Rice\data\paddy_doctor\dead_heart\100214.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\105195.jpg,paddy_doctor,0.9745724,D:\Rice\data\paddy_doctor\dead_heart\102891.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\105440.jpg,paddy_doctor,0.97846264,D:\Rice\data\paddy_doctor\dead_heart\108152.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\105549.jpg,paddy_doctor,0.978763,D:\Rice\data\paddy_doctor\dead_heart\109409.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\dead_heart\105568.jpg,paddy_doctor,0.978289,D:\Rice\data\paddy_doctor\dead_heart\100675.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\105640.jpg,paddy_doctor,0.9724434,D:\Rice\data\paddy_doctor\dead_heart\103437.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\105651.jpg,paddy_doctor,0.97764516,D:\Rice\data\paddy_doctor\dead_heart\108945.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\105719.jpg,paddy_doctor,0.98689973,D:\Rice\data\paddy_doctor\dead_heart\100807.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\dead_heart\105767.jpg,paddy_doctor,0.98022556,D:\Rice\data\paddy_doctor\dead_heart\100578.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\105988.jpg,paddy_doctor,0.9737611,D:\Rice\data\paddy_doctor\dead_heart\102891.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\106082.jpg,paddy_doctor,0.9799175,D:\Rice\data\paddy_doctor\dead_heart\104150.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\dead_heart\106121.jpg,paddy_doctor,0.97805583,D:\Rice\data\paddy_doctor\dead_heart\100008.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\106222.jpg,paddy_doctor,0.9845008,D:\Rice\data\paddy_doctor\dead_heart\108740.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\106313.jpg,paddy_doctor,0.97578377,D:\Rice\data\paddy_doctor\dead_heart\107012.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\106346.jpg,paddy_doctor,0.9842762,D:\Rice\data\paddy_doctor\dead_heart\104150.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\106368.jpg,paddy_doctor,0.98696536,D:\Rice\data\paddy_doctor\dead_heart\108176.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\106376.jpg,paddy_doctor,0.9768381,D:\Rice\data\paddy_doctor\dead_heart\108248.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\106756.jpg,paddy_doctor,0.9758029,D:\Rice\data\paddy_doctor\dead_heart\106256.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\106762.jpg,paddy_doctor,0.97253144,D:\Rice\data\paddy_doctor\dead_heart\106648.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\106873.jpg,paddy_doctor,0.98598605,D:\Rice\data\paddy_doctor\dead_heart\108296.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\106925.jpg,paddy_doctor,0.9900235,D:\Rice\data\paddy_doctor\dead_heart\104425.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\106937.jpg,paddy_doctor,0.97574526,D:\Rice\data\paddy_doctor\dead_heart\109825.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\107018.jpg,paddy_doctor,0.9704392,D:\Rice\data\paddy_doctor\dead_heart\107621.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\107124.jpg,paddy_doctor,0.9790069,D:\Rice\data\paddy_doctor\dead_heart\108723.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\dead_heart\107127.jpg,paddy_doctor,0.97528267,D:\Rice\data\paddy_doctor\dead_heart\109255.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\107232.jpg,paddy_doctor,0.98776186,D:\Rice\data\paddy_doctor\dead_heart\102012.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\107261.jpg,paddy_doctor,0.98383695,D:\Rice\data\paddy_doctor\dead_heart\100423.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\107271.jpg,paddy_doctor,0.979758,D:\Rice\data\paddy_doctor\dead_heart\102234.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\107302.jpg,paddy_doctor,0.97815394,D:\Rice\data\paddy_doctor\dead_heart\106687.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\107560.jpg,paddy_doctor,0.97521967,D:\Rice\data\paddy_doctor\dead_heart\106647.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\107656.jpg,paddy_doctor,0.98546875,D:\Rice\data\paddy_doctor\dead_heart\103007.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\107735.jpg,paddy_doctor,0.9789041,D:\Rice\data\paddy_doctor\dead_heart\100008.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\107747.jpg,paddy_doctor,0.97641146,D:\Rice\data\paddy_doctor\dead_heart\105121.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\107756.jpg,paddy_doctor,0.9789945,D:\Rice\data\paddy_doctor\dead_heart\110262.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\107903.jpg,paddy_doctor,0.9783853,D:\Rice\data\paddy_doctor\dead_heart\101188.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\107991.jpg,paddy_doctor,0.9838239,D:\Rice\data\paddy_doctor\dead_heart\104744.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\108054.jpg,paddy_doctor,0.98289293,D:\Rice\data\paddy_doctor\dead_heart\102454.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\108302.jpg,paddy_doctor,0.9896422,D:\Rice\data\paddy_doctor\dead_heart\100221.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\108307.jpg,paddy_doctor,0.97911364,D:\Rice\data\paddy_doctor\dead_heart\106488.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\108345.jpg,paddy_doctor,0.9717257,D:\Rice\data\paddy_doctor\dead_heart\100239.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\108517.jpg,paddy_doctor,0.98231673,D:\Rice\data\paddy_doctor\dead_heart\106623.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\108660.jpg,paddy_doctor,0.98089844,D:\Rice\data\paddy_doctor\dead_heart\106488.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\108826.jpg,paddy_doctor,0.9918987,D:\Rice\data\paddy_doctor\dead_heart\101443.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\dead_heart\108870.jpg,paddy_doctor,0.9927104,D:\Rice\data\paddy_doctor\dead_heart\110072.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\dead_heart\108874.jpg,paddy_doctor,0.977684,D:\Rice\data\paddy_doctor\dead_heart\106930.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\dead_heart\108904.jpg,paddy_doctor,0.9864028,D:\Rice\data\paddy_doctor\dead_heart\104974.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\108905.jpg,paddy_doctor,0.9769446,D:\Rice\data\paddy_doctor\dead_heart\101162.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109007.jpg,paddy_doctor,0.9760647,D:\Rice\data\paddy_doctor\dead_heart\105261.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109029.jpg,paddy_doctor,0.97960836,D:\Rice\data\paddy_doctor\dead_heart\103428.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109034.jpg,paddy_doctor,0.98263985,D:\Rice\data\paddy_doctor\dead_heart\109146.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109072.jpg,paddy_doctor,0.98677504,D:\Rice\data\paddy_doctor\dead_heart\100672.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109093.jpg,paddy_doctor,0.97898674,D:\Rice\data\paddy_doctor\dead_heart\101443.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109097.jpg,paddy_doctor,0.9715485,D:\Rice\data\paddy_doctor\dead_heart\100862.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109105.jpg,paddy_doctor,0.9796945,D:\Rice\data\paddy_doctor\dead_heart\107141.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109111.jpg,paddy_doctor,0.97648656,D:\Rice\data\paddy_doctor\dead_heart\109857.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109125.jpg,paddy_doctor,0.97703815,D:\Rice\data\paddy_doctor\dead_heart\104112.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109129.jpg,paddy_doctor,0.9822428,D:\Rice\data\paddy_doctor\dead_heart\108461.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109135.jpg,paddy_doctor,0.97765344,D:\Rice\data\paddy_doctor\dead_heart\100644.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109198.jpg,paddy_doctor,0.9777722,D:\Rice\data\paddy_doctor\dead_heart\104718.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109207.jpg,paddy_doctor,0.989233,D:\Rice\data\paddy_doctor\dead_heart\102141.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109221.jpg,paddy_doctor,0.9831885,D:\Rice\data\paddy_doctor\dead_heart\107548.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109280.jpg,paddy_doctor,0.9763789,D:\Rice\data\paddy_doctor\dead_heart\100434.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109542.jpg,paddy_doctor,0.9767138,D:\Rice\data\paddy_doctor\dead_heart\100947.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109543.jpg,paddy_doctor,0.9927237,D:\Rice\data\paddy_doctor\dead_heart\100957.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109767.jpg,paddy_doctor,0.9808026,D:\Rice\data\paddy_doctor\dead_heart\109540.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\dead_heart\109938.jpg,paddy_doctor,0.9785593,D:\Rice\data\paddy_doctor\dead_heart\101901.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\109958.jpg,paddy_doctor,0.9945033,D:\Rice\data\paddy_doctor\dead_heart\109624.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\dead_heart\110113.jpg,paddy_doctor,0.9903505,D:\Rice\data\paddy_doctor\dead_heart\108559.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\110158.jpg,paddy_doctor,0.9745846,D:\Rice\data\paddy_doctor\dead_heart\108646.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\110174.jpg,paddy_doctor,0.9718144,D:\Rice\data\paddy_doctor\dead_heart\109338.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\110214.jpg,paddy_doctor,0.9821288,D:\Rice\data\paddy_doctor\dead_heart\107106.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\110222.jpg,paddy_doctor,0.9881527,D:\Rice\data\paddy_doctor\dead_heart\108126.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\110290.jpg,paddy_doctor,0.9756981,D:\Rice\data\paddy_doctor\dead_heart\108597.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\110301.jpg,paddy_doctor,0.9800353,D:\Rice\data\paddy_doctor\dead_heart\108916.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\dead_heart\110374.jpg,paddy_doctor,0.98987913,D:\Rice\data\paddy_doctor\dead_heart\106243.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\100038.jpg,paddy_doctor,0.9846334,D:\Rice\data\paddy_doctor\downy_mildew\105329.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\100132.jpg,paddy_doctor,0.98046774,D:\Rice\data\paddy_doctor\downy_mildew\109736.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\100296.jpg,paddy_doctor,0.97177476,D:\Rice\data\paddy_doctor\downy_mildew\108512.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\100323.jpg,paddy_doctor,0.9921609,D:\Rice\data\paddy_doctor\downy_mildew\106571.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\100724.jpg,paddy_doctor,0.9912071,D:\Rice\data\paddy_doctor\downy_mildew\103481.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\downy_mildew\100735.jpg,paddy_doctor,0.9847226,D:\Rice\data\paddy_doctor\downy_mildew\100449.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\100788.jpg,paddy_doctor,0.9769888,D:\Rice\data\paddy_doctor\downy_mildew\101858.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\100987.jpg,paddy_doctor,0.9898832,D:\Rice\data\paddy_doctor\downy_mildew\101319.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\101022.jpg,paddy_doctor,0.98587847,D:\Rice\data\paddy_doctor\downy_mildew\105355.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\101252.jpg,paddy_doctor,0.98634917,D:\Rice\data\paddy_doctor\downy_mildew\101299.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\101277.jpg,paddy_doctor,0.9757475,D:\Rice\data\paddy_doctor\downy_mildew\103250.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\101458.jpg,paddy_doctor,0.98506725,D:\Rice\data\paddy_doctor\downy_mildew\103818.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\101524.jpg,paddy_doctor,0.9831934,D:\Rice\data\paddy_doctor\downy_mildew\103481.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\101663.jpg,paddy_doctor,0.97046185,D:\Rice\data\paddy_doctor\downy_mildew\105940.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\101682.jpg,paddy_doctor,0.9737863,D:\Rice\data\paddy_doctor\downy_mildew\102423.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\101704.jpg,paddy_doctor,0.9882492,D:\Rice\data\paddy_doctor\downy_mildew\104812.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\102541.jpg,paddy_doctor,0.9763545,D:\Rice\data\paddy_doctor\downy_mildew\101304.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\102803.jpg,paddy_doctor,0.97163,D:\Rice\data\paddy_doctor\blast\102621.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\102910.jpg,paddy_doctor,0.98272026,D:\Rice\data\paddy_doctor\downy_mildew\105692.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\downy_mildew\103100.jpg,paddy_doctor,0.9912015,D:\Rice\data\paddy_doctor\downy_mildew\109956.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\103247.jpg,paddy_doctor,0.9866728,D:\Rice\data\paddy_doctor\downy_mildew\103052.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\103260.jpg,paddy_doctor,0.9789702,D:\Rice\data\paddy_doctor\downy_mildew\109691.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\103367.jpg,paddy_doctor,0.9705374,D:\Rice\data\paddy_doctor\downy_mildew\109914.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\103384.jpg,paddy_doctor,0.98673636,D:\Rice\data\paddy_doctor\downy_mildew\108898.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\103468.jpg,paddy_doctor,0.98517984,D:\Rice\data\paddy_doctor\downy_mildew\102847.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\downy_mildew\103933.jpg,paddy_doctor,0.9912969,D:\Rice\data\paddy_doctor\downy_mildew\100655.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\103994.jpg,paddy_doctor,0.9739114,D:\Rice\data\paddy_doctor\downy_mildew\100059.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\104190.jpg,paddy_doctor,0.9842993,D:\Rice\data\paddy_doctor\downy_mildew\109691.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\downy_mildew\104193.jpg,paddy_doctor,0.97646314,D:\Rice\data\paddy_doctor\downy_mildew\106837.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\104207.jpg,paddy_doctor,0.99098355,D:\Rice\data\paddy_doctor\downy_mildew\106784.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\104240.jpg,paddy_doctor,0.9701098,D:\Rice\data\paddy_doctor\downy_mildew\109902.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\104342.jpg,paddy_doctor,0.99217933,D:\Rice\data\paddy_doctor\downy_mildew\103410.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\104568.jpg,paddy_doctor,0.970418,D:\Rice\data\paddy_doctor\downy_mildew\105749.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\downy_mildew\105446.jpg,paddy_doctor,0.99117,D:\Rice\data\paddy_doctor\downy_mildew\103140.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\downy_mildew\105540.jpg,paddy_doctor,0.9836748,D:\Rice\data\paddy_doctor\downy_mildew\109199.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\105619.jpg,paddy_doctor,0.97198033,D:\Rice\data\paddy_doctor\downy_mildew\101114.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\106240.jpg,paddy_doctor,0.9744123,D:\Rice\data\paddy_doctor\downy_mildew\109632.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\106285.jpg,paddy_doctor,0.98016816,D:\Rice\data\paddy_doctor\downy_mildew\101304.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\106291.jpg,paddy_doctor,0.99218714,D:\Rice\data\paddy_doctor\downy_mildew\103410.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\downy_mildew\106776.jpg,paddy_doctor,0.98700935,D:\Rice\data\paddy_doctor\blast\101791.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\106963.jpg,paddy_doctor,0.9882485,D:\Rice\data\paddy_doctor\downy_mildew\105860.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\107118.jpg,paddy_doctor,0.9900837,D:\Rice\data\paddy_doctor\downy_mildew\103410.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\107156.jpg,paddy_doctor,0.9904545,D:\Rice\data\paddy_doctor\downy_mildew\101885.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\downy_mildew\107342.jpg,paddy_doctor,0.9898091,D:\Rice\data\paddy_doctor\downy_mildew\100455.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\107356.jpg,paddy_doctor,0.97864467,D:\Rice\data\paddy_doctor\downy_mildew\103130.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\107422.jpg,paddy_doctor,0.9701574,D:\Rice\data\paddy_doctor\downy_mildew\103882.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\107563.jpg,paddy_doctor,0.9932282,D:\Rice\data\paddy_doctor\downy_mildew\105863.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\107571.jpg,paddy_doctor,0.98950386,D:\Rice\data\paddy_doctor\downy_mildew\101712.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\107695.jpg,paddy_doctor,0.98573184,D:\Rice\data\paddy_doctor\downy_mildew\105164.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\108275.jpg,paddy_doctor,0.9809038,D:\Rice\data\paddy_doctor\downy_mildew\105355.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\108472.jpg,paddy_doctor,0.9788744,D:\Rice\data\paddy_doctor\downy_mildew\101846.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\108549.jpg,paddy_doctor,0.98215127,D:\Rice\data\paddy_doctor\downy_mildew\106345.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\108834.jpg,paddy_doctor,0.98737216,D:\Rice\data\paddy_doctor\downy_mildew\105164.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\108873.jpg,paddy_doctor,0.98201245,D:\Rice\data\paddy_doctor\downy_mildew\110073.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\109000.jpg,paddy_doctor,0.9730438,D:\Rice\data\paddy_doctor\downy_mildew\109486.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\109864.jpg,paddy_doctor,0.98697853,D:\Rice\data\paddy_doctor\downy_mildew\105164.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\109897.jpg,paddy_doctor,0.98236316,D:\Rice\data\paddy_doctor\downy_mildew\106387.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\110037.jpg,paddy_doctor,0.98667973,D:\Rice\data\paddy_doctor\downy_mildew\106233.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\downy_mildew\110230.jpg,paddy_doctor,0.9964062,D:\Rice\data\paddy_doctor\downy_mildew\104202.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\downy_mildew\110284.jpg,paddy_doctor,0.9746099,D:\Rice\data\paddy_doctor\downy_mildew\101246.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100010.jpg,paddy_doctor,0.9849381,D:\Rice\data\paddy_doctor\hispa\102361.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100182.jpg,paddy_doctor,0.98304677,D:\Rice\data\paddy_doctor\hispa\100497.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100194.jpg,paddy_doctor,0.98207855,D:\Rice\data\paddy_doctor\hispa\108032.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100318.jpg,paddy_doctor,0.9816916,D:\Rice\data\paddy_doctor\hispa\105512.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100372.jpg,paddy_doctor,0.9783666,D:\Rice\data\paddy_doctor\hispa\110398.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100478.jpg,paddy_doctor,0.98169726,D:\Rice\data\paddy_doctor\hispa\108854.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\hispa\100534.jpg,paddy_doctor,0.9824329,D:\Rice\data\paddy_doctor\hispa\104371.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100576.jpg,paddy_doctor,0.9832581,D:\Rice\data\paddy_doctor\hispa\106509.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100612.jpg,paddy_doctor,0.98123825,D:\Rice\data\paddy_doctor\hispa\105791.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100619.jpg,paddy_doctor,0.9909376,D:\Rice\data\paddy_doctor\hispa\104090.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100658.jpg,paddy_doctor,0.97571003,D:\Rice\data\paddy_doctor\hispa\107831.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100685.jpg,paddy_doctor,0.97622156,D:\Rice\data\paddy_doctor\hispa\105420.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100787.jpg,paddy_doctor,0.99180543,D:\Rice\data\paddy_doctor\hispa\110195.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100804.jpg,paddy_doctor,0.973776,D:\Rice\data\paddy_doctor\hispa\105924.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100813.jpg,paddy_doctor,0.9777564,D:\Rice\data\paddy_doctor\hispa\107316.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100878.jpg,paddy_doctor,0.9930856,D:\Rice\data\paddy_doctor\hispa\101584.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100900.jpg,paddy_doctor,0.97698337,D:\Rice\data\paddy_doctor\hispa\110379.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100914.jpg,paddy_doctor,0.9706011,D:\Rice\data\paddy_doctor\hispa\105802.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100918.jpg,paddy_doctor,0.97087663,D:\Rice\data\paddy_doctor\hispa\100867.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100936.jpg,paddy_doctor,0.9882959,D:\Rice\data\paddy_doctor\hispa\102302.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\100983.jpg,paddy_doctor,0.98778206,D:\Rice\data\paddy_doctor\hispa\109407.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\101071.jpg,paddy_doctor,0.99247175,D:\Rice\data\paddy_doctor\hispa\102299.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\101074.jpg,paddy_doctor,0.9826336,D:\Rice\data\paddy_doctor\hispa\109708.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\101147.jpg,paddy_doctor,0.97173125,D:\Rice\data\paddy_doctor\hispa\103944.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\101235.jpg,paddy_doctor,0.987765,D:\Rice\data\paddy_doctor\hispa\106544.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\101264.jpg,paddy_doctor,0.983266,D:\Rice\data\paddy_doctor\hispa\105407.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\101490.jpg,paddy_doctor,0.97971344,D:\Rice\data\paddy_doctor\hispa\110198.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\101518.jpg,paddy_doctor,0.98097944,D:\Rice\data\paddy_doctor\hispa\108493.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\101717.jpg,paddy_doctor,0.9703133,D:\Rice\data\paddy_doctor\hispa\106705.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\101945.jpg,paddy_doctor,0.9830196,D:\Rice\data\paddy_doctor\hispa\101664.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\102031.jpg,paddy_doctor,0.9768422,D:\Rice\data\paddy_doctor\hispa\103484.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\hispa\102033.jpg,paddy_doctor,0.99421567,D:\Rice\data\paddy_doctor\hispa\100139.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\102209.jpg,paddy_doctor,0.986681,D:\Rice\data\paddy_doctor\normal\106792.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\102291.jpg,paddy_doctor,0.9911355,D:\Rice\data\paddy_doctor\hispa\105379.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\hispa\102330.jpg,paddy_doctor,0.97247255,D:\Rice\data\paddy_doctor\hispa\104030.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\102346.jpg,paddy_doctor,0.9782593,D:\Rice\data\paddy_doctor\hispa\108957.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\102373.jpg,paddy_doctor,0.9920217,D:\Rice\data\paddy_doctor\hispa\100340.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\102412.jpg,paddy_doctor,0.973271,D:\Rice\data\paddy_doctor\hispa\107316.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\102435.jpg,paddy_doctor,0.98697627,D:\Rice\data\paddy_doctor\hispa\106526.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\102448.jpg,paddy_doctor,0.9743516,D:\Rice\data\paddy_doctor\hispa\104524.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\hispa\102669.jpg,paddy_doctor,0.98239625,D:\Rice\data\paddy_doctor\hispa\104981.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\102751.jpg,paddy_doctor,0.9885083,D:\Rice\data\paddy_doctor\hispa\108458.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\102758.jpg,paddy_doctor,0.985953,D:\Rice\data\paddy_doctor\hispa\110398.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\102791.jpg,paddy_doctor,0.97487926,D:\Rice\data\paddy_doctor\hispa\103216.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\102869.jpg,paddy_doctor,0.9703839,D:\Rice\data\paddy_doctor\hispa\101852.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\102903.jpg,paddy_doctor,0.9784183,D:\Rice\data\paddy_doctor\hispa\103831.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\102915.jpg,paddy_doctor,0.98127997,D:\Rice\data\paddy_doctor\hispa\107316.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\102929.jpg,paddy_doctor,0.99331135,D:\Rice\data\paddy_doctor\hispa\103658.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\hispa\102998.jpg,paddy_doctor,0.980506,D:\Rice\data\paddy_doctor\hispa\109544.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\103206.jpg,paddy_doctor,0.971129,D:\Rice\data\paddy_doctor\hispa\108452.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\103232.jpg,paddy_doctor,0.980929,D:\Rice\data\paddy_doctor\hispa\104768.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\103333.jpg,paddy_doctor,0.9774071,D:\Rice\data\paddy_doctor\hispa\101069.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\103352.jpg,paddy_doctor,0.9797318,D:\Rice\data\paddy_doctor\hispa\101405.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\103382.jpg,paddy_doctor,0.9878914,D:\Rice\data\paddy_doctor\hispa\110153.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\103386.jpg,paddy_doctor,0.98076314,D:\Rice\data\paddy_doctor\hispa\101596.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\103527.jpg,paddy_doctor,0.9806619,D:\Rice\data\paddy_doctor\hispa\104306.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\103551.jpg,paddy_doctor,0.99158627,D:\Rice\data\paddy_doctor\hispa\110316.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\103667.jpg,paddy_doctor,0.9908605,D:\Rice\data\paddy_doctor\hispa\103718.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\hispa\103706.jpg,paddy_doctor,0.98737925,D:\Rice\data\paddy_doctor\hispa\104985.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\103710.jpg,paddy_doctor,0.9920215,D:\Rice\data\paddy_doctor\hispa\100437.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\103752.jpg,paddy_doctor,0.97177607,D:\Rice\data\paddy_doctor\hispa\101723.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\103800.jpg,paddy_doctor,0.99186957,D:\Rice\data\paddy_doctor\hispa\101928.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\hispa\104034.jpg,paddy_doctor,0.9719067,D:\Rice\data\paddy_doctor\hispa\100290.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104037.jpg,paddy_doctor,0.99059165,D:\Rice\data\paddy_doctor\hispa\105558.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104064.jpg,paddy_doctor,0.975681,D:\Rice\data\paddy_doctor\hispa\108004.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104293.jpg,paddy_doctor,0.9768971,D:\Rice\data\paddy_doctor\hispa\108375.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104332.jpg,paddy_doctor,0.98316646,D:\Rice\data\paddy_doctor\hispa\102302.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104380.jpg,paddy_doctor,0.97888523,D:\Rice\data\paddy_doctor\hispa\101402.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104441.jpg,paddy_doctor,0.9870404,D:\Rice\data\paddy_doctor\hispa\105146.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104446.jpg,paddy_doctor,0.9785788,D:\Rice\data\paddy_doctor\hispa\101838.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104501.jpg,paddy_doctor,0.9713552,D:\Rice\data\paddy_doctor\hispa\104633.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104581.jpg,paddy_doctor,0.97216237,D:\Rice\data\paddy_doctor\hispa\107730.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104594.jpg,paddy_doctor,0.98531246,D:\Rice\data\paddy_doctor\hispa\101928.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104599.jpg,paddy_doctor,0.97870886,D:\Rice\data\paddy_doctor\hispa\102085.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104638.jpg,paddy_doctor,0.97566444,D:\Rice\data\paddy_doctor\hispa\106651.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104654.jpg,paddy_doctor,0.9851417,D:\Rice\data\paddy_doctor\hispa\100051.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104793.jpg,paddy_doctor,0.98661655,D:\Rice\data\paddy_doctor\hispa\103348.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104826.jpg,paddy_doctor,0.9850815,D:\Rice\data\paddy_doctor\hispa\102361.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104833.jpg,paddy_doctor,0.98091465,D:\Rice\data\paddy_doctor\hispa\102866.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104834.jpg,paddy_doctor,0.99116576,D:\Rice\data\paddy_doctor\hispa\108383.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104877.jpg,paddy_doctor,0.99112296,D:\Rice\data\paddy_doctor\hispa\103176.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104915.jpg,paddy_doctor,0.97163695,D:\Rice\data\paddy_doctor\hispa\107102.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\104955.jpg,paddy_doctor,0.97499967,D:\Rice\data\paddy_doctor\hispa\106739.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\hispa\104986.jpg,paddy_doctor,0.978914,D:\Rice\data\paddy_doctor\hispa\106085.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\105012.jpg,paddy_doctor,0.98410606,D:\Rice\data\paddy_doctor\hispa\105408.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\105060.jpg,paddy_doctor,0.98545265,D:\Rice\data\paddy_doctor\hispa\107745.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\105191.jpg,paddy_doctor,0.99033654,D:\Rice\data\paddy_doctor\hispa\105087.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\105362.jpg,paddy_doctor,0.9806601,D:\Rice\data\paddy_doctor\hispa\103919.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\105382.jpg,paddy_doctor,0.98694295,D:\Rice\data\paddy_doctor\hispa\101503.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\105436.jpg,paddy_doctor,0.9784961,D:\Rice\data\paddy_doctor\hispa\104489.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\105455.jpg,paddy_doctor,0.9853455,D:\Rice\data\paddy_doctor\hispa\102618.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\105473.jpg,paddy_doctor,0.9839869,D:\Rice\data\paddy_doctor\hispa\103648.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\105546.jpg,paddy_doctor,0.98909533,D:\Rice\data\paddy_doctor\hispa\108099.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\105567.jpg,paddy_doctor,0.9818002,D:\Rice\data\paddy_doctor\hispa\106171.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\105691.jpg,paddy_doctor,0.97955966,D:\Rice\data\paddy_doctor\hispa\105166.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\hispa\105704.jpg,paddy_doctor,0.97431535,D:\Rice\data\paddy_doctor\hispa\103911.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\105712.jpg,paddy_doctor,0.97200197,D:\Rice\data\paddy_doctor\hispa\102635.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\105923.jpg,paddy_doctor,0.98590523,D:\Rice\data\paddy_doctor\hispa\109291.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\106017.jpg,paddy_doctor,0.98641676,D:\Rice\data\paddy_doctor\hispa\105146.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\106063.jpg,paddy_doctor,0.98639137,D:\Rice\data\paddy_doctor\hispa\100242.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\hispa\106112.jpg,paddy_doctor,0.97554797,D:\Rice\data\paddy_doctor\hispa\100349.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\106234.jpg,paddy_doctor,0.9726431,D:\Rice\data\paddy_doctor\hispa\108791.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\106239.jpg,paddy_doctor,0.9885316,D:\Rice\data\paddy_doctor\hispa\109676.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\106252.jpg,paddy_doctor,0.9903802,D:\Rice\data\paddy_doctor\hispa\100349.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\106253.jpg,paddy_doctor,0.9836547,D:\Rice\data\paddy_doctor\hispa\106506.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\106408.jpg,paddy_doctor,0.9719581,D:\Rice\data\paddy_doctor\hispa\101838.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\106518.jpg,paddy_doctor,0.97751033,D:\Rice\data\paddy_doctor\hispa\106347.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\106530.jpg,paddy_doctor,0.9716418,D:\Rice\data\paddy_doctor\hispa\100193.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\106580.jpg,paddy_doctor,0.9787006,D:\Rice\data\paddy_doctor\hispa\107314.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\106600.jpg,paddy_doctor,0.9810605,D:\Rice\data\paddy_doctor\hispa\105730.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\106751.jpg,paddy_doctor,0.9765753,D:\Rice\data\paddy_doctor\hispa\109939.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\106789.jpg,paddy_doctor,0.98816395,D:\Rice\data\paddy_doctor\hispa\104537.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\hispa\106841.jpg,paddy_doctor,0.97471905,D:\Rice\data\paddy_doctor\hispa\109470.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\106927.jpg,paddy_doctor,0.9755598,D:\Rice\data\paddy_doctor\hispa\104553.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\106939.jpg,paddy_doctor,0.97403014,D:\Rice\data\paddy_doctor\hispa\105741.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\107085.jpg,paddy_doctor,0.9870412,D:\Rice\data\paddy_doctor\hispa\102769.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\107097.jpg,paddy_doctor,0.99496347,D:\Rice\data\paddy_doctor\hispa\100740.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\hispa\107201.jpg,paddy_doctor,0.97993153,D:\Rice\data\paddy_doctor\hispa\106987.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\107343.jpg,paddy_doctor,0.9746003,D:\Rice\data\paddy_doctor\blast\108742.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\107461.jpg,paddy_doctor,0.97394073,D:\Rice\data\paddy_doctor\hispa\104489.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\107510.jpg,paddy_doctor,0.990224,D:\Rice\data\paddy_doctor\hispa\107216.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\hispa\107513.jpg,paddy_doctor,0.9910224,D:\Rice\data\paddy_doctor\hispa\105105.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\hispa\107618.jpg,paddy_doctor,0.9921436,D:\Rice\data\paddy_doctor\hispa\100881.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\107658.jpg,paddy_doctor,0.98592967,D:\Rice\data\paddy_doctor\hispa\105791.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\107779.jpg,paddy_doctor,0.9833857,D:\Rice\data\paddy_doctor\hispa\103767.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\107806.jpg,paddy_doctor,0.9803711,D:\Rice\data\paddy_doctor\hispa\109804.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\107917.jpg,paddy_doctor,0.986298,D:\Rice\data\paddy_doctor\hispa\110356.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\107922.jpg,paddy_doctor,0.97899705,D:\Rice\data\paddy_doctor\hispa\104959.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\107968.jpg,paddy_doctor,0.9764039,D:\Rice\data\paddy_doctor\hispa\104331.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\108051.jpg,paddy_doctor,0.98468286,D:\Rice\data\paddy_doctor\hispa\101009.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\108109.jpg,paddy_doctor,0.9774378,D:\Rice\data\paddy_doctor\hispa\101503.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\108113.jpg,paddy_doctor,0.9774282,D:\Rice\data\paddy_doctor\hispa\107745.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\108312.jpg,paddy_doctor,0.98067725,D:\Rice\data\paddy_doctor\hispa\101268.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\108322.jpg,paddy_doctor,0.9771861,D:\Rice\data\paddy_doctor\hispa\104633.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\108384.jpg,paddy_doctor,0.9885316,D:\Rice\data\paddy_doctor\hispa\102262.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\108530.jpg,paddy_doctor,0.98876345,D:\Rice\data\paddy_doctor\hispa\103587.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\108924.jpg,paddy_doctor,0.9862931,D:\Rice\data\paddy_doctor\hispa\106651.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\108979.jpg,paddy_doctor,0.99640095,D:\Rice\data\paddy_doctor\hispa\109981.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\108991.jpg,paddy_doctor,0.98780817,D:\Rice\data\paddy_doctor\hispa\100051.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\109090.jpg,paddy_doctor,0.97155327,D:\Rice\data\paddy_doctor\hispa\103944.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\109107.jpg,paddy_doctor,0.9921764,D:\Rice\data\paddy_doctor\hispa\101670.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\109130.jpg,paddy_doctor,0.98511934,D:\Rice\data\paddy_doctor\hispa\109676.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\109267.jpg,paddy_doctor,0.98657215,D:\Rice\data\paddy_doctor\hispa\106958.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\109394.jpg,paddy_doctor,0.9881225,D:\Rice\data\paddy_doctor\hispa\101654.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\hispa\109582.jpg,paddy_doctor,0.98593444,D:\Rice\data\paddy_doctor\hispa\104403.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\109595.jpg,paddy_doctor,0.98667955,D:\Rice\data\paddy_doctor\hispa\104304.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\109713.jpg,paddy_doctor,0.9891325,D:\Rice\data\paddy_doctor\hispa\106135.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\109730.jpg,paddy_doctor,0.9901846,D:\Rice\data\paddy_doctor\hispa\109410.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\109757.jpg,paddy_doctor,0.9847233,D:\Rice\data\paddy_doctor\hispa\106166.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\109759.jpg,paddy_doctor,0.9771006,D:\Rice\data\paddy_doctor\hispa\109883.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\109786.jpg,paddy_doctor,0.9824337,D:\Rice\data\paddy_doctor\hispa\103242.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\109797.jpg,paddy_doctor,0.98826927,D:\Rice\data\paddy_doctor\hispa\100533.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\109826.jpg,paddy_doctor,0.9750683,D:\Rice\data\paddy_doctor\hispa\108716.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\109847.jpg,paddy_doctor,0.98093057,D:\Rice\data\paddy_doctor\hispa\100510.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\109855.jpg,paddy_doctor,0.97933537,D:\Rice\data\paddy_doctor\hispa\110398.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\109992.jpg,paddy_doctor,0.9880097,D:\Rice\data\paddy_doctor\hispa\103678.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\110133.jpg,paddy_doctor,0.99159026,D:\Rice\data\paddy_doctor\hispa\104268.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\110196.jpg,paddy_doctor,0.9709963,D:\Rice\data\paddy_doctor\hispa\107916.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\110225.jpg,paddy_doctor,0.9850874,D:\Rice\data\paddy_doctor\hispa\105558.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\110377.jpg,paddy_doctor,0.98337984,D:\Rice\data\paddy_doctor\hispa\109410.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\110383.jpg,paddy_doctor,0.9743839,D:\Rice\data\paddy_doctor\hispa\107745.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\hispa\110399.jpg,paddy_doctor,0.9946306,D:\Rice\data\paddy_doctor\hispa\110316.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100109.jpg,paddy_doctor,0.98526174,D:\Rice\data\paddy_doctor\normal\101729.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100176.jpg,paddy_doctor,0.98468876,D:\Rice\data\paddy_doctor\normal\108910.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100283.jpg,paddy_doctor,0.9864552,D:\Rice\data\paddy_doctor\normal\106798.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100324.jpg,paddy_doctor,0.9851224,D:\Rice\data\paddy_doctor\normal\100768.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100332.jpg,paddy_doctor,0.98458946,D:\Rice\data\paddy_doctor\normal\109358.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100376.jpg,paddy_doctor,0.98459864,D:\Rice\data\paddy_doctor\normal\106632.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100392.jpg,paddy_doctor,0.9761544,D:\Rice\data\paddy_doctor\hispa\110198.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100419.jpg,paddy_doctor,0.99277776,D:\Rice\data\paddy_doctor\normal\102129.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100441.jpg,paddy_doctor,0.9771491,D:\Rice\data\paddy_doctor\normal\109625.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100506.jpg,paddy_doctor,0.98907745,D:\Rice\data\paddy_doctor\normal\105081.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100544.jpg,paddy_doctor,0.9812991,D:\Rice\data\paddy_doctor\normal\101967.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100663.jpg,paddy_doctor,0.9837862,D:\Rice\data\paddy_doctor\normal\100794.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100693.jpg,paddy_doctor,0.9845796,D:\Rice\data\paddy_doctor\normal\108268.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100729.jpg,paddy_doctor,0.9860498,D:\Rice\data\paddy_doctor\normal\100633.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100762.jpg,paddy_doctor,0.9933479,D:\Rice\data\paddy_doctor\normal\109451.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\normal\100777.jpg,paddy_doctor,0.9860279,D:\Rice\data\paddy_doctor\normal\105192.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100802.jpg,paddy_doctor,0.9786974,D:\Rice\data\paddy_doctor\normal\100216.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100816.jpg,paddy_doctor,0.986036,D:\Rice\data\paddy_doctor\normal\102379.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\100928.jpg,paddy_doctor,0.9838171,D:\Rice\data\paddy_doctor\normal\108665.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\101111.jpg,paddy_doctor,0.97085774,D:\Rice\data\paddy_doctor\normal\110310.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\101166.jpg,paddy_doctor,0.98183876,D:\Rice\data\paddy_doctor\normal\101300.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\101197.jpg,paddy_doctor,0.99031055,D:\Rice\data\paddy_doctor\normal\101977.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\101256.jpg,paddy_doctor,0.9755311,D:\Rice\data\paddy_doctor\normal\109116.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\101314.jpg,paddy_doctor,0.978915,D:\Rice\data\philippines\healthy_rice_plant\x__Healthy (61).jpg,philippines,False
+D:\Rice\data\paddy_doctor\normal\101438.jpg,paddy_doctor,0.9772305,D:\Rice\data\paddy_doctor\normal\104983.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\101444.jpg,paddy_doctor,0.97841763,D:\Rice\data\paddy_doctor\normal\101656.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\101542.jpg,paddy_doctor,0.9883047,D:\Rice\data\paddy_doctor\normal\100628.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\101616.jpg,paddy_doctor,0.97020656,D:\Rice\data\paddy_doctor\normal\109327.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\101633.jpg,paddy_doctor,0.98784816,D:\Rice\data\paddy_doctor\normal\105856.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\normal\101667.jpg,paddy_doctor,0.992545,D:\Rice\data\paddy_doctor\normal\104546.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\normal\101677.jpg,paddy_doctor,0.97402966,D:\Rice\data\paddy_doctor\normal\106175.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\101716.jpg,paddy_doctor,0.9834606,D:\Rice\data\paddy_doctor\normal\100519.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\101753.jpg,paddy_doctor,0.9922514,D:\Rice\data\paddy_doctor\normal\100583.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\101829.jpg,paddy_doctor,0.9935035,D:\Rice\data\paddy_doctor\normal\103676.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\normal\101831.jpg,paddy_doctor,0.9899737,D:\Rice\data\paddy_doctor\normal\102129.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\101837.jpg,paddy_doctor,0.98688173,D:\Rice\data\paddy_doctor\normal\103304.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\101848.jpg,paddy_doctor,0.98121154,D:\Rice\data\paddy_doctor\normal\105801.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\101958.jpg,paddy_doctor,0.9818016,D:\Rice\data\paddy_doctor\normal\104103.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\102232.jpg,paddy_doctor,0.97122675,D:\Rice\data\paddy_doctor\normal\101623.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\102315.jpg,paddy_doctor,0.9894049,D:\Rice\data\paddy_doctor\normal\108850.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\102332.jpg,paddy_doctor,0.97949,D:\Rice\data\paddy_doctor\hispa\102708.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\102359.jpg,paddy_doctor,0.9749292,D:\Rice\data\paddy_doctor\normal\103346.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\102377.jpg,paddy_doctor,0.9700557,D:\Rice\data\paddy_doctor\normal\101418.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\102451.jpg,paddy_doctor,0.9832088,D:\Rice\data\paddy_doctor\normal\103801.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\102526.jpg,paddy_doctor,0.98332626,D:\Rice\data\paddy_doctor\normal\106755.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\102593.jpg,paddy_doctor,0.9795348,D:\Rice\data\paddy_doctor\normal\102690.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\102718.jpg,paddy_doctor,0.9774492,D:\Rice\data\paddy_doctor\normal\108442.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\102873.jpg,paddy_doctor,0.9851863,D:\Rice\data\paddy_doctor\normal\102342.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\102930.jpg,paddy_doctor,0.9882914,D:\Rice\data\paddy_doctor\normal\100959.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103009.jpg,paddy_doctor,0.9799278,D:\Rice\data\paddy_doctor\hispa\103967.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103016.jpg,paddy_doctor,0.98973507,D:\Rice\data\paddy_doctor\normal\104319.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103101.jpg,paddy_doctor,0.9777949,D:\Rice\data\paddy_doctor\normal\105917.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103137.jpg,paddy_doctor,0.9876922,D:\Rice\data\paddy_doctor\normal\106193.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103175.jpg,paddy_doctor,0.9889467,D:\Rice\data\paddy_doctor\normal\102129.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103213.jpg,paddy_doctor,0.98931056,D:\Rice\data\paddy_doctor\normal\107567.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103309.jpg,paddy_doctor,0.98276955,D:\Rice\data\paddy_doctor\normal\100575.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103353.jpg,paddy_doctor,0.9746698,D:\Rice\data\philippines\healthy_rice_plant\r__Healthy (53).jpg,philippines,False
+D:\Rice\data\paddy_doctor\normal\103433.jpg,paddy_doctor,0.9819678,D:\Rice\data\paddy_doctor\normal\100985.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103462.jpg,paddy_doctor,0.98694676,D:\Rice\data\paddy_doctor\normal\106160.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103473.jpg,paddy_doctor,0.9904192,D:\Rice\data\paddy_doctor\normal\102810.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103543.jpg,paddy_doctor,0.9831624,D:\Rice\data\paddy_doctor\normal\103757.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103593.jpg,paddy_doctor,0.9793297,D:\Rice\data\paddy_doctor\normal\110255.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103643.jpg,paddy_doctor,0.97527224,D:\Rice\data\paddy_doctor\normal\105140.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103701.jpg,paddy_doctor,0.98431957,D:\Rice\data\paddy_doctor\normal\100319.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103721.jpg,paddy_doctor,0.97126263,D:\Rice\data\paddy_doctor\normal\109116.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103723.jpg,paddy_doctor,0.9821197,D:\Rice\data\paddy_doctor\normal\102986.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103763.jpg,paddy_doctor,0.9773784,D:\Rice\data\paddy_doctor\normal\102486.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103846.jpg,paddy_doctor,0.9903572,D:\Rice\data\paddy_doctor\normal\101381.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103876.jpg,paddy_doctor,0.9846965,D:\Rice\data\paddy_doctor\normal\101966.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103879.jpg,paddy_doctor,0.9828402,D:\Rice\data\paddy_doctor\normal\106899.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103887.jpg,paddy_doctor,0.99805444,D:\Rice\data\paddy_doctor\normal\106186.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\normal\103890.jpg,paddy_doctor,0.9868766,D:\Rice\data\paddy_doctor\normal\108190.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\normal\103904.jpg,paddy_doctor,0.9909834,D:\Rice\data\paddy_doctor\normal\104953.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103909.jpg,paddy_doctor,0.99372476,D:\Rice\data\paddy_doctor\normal\105055.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\normal\103916.jpg,paddy_doctor,0.983268,D:\Rice\data\paddy_doctor\normal\106224.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103922.jpg,paddy_doctor,0.978855,D:\Rice\data\paddy_doctor\normal\106525.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103960.jpg,paddy_doctor,0.983856,D:\Rice\data\paddy_doctor\normal\110318.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\103982.jpg,paddy_doctor,0.98627454,D:\Rice\data\paddy_doctor\normal\106235.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104010.jpg,paddy_doctor,0.97587085,D:\Rice\data\paddy_doctor\normal\101018.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104013.jpg,paddy_doctor,0.97810316,D:\Rice\data\paddy_doctor\normal\101398.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104044.jpg,paddy_doctor,0.9917506,D:\Rice\data\paddy_doctor\normal\108688.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\normal\104051.jpg,paddy_doctor,0.9917962,D:\Rice\data\paddy_doctor\normal\107030.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104137.jpg,paddy_doctor,0.97990096,D:\Rice\data\paddy_doctor\normal\105596.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104277.jpg,paddy_doctor,0.97544444,D:\Rice\data\paddy_doctor\normal\106467.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104295.jpg,paddy_doctor,0.98597294,D:\Rice\data\paddy_doctor\normal\103265.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104323.jpg,paddy_doctor,0.9822491,D:\Rice\data\paddy_doctor\normal\104613.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104497.jpg,paddy_doctor,0.98108524,D:\Rice\data\paddy_doctor\normal\104211.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104534.jpg,paddy_doctor,0.993813,D:\Rice\data\paddy_doctor\normal\109437.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104598.jpg,paddy_doctor,0.97180927,D:\Rice\data\paddy_doctor\normal\108471.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104600.jpg,paddy_doctor,0.98549634,D:\Rice\data\paddy_doctor\normal\101269.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104668.jpg,paddy_doctor,0.9857936,D:\Rice\data\paddy_doctor\normal\109416.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104680.jpg,paddy_doctor,0.9744003,D:\Rice\data\paddy_doctor\normal\103244.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104727.jpg,paddy_doctor,0.98057455,D:\Rice\data\paddy_doctor\hispa\108171.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104789.jpg,paddy_doctor,0.9890608,D:\Rice\data\paddy_doctor\normal\109416.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104840.jpg,paddy_doctor,0.987865,D:\Rice\data\paddy_doctor\normal\106018.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104889.jpg,paddy_doctor,0.97144526,D:\Rice\data\paddy_doctor\normal\104449.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\104893.jpg,paddy_doctor,0.98242676,D:\Rice\data\paddy_doctor\normal\108655.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105114.jpg,paddy_doctor,0.9738269,D:\Rice\data\paddy_doctor\normal\104379.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105144.jpg,paddy_doctor,0.9845114,D:\Rice\data\paddy_doctor\normal\102251.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105154.jpg,paddy_doctor,0.97817045,D:\Rice\data\paddy_doctor\normal\103616.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105289.jpg,paddy_doctor,0.9813607,D:\Rice\data\paddy_doctor\normal\101426.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105341.jpg,paddy_doctor,0.97327673,D:\Rice\data\paddy_doctor\normal\102652.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105343.jpg,paddy_doctor,0.9915042,D:\Rice\data\paddy_doctor\normal\105134.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105448.jpg,paddy_doctor,0.9813503,D:\Rice\data\paddy_doctor\normal\109175.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105459.jpg,paddy_doctor,0.98996377,D:\Rice\data\paddy_doctor\normal\101675.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105460.jpg,paddy_doctor,0.98372644,D:\Rice\data\paddy_doctor\normal\102379.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105484.jpg,paddy_doctor,0.98328567,D:\Rice\data\paddy_doctor\normal\103045.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105508.jpg,paddy_doctor,0.98471737,D:\Rice\data\paddy_doctor\normal\104362.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105534.jpg,paddy_doctor,0.9756122,D:\Rice\data\paddy_doctor\normal\101820.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105542.jpg,paddy_doctor,0.9814231,D:\Rice\data\paddy_doctor\hispa\103967.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105545.jpg,paddy_doctor,0.98267233,D:\Rice\data\paddy_doctor\normal\106073.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105655.jpg,paddy_doctor,0.9782411,D:\Rice\data\paddy_doctor\normal\105596.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105676.jpg,paddy_doctor,0.98487043,D:\Rice\data\paddy_doctor\normal\103880.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105690.jpg,paddy_doctor,0.9918711,D:\Rice\data\paddy_doctor\normal\103739.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105766.jpg,paddy_doctor,0.9918042,D:\Rice\data\paddy_doctor\normal\109178.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105806.jpg,paddy_doctor,0.98245406,D:\Rice\data\paddy_doctor\normal\100456.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105829.jpg,paddy_doctor,0.9727729,D:\Rice\data\paddy_doctor\normal\101272.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105842.jpg,paddy_doctor,0.97838306,D:\Rice\data\paddy_doctor\normal\106859.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105843.jpg,paddy_doctor,0.98812103,D:\Rice\data\paddy_doctor\normal\109437.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105849.jpg,paddy_doctor,0.9849086,D:\Rice\data\paddy_doctor\normal\108875.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\105869.jpg,paddy_doctor,0.98571295,D:\Rice\data\paddy_doctor\normal\101526.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106035.jpg,paddy_doctor,0.9878495,D:\Rice\data\paddy_doctor\normal\100325.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106051.jpg,paddy_doctor,0.9929888,D:\Rice\data\paddy_doctor\normal\100344.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\normal\106177.jpg,paddy_doctor,0.984718,D:\Rice\data\paddy_doctor\normal\104542.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106315.jpg,paddy_doctor,0.977598,D:\Rice\data\paddy_doctor\normal\104745.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106363.jpg,paddy_doctor,0.99181604,D:\Rice\data\paddy_doctor\normal\100519.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106385.jpg,paddy_doctor,0.9879819,D:\Rice\data\paddy_doctor\normal\110013.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106404.jpg,paddy_doctor,0.97864306,D:\Rice\data\paddy_doctor\normal\101269.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106522.jpg,paddy_doctor,0.97826177,D:\Rice\data\paddy_doctor\normal\105192.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106551.jpg,paddy_doctor,0.97749734,D:\Rice\data\paddy_doctor\normal\108665.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106663.jpg,paddy_doctor,0.98800284,D:\Rice\data\paddy_doctor\normal\107725.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\normal\106694.jpg,paddy_doctor,0.97664523,D:\Rice\data\paddy_doctor\normal\110155.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106703.jpg,paddy_doctor,0.98282427,D:\Rice\data\paddy_doctor\normal\100697.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106714.jpg,paddy_doctor,0.9790262,D:\Rice\data\paddy_doctor\normal\100274.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106722.jpg,paddy_doctor,0.9844147,D:\Rice\data\paddy_doctor\normal\106755.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106795.jpg,paddy_doctor,0.9856808,D:\Rice\data\paddy_doctor\normal\105140.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106852.jpg,paddy_doctor,0.9875603,D:\Rice\data\paddy_doctor\normal\106614.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106931.jpg,paddy_doctor,0.98763126,D:\Rice\data\paddy_doctor\normal\109178.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106932.jpg,paddy_doctor,0.99121356,D:\Rice\data\paddy_doctor\normal\100344.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\106956.jpg,paddy_doctor,0.9850354,D:\Rice\data\paddy_doctor\normal\105927.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\107060.jpg,paddy_doctor,0.98801005,D:\Rice\data\paddy_doctor\normal\110075.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\107115.jpg,paddy_doctor,0.99149853,D:\Rice\data\paddy_doctor\normal\100959.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\107234.jpg,paddy_doctor,0.9941424,D:\Rice\data\paddy_doctor\normal\106802.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\normal\107267.jpg,paddy_doctor,0.986039,D:\Rice\data\paddy_doctor\normal\101159.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\107280.jpg,paddy_doctor,0.9875231,D:\Rice\data\paddy_doctor\normal\103192.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\107381.jpg,paddy_doctor,0.99139506,D:\Rice\data\paddy_doctor\normal\101551.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\107442.jpg,paddy_doctor,0.97382987,D:\Rice\data\paddy_doctor\normal\105596.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\107450.jpg,paddy_doctor,0.9943763,D:\Rice\data\paddy_doctor\normal\102602.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\normal\107497.jpg,paddy_doctor,0.97847205,D:\Rice\data\paddy_doctor\normal\104211.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\107527.jpg,paddy_doctor,0.992106,D:\Rice\data\paddy_doctor\normal\108670.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\107551.jpg,paddy_doctor,0.9916977,D:\Rice\data\paddy_doctor\normal\109625.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\107613.jpg,paddy_doctor,0.9883785,D:\Rice\data\paddy_doctor\normal\107614.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\107685.jpg,paddy_doctor,0.98149335,D:\Rice\data\paddy_doctor\normal\103801.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\107708.jpg,paddy_doctor,0.9839145,D:\Rice\data\paddy_doctor\normal\105496.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\107778.jpg,paddy_doctor,0.99073374,D:\Rice\data\paddy_doctor\normal\108190.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\107909.jpg,paddy_doctor,0.9774259,D:\Rice\data\paddy_doctor\normal\105050.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108134.jpg,paddy_doctor,0.97300136,D:\Rice\data\paddy_doctor\hispa\106816.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108196.jpg,paddy_doctor,0.97304845,D:\Rice\data\paddy_doctor\normal\110001.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108208.jpg,paddy_doctor,0.9868382,D:\Rice\data\paddy_doctor\normal\109444.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108222.jpg,paddy_doctor,0.9857249,D:\Rice\data\paddy_doctor\normal\105055.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\normal\108242.jpg,paddy_doctor,0.9827032,D:\Rice\data\paddy_doctor\normal\104213.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108299.jpg,paddy_doctor,0.9783566,D:\Rice\data\paddy_doctor\normal\101998.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108325.jpg,paddy_doctor,0.9795311,D:\Rice\data\paddy_doctor\normal\104983.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108355.jpg,paddy_doctor,0.9715265,D:\Rice\data\paddy_doctor\normal\109880.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108388.jpg,paddy_doctor,0.97879136,D:\Rice\data\paddy_doctor\normal\103172.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108444.jpg,paddy_doctor,0.9856452,D:\Rice\data\paddy_doctor\normal\102691.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108480.jpg,paddy_doctor,0.98136437,D:\Rice\data\paddy_doctor\normal\106065.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108525.jpg,paddy_doctor,0.9724933,D:\Rice\data\paddy_doctor\normal\109969.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108614.jpg,paddy_doctor,0.9858937,D:\Rice\data\paddy_doctor\normal\100519.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108629.jpg,paddy_doctor,0.97270405,D:\Rice\data\paddy_doctor\normal\109096.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108634.jpg,paddy_doctor,0.98402447,D:\Rice\data\paddy_doctor\normal\110335.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108657.jpg,paddy_doctor,0.9857456,D:\Rice\data\paddy_doctor\normal\105782.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108672.jpg,paddy_doctor,0.98391455,D:\Rice\data\paddy_doctor\normal\101695.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108726.jpg,paddy_doctor,0.98506796,D:\Rice\data\paddy_doctor\normal\103372.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108769.jpg,paddy_doctor,0.9719595,D:\Rice\data\paddy_doctor\normal\103501.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108806.jpg,paddy_doctor,0.9751756,D:\Rice\data\paddy_doctor\normal\109365.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108842.jpg,paddy_doctor,0.9726774,D:\Rice\data\paddy_doctor\normal\110137.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108889.jpg,paddy_doctor,0.98427165,D:\Rice\data\paddy_doctor\normal\109355.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\108919.jpg,paddy_doctor,0.9751093,D:\Rice\data\paddy_doctor\normal\100817.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109041.jpg,paddy_doctor,0.9919933,D:\Rice\data\paddy_doctor\normal\100130.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109050.jpg,paddy_doctor,0.9852501,D:\Rice\data\paddy_doctor\normal\101247.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109054.jpg,paddy_doctor,0.98386174,D:\Rice\data\paddy_doctor\normal\107161.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109061.jpg,paddy_doctor,0.99028355,D:\Rice\data\paddy_doctor\normal\100959.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109089.jpg,paddy_doctor,0.9912912,D:\Rice\data\paddy_doctor\normal\102662.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\normal\109363.jpg,paddy_doctor,0.98842144,D:\Rice\data\paddy_doctor\normal\106638.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109393.jpg,paddy_doctor,0.99400294,D:\Rice\data\paddy_doctor\normal\108558.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\normal\109426.jpg,paddy_doctor,0.9725416,D:\Rice\data\paddy_doctor\normal\103301.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109463.jpg,paddy_doctor,0.97216916,D:\Rice\data\paddy_doctor\normal\107364.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109471.jpg,paddy_doctor,0.97954345,D:\Rice\data\paddy_doctor\normal\100240.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109480.jpg,paddy_doctor,0.98114806,D:\Rice\data\paddy_doctor\normal\104966.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109483.jpg,paddy_doctor,0.97293854,D:\Rice\data\paddy_doctor\normal\108727.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109521.jpg,paddy_doctor,0.986542,D:\Rice\data\paddy_doctor\normal\102362.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109675.jpg,paddy_doctor,0.9876598,D:\Rice\data\paddy_doctor\normal\110249.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109760.jpg,paddy_doctor,0.97137076,D:\Rice\data\paddy_doctor\normal\109024.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109781.jpg,paddy_doctor,0.97181785,D:\Rice\data\paddy_doctor\normal\105971.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109871.jpg,paddy_doctor,0.9941324,D:\Rice\data\paddy_doctor\normal\106802.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\normal\109877.jpg,paddy_doctor,0.98375094,D:\Rice\data\paddy_doctor\normal\101856.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109915.jpg,paddy_doctor,0.98743165,D:\Rice\data\paddy_doctor\normal\105442.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109974.jpg,paddy_doctor,0.983807,D:\Rice\data\paddy_doctor\normal\105500.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\109997.jpg,paddy_doctor,0.98522395,D:\Rice\data\paddy_doctor\normal\100344.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\110012.jpg,paddy_doctor,0.9722542,D:\Rice\data\paddy_doctor\normal\106683.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\110281.jpg,paddy_doctor,0.97905684,D:\Rice\data\paddy_doctor\normal\104722.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\normal\110404.jpg,paddy_doctor,0.98957765,D:\Rice\data\paddy_doctor\normal\109503.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\100011.jpg,paddy_doctor,0.9731953,D:\Rice\data\paddy_doctor\tungro\105129.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\100333.jpg,paddy_doctor,0.9726738,D:\Rice\data\paddy_doctor\tungro\110321.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\100342.jpg,paddy_doctor,0.9803397,D:\Rice\data\paddy_doctor\tungro\100687.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\100464.jpg,paddy_doctor,0.98743767,D:\Rice\data\paddy_doctor\tungro\102663.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\100471.jpg,paddy_doctor,0.97658116,D:\Rice\data\paddy_doctor\tungro\104279.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\100557.jpg,paddy_doctor,0.98654604,D:\Rice\data\paddy_doctor\tungro\108080.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\100614.jpg,paddy_doctor,0.97812164,D:\Rice\data\paddy_doctor\tungro\102104.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\100990.jpg,paddy_doctor,0.9743283,D:\Rice\data\paddy_doctor\tungro\103106.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\101008.jpg,paddy_doctor,0.9868537,D:\Rice\data\paddy_doctor\tungro\110084.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\101036.jpg,paddy_doctor,0.98135716,D:\Rice\data\paddy_doctor\tungro\104869.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\101243.jpg,paddy_doctor,0.98868924,D:\Rice\data\paddy_doctor\tungro\109924.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\101301.jpg,paddy_doctor,0.98174906,D:\Rice\data\paddy_doctor\tungro\104951.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\101330.jpg,paddy_doctor,0.9944435,D:\Rice\data\paddy_doctor\tungro\105110.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\tungro\101364.jpg,paddy_doctor,0.9877964,D:\Rice\data\paddy_doctor\tungro\101363.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\tungro\101399.jpg,paddy_doctor,0.9790403,D:\Rice\data\paddy_doctor\tungro\108702.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\101437.jpg,paddy_doctor,0.97003645,D:\Rice\data\paddy_doctor\tungro\102449.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\101445.jpg,paddy_doctor,0.97288823,D:\Rice\data\paddy_doctor\tungro\106435.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\101482.jpg,paddy_doctor,0.980661,D:\Rice\data\paddy_doctor\tungro\103133.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\101726.jpg,paddy_doctor,0.98215157,D:\Rice\data\paddy_doctor\tungro\107534.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\101949.jpg,paddy_doctor,0.97215307,D:\Rice\data\paddy_doctor\tungro\100357.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\101978.jpg,paddy_doctor,0.98241675,D:\Rice\data\paddy_doctor\tungro\108080.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\102024.jpg,paddy_doctor,0.97971255,D:\Rice\data\paddy_doctor\tungro\102845.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\102040.jpg,paddy_doctor,0.9844833,D:\Rice\data\paddy_doctor\tungro\107588.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\102324.jpg,paddy_doctor,0.9877336,D:\Rice\data\paddy_doctor\tungro\101275.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\102398.jpg,paddy_doctor,0.9808262,D:\Rice\data\paddy_doctor\tungro\107125.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\102416.jpg,paddy_doctor,0.9788158,D:\Rice\data\paddy_doctor\tungro\100134.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\102509.jpg,paddy_doctor,0.9834855,D:\Rice\data\paddy_doctor\tungro\106288.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\102664.jpg,paddy_doctor,0.9744269,D:\Rice\data\paddy_doctor\blast\106548.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\102730.jpg,paddy_doctor,0.98677605,D:\Rice\data\paddy_doctor\tungro\106968.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\102907.jpg,paddy_doctor,0.98118234,D:\Rice\data\paddy_doctor\tungro\109626.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\103089.jpg,paddy_doctor,0.97326523,D:\Rice\data\paddy_doctor\tungro\104766.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\103170.jpg,paddy_doctor,0.974604,D:\Rice\data\paddy_doctor\downy_mildew\104365.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\103202.jpg,paddy_doctor,0.99112844,D:\Rice\data\paddy_doctor\tungro\109791.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\103364.jpg,paddy_doctor,0.9830208,D:\Rice\data\paddy_doctor\tungro\100829.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\103420.jpg,paddy_doctor,0.98632735,D:\Rice\data\paddy_doctor\tungro\107529.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\103588.jpg,paddy_doctor,0.98479265,D:\Rice\data\paddy_doctor\tungro\102583.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\tungro\103655.jpg,paddy_doctor,0.98800343,D:\Rice\data\paddy_doctor\tungro\106532.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\104016.jpg,paddy_doctor,0.9729407,D:\Rice\data\paddy_doctor\tungro\104244.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\104063.jpg,paddy_doctor,0.9793126,D:\Rice\data\paddy_doctor\tungro\106116.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\104219.jpg,paddy_doctor,0.97620314,D:\Rice\data\paddy_doctor\tungro\107015.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\104229.jpg,paddy_doctor,0.9783482,D:\Rice\data\paddy_doctor\tungro\103790.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\104234.jpg,paddy_doctor,0.9818489,D:\Rice\data\paddy_doctor\tungro\107769.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\104289.jpg,paddy_doctor,0.9797833,D:\Rice\data\paddy_doctor\tungro\107268.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\104367.jpg,paddy_doctor,0.98037183,D:\Rice\data\paddy_doctor\tungro\102974.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\104579.jpg,paddy_doctor,0.98445714,D:\Rice\data\paddy_doctor\tungro\110084.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\104652.jpg,paddy_doctor,0.9843923,D:\Rice\data\paddy_doctor\tungro\110084.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\104710.jpg,paddy_doctor,0.9820469,D:\Rice\data\paddy_doctor\tungro\106214.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\tungro\104830.jpg,paddy_doctor,0.9725454,D:\Rice\data\paddy_doctor\tungro\107449.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\104970.jpg,paddy_doctor,0.97806025,D:\Rice\data\paddy_doctor\tungro\100032.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\104995.jpg,paddy_doctor,0.9793414,D:\Rice\data\paddy_doctor\tungro\100317.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\105104.jpg,paddy_doctor,0.984615,D:\Rice\data\paddy_doctor\tungro\104895.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\105189.jpg,paddy_doctor,0.9788245,D:\Rice\data\paddy_doctor\tungro\100876.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\105575.jpg,paddy_doctor,0.9827684,D:\Rice\data\paddy_doctor\tungro\107073.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\105654.jpg,paddy_doctor,0.9813313,D:\Rice\data\paddy_doctor\tungro\107082.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\105718.jpg,paddy_doctor,0.9817358,D:\Rice\data\paddy_doctor\tungro\104333.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\105738.jpg,paddy_doctor,0.98308897,D:\Rice\data\paddy_doctor\tungro\100032.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\105785.jpg,paddy_doctor,0.98516613,D:\Rice\data\paddy_doctor\tungro\101369.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\105881.jpg,paddy_doctor,0.97884333,D:\Rice\data\paddy_doctor\tungro\107884.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\105928.jpg,paddy_doctor,0.9838262,D:\Rice\data\paddy_doctor\tungro\102770.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\tungro\105973.jpg,paddy_doctor,0.9733478,D:\Rice\data\paddy_doctor\tungro\109501.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\106139.jpg,paddy_doctor,0.994122,D:\Rice\data\paddy_doctor\tungro\101640.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\106303.jpg,paddy_doctor,0.9882991,D:\Rice\data\paddy_doctor\tungro\101571.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\106558.jpg,paddy_doctor,0.97942394,D:\Rice\data\paddy_doctor\tungro\102502.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\106669.jpg,paddy_doctor,0.9857086,D:\Rice\data\paddy_doctor\tungro\100829.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\106684.jpg,paddy_doctor,0.9815284,D:\Rice\data\paddy_doctor\tungro\102849.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\106691.jpg,paddy_doctor,0.9734693,D:\Rice\data\paddy_doctor\tungro\102523.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\106699.jpg,paddy_doctor,0.978239,D:\Rice\data\paddy_doctor\tungro\110140.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\106719.jpg,paddy_doctor,0.9780655,D:\Rice\data\paddy_doctor\tungro\100577.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\106724.jpg,paddy_doctor,0.9806348,D:\Rice\data\paddy_doctor\tungro\100307.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\106764.jpg,paddy_doctor,0.97955614,D:\Rice\data\paddy_doctor\tungro\101815.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\106851.jpg,paddy_doctor,0.98062164,D:\Rice\data\paddy_doctor\tungro\105423.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\106883.jpg,paddy_doctor,0.98766166,D:\Rice\data\paddy_doctor\tungro\107204.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\106891.jpg,paddy_doctor,0.9843411,D:\Rice\data\paddy_doctor\tungro\103841.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\106902.jpg,paddy_doctor,0.97956336,D:\Rice\data\paddy_doctor\tungro\100786.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\106913.jpg,paddy_doctor,0.98678744,D:\Rice\data\paddy_doctor\tungro\102748.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\107009.jpg,paddy_doctor,0.9800206,D:\Rice\data\paddy_doctor\tungro\109071.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\107089.jpg,paddy_doctor,0.97077197,D:\Rice\data\paddy_doctor\tungro\109573.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\107242.jpg,paddy_doctor,0.982128,D:\Rice\data\paddy_doctor\tungro\101815.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\107258.jpg,paddy_doctor,0.9752573,D:\Rice\data\paddy_doctor\tungro\103888.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\107371.jpg,paddy_doctor,0.97136265,D:\Rice\data\paddy_doctor\tungro\110336.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\107586.jpg,paddy_doctor,0.9910805,D:\Rice\data\paddy_doctor\tungro\101363.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\107754.jpg,paddy_doctor,0.9747337,D:\Rice\data\paddy_doctor\tungro\107082.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\107811.jpg,paddy_doctor,0.985155,D:\Rice\data\paddy_doctor\tungro\108547.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\107930.jpg,paddy_doctor,0.97349375,D:\Rice\data\paddy_doctor\tungro\100682.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\108040.jpg,paddy_doctor,0.99001455,D:\Rice\data\paddy_doctor\tungro\105793.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\108106.jpg,paddy_doctor,0.9785495,D:\Rice\data\paddy_doctor\tungro\106200.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\108445.jpg,paddy_doctor,0.9764096,D:\Rice\data\paddy_doctor\tungro\103094.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\108602.jpg,paddy_doctor,0.975033,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\100169.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\108648.jpg,paddy_doctor,0.98090625,D:\Rice\data\paddy_doctor\tungro\100270.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\108680.jpg,paddy_doctor,0.9799072,D:\Rice\data\paddy_doctor\tungro\110332.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\108694.jpg,paddy_doctor,0.9802965,D:\Rice\data\paddy_doctor\tungro\109086.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\108734.jpg,paddy_doctor,0.9879521,D:\Rice\data\paddy_doctor\tungro\100488.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\108756.jpg,paddy_doctor,0.9853128,D:\Rice\data\paddy_doctor\tungro\100328.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\108786.jpg,paddy_doctor,0.991767,D:\Rice\data\paddy_doctor\tungro\101359.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\tungro\108887.jpg,paddy_doctor,0.9801887,D:\Rice\data\paddy_doctor\tungro\103124.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\108971.jpg,paddy_doctor,0.9784396,D:\Rice\data\paddy_doctor\tungro\103252.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\109122.jpg,paddy_doctor,0.9799004,D:\Rice\data\paddy_doctor\tungro\102757.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\109167.jpg,paddy_doctor,0.9748461,D:\Rice\data\paddy_doctor\tungro\102757.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\109279.jpg,paddy_doctor,0.97752446,D:\Rice\data\paddy_doctor\tungro\103841.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\109389.jpg,paddy_doctor,0.9888736,D:\Rice\data\paddy_doctor\tungro\101106.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\109406.jpg,paddy_doctor,0.9739102,D:\Rice\data\paddy_doctor\tungro\105804.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\109538.jpg,paddy_doctor,0.9880523,D:\Rice\data\paddy_doctor\tungro\102883.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\109706.jpg,paddy_doctor,0.9717033,D:\Rice\data\paddy_doctor\tungro\101877.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\109721.jpg,paddy_doctor,0.9759455,D:\Rice\data\paddy_doctor\tungro\102523.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\109982.jpg,paddy_doctor,0.9875937,D:\Rice\data\paddy_doctor\tungro\104359.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\110199.jpg,paddy_doctor,0.9902611,D:\Rice\data\paddy_doctor\tungro\101170.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\110218.jpg,paddy_doctor,0.98310465,D:\Rice\data\paddy_doctor\tungro\106445.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\110228.jpg,paddy_doctor,0.98479456,D:\Rice\data\paddy_doctor\tungro\104244.jpg,paddy_doctor,True
+D:\Rice\data\paddy_doctor\tungro\110358.jpg,paddy_doctor,0.98002887,D:\Rice\data\paddy_doctor\tungro\100846.jpg,paddy_doctor,False
+D:\Rice\data\paddy_doctor\tungro\110403.jpg,paddy_doctor,0.97269434,D:\Rice\data\paddy_doctor\tungro\105573.jpg,paddy_doctor,False
+D:\Rice\data\philippines\bacterial_leaf_blight\r__BLB_multi_leaf (15).jpg,philippines,0.9772282,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\105522.jpg,paddy_doctor,False
+D:\Rice\data\philippines\bacterial_leaf_blight\r__BLB_multi_leaf (16).jpg,philippines,0.9890436,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\102117.jpg,paddy_doctor,False
+D:\Rice\data\philippines\bacterial_leaf_blight\r__BLB_multi_leaf (24).jpg,philippines,0.9786972,D:\Rice\data\philippines\bacterial_leaf_blight\x__BLB (117).jpg,philippines,False
+D:\Rice\data\philippines\bacterial_leaf_blight\r__BLB_multi_leaf (28).jpg,philippines,0.98414695,D:\Rice\data\philippines\bacterial_leaf_blight\r__BLB_multi_leaf (34).jpg,philippines,False
+D:\Rice\data\philippines\bacterial_leaf_blight\r__BLB_multi_leaf (48).jpg,philippines,0.9721657,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\105273.jpg,paddy_doctor,False
+D:\Rice\data\philippines\bacterial_leaf_blight\x__BLB (112).jpg,philippines,0.9753194,D:\Rice\data\paddy_doctor\bacterial_leaf_blight\109870.jpg,paddy_doctor,False
+D:\Rice\data\philippines\bacterial_leaf_blight\x__BLB (115).jpg,philippines,0.98461413,D:\Rice\data\philippines\bacterial_leaf_blight\x__BLB (121).jpg,philippines,False
+D:\Rice\data\philippines\bacterial_leaf_blight\x__BLB (129).jpg,philippines,0.9772706,D:\Rice\data\philippines\bacterial_leaf_blight\r__BLB_multi_leaf (13).jpg,philippines,False
+D:\Rice\data\philippines\bacterial_leaf_blight\x__BLB (140).jpg,philippines,0.97856224,D:\Rice\data\philippines\bacterial_leaf_blight\r__BLB_multi_leaf (3).jpg,philippines,False
+D:\Rice\data\philippines\bacterial_leaf_blight\x__BLB (95).jpg,philippines,0.9707461,D:\Rice\data\philippines\bacterial_leaf_blight\x__BLB (118).jpg,philippines,False
+D:\Rice\data\philippines\bacterial_leaf_streak\r__BLS (41).jpg,philippines,0.98456883,D:\Rice\data\paddy_doctor\downy_mildew\100655.jpg,paddy_doctor,False
+D:\Rice\data\philippines\bacterial_leaf_streak\r__BLS (44).jpg,philippines,0.9737812,D:\Rice\data\philippines\bacterial_leaf_streak\r__BLS (63).jpg,philippines,False
+D:\Rice\data\philippines\bacterial_leaf_streak\r__BLS (48).jpg,philippines,0.9771042,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\102947.jpg,paddy_doctor,False
+D:\Rice\data\philippines\bacterial_leaf_streak\r__BLS (49).jpg,philippines,0.98381174,D:\Rice\data\philippines\bacterial_leaf_streak\r__BLS (1).jpg,philippines,False
+D:\Rice\data\philippines\bacterial_leaf_streak\r__BLS (72).jpg,philippines,0.9776275,D:\Rice\data\philippines\bacterial_leaf_streak\r__BLS (1).jpg,philippines,True
+D:\Rice\data\philippines\bacterial_leaf_streak\r__BLS (73).jpg,philippines,0.98210716,D:\Rice\data\paddy_doctor\bacterial_leaf_streak\107341.jpg,paddy_doctor,False
+D:\Rice\data\philippines\bacterial_leaf_streak\r__BLS (86).jpg,philippines,0.9806235,D:\Rice\data\philippines\bacterial_leaf_streak\r__BLS (42).jpg,philippines,False
+D:\Rice\data\philippines\bacterial_leaf_streak\r__BLS (93).jpg,philippines,0.98389196,D:\Rice\data\philippines\bacterial_leaf_streak\r__BLS (31).jpg,philippines,True
+D:\Rice\data\philippines\brown_spot\r__Brown_Spot_single (35).jpg,philippines,0.9970114,D:\Rice\data\philippines\brown_spot\x__Brown_spot (117).jpg,philippines,True
+D:\Rice\data\philippines\brown_spot\x__Brown_spot (18).jpg,philippines,0.97123265,D:\Rice\data\philippines\brown_spot\x__Brown_spot (36).jpg,philippines,False
+D:\Rice\data\philippines\healthy_rice_plant\r__Healthy (32).jpg,philippines,0.976546,D:\Rice\data\philippines\healthy_rice_plant\x__Healthy (59).jpg,philippines,False
+D:\Rice\data\philippines\healthy_rice_plant\r__Healthy (36).jpg,philippines,0.9820492,D:\Rice\data\paddy_doctor\normal\104669.jpg,paddy_doctor,False
+D:\Rice\data\philippines\healthy_rice_plant\r__Healthy (48).jpg,philippines,0.97361493,D:\Rice\data\philippines\healthy_rice_plant\x__Healthy (45).jpg,philippines,False
+D:\Rice\data\philippines\healthy_rice_plant\r__Healthy (61).jpg,philippines,0.9853569,D:\Rice\data\philippines\healthy_rice_plant\x__Healthy (77).jpg,philippines,False
+D:\Rice\data\philippines\healthy_rice_plant\r__Healthy (64).jpg,philippines,0.98058414,D:\Rice\data\paddy_doctor\normal\102723.jpg,paddy_doctor,False
+D:\Rice\data\philippines\healthy_rice_plant\r__Healthy (69).jpg,philippines,0.9733615,D:\Rice\data\philippines\healthy_rice_plant\x__Healthy (100).jpg,philippines,False
+D:\Rice\data\philippines\healthy_rice_plant\r__Healthy (73).jpg,philippines,0.9710725,D:\Rice\data\paddy_doctor\normal\102020.jpg,paddy_doctor,False
+D:\Rice\data\philippines\healthy_rice_plant\x__Healthy (111).jpg,philippines,0.9764587,D:\Rice\data\paddy_doctor\normal\109819.jpg,paddy_doctor,False
+D:\Rice\data\philippines\healthy_rice_plant\x__Healthy (31).jpg,philippines,0.9763928,D:\Rice\data\philippines\healthy_rice_plant\x__Healthy (59).jpg,philippines,False
+D:\Rice\data\philippines\healthy_rice_plant\x__Healthy (35).jpg,philippines,0.98204255,D:\Rice\data\paddy_doctor\normal\104669.jpg,paddy_doctor,False
+D:\Rice\data\philippines\healthy_rice_plant\x__Healthy (46).jpg,philippines,0.985603,D:\Rice\data\philippines\healthy_rice_plant\x__Healthy (77).jpg,philippines,False
+D:\Rice\data\philippines\healthy_rice_plant\x__Healthy (48).jpg,philippines,0.980725,D:\Rice\data\paddy_doctor\normal\102723.jpg,paddy_doctor,False
+D:\Rice\data\philippines\healthy_rice_plant\x__Healthy (78).jpg,philippines,0.97263956,D:\Rice\data\paddy_doctor\normal\110050.jpg,paddy_doctor,False
+D:\Rice\data\philippines\healthy_rice_plant\x__Healthy (93).jpg,philippines,0.97158295,D:\Rice\data\paddy_doctor\normal\102020.jpg,paddy_doctor,False
+D:\Rice\data\philippines\healthy_rice_plant\x__Healthy (97).jpg,philippines,0.97389823,D:\Rice\data\philippines\healthy_rice_plant\x__Healthy (45).jpg,philippines,False
+D:\Rice\data\philippines\rice_blast\r__Blast (17).jpg,philippines,0.9737386,D:\Rice\data\paddy_doctor\blast\102432.jpg,paddy_doctor,False
+D:\Rice\data\philippines\rice_blast\r__Blast (8).jpg,philippines,0.9759859,D:\Rice\data\paddy_doctor\blast\102557.jpg,paddy_doctor,False
+D:\Rice\data\philippines\rice_blast\r__Blast (9).jpg,philippines,0.9727895,D:\Rice\data\paddy_doctor\blast\100753.jpg,paddy_doctor,False
+D:\Rice\data\philippines\rice_blast\x__Rice_blast (10).jpg,philippines,0.97243196,D:\Rice\data\paddy_doctor\blast\100753.jpg,paddy_doctor,False
+D:\Rice\data\philippines\rice_blast\x__Rice_blast (19).jpg,philippines,0.9732194,D:\Rice\data\paddy_doctor\blast\102432.jpg,paddy_doctor,False
+D:\Rice\data\philippines\rice_blast\x__Rice_blast (9).jpg,philippines,0.97575724,D:\Rice\data\paddy_doctor\blast\102557.jpg,paddy_doctor,False
+D:\Rice\data\philippines\rice_false_smut\r__False_smut (46).jpg,philippines,0.9897111,D:\Rice\data\philippines\rice_false_smut\r__False_smut (22).jpg,philippines,True
+D:\Rice\data\philippines\sheath_blight\r__Sheath_blight (6).jpg,philippines,0.98381865,D:\Rice\data\philippines\sheath_blight\r__Sheath_blight (19).jpg,philippines,False
+D:\Rice\data\philippines\sheath_blight\r__Sheath_blight (73).jpg,philippines,0.98166126,D:\Rice\data\philippines\sheath_blight\r__Sheath_blight (56).jpg,philippines,True
+D:\Rice\data\philippines\sheath_blight\r__Sheath_blight (99).jpg,philippines,0.99212646,D:\Rice\data\philippines\sheath_blight\r__Sheath_blight (100).jpg,philippines,False
+D:\Rice\data\philippines\sheath_rot\r__Sheath_rot (68).jpg,philippines,0.97969246,D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT2_035.jpg,sethy,True
+D:\Rice\data\philippines\sheath_rot\r__Sheath_rot (72).jpg,philippines,0.9805267,D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT1_243.JPG,sethy,False
+D:\Rice\data\philippines\tungro_virus\r__Tungro_virus (39).jpg,philippines,0.9715911,D:\Rice\data\sethy\Tungro\TUNGRO4_045.jpg,sethy,False
+D:\Rice\data\philippines\tungro_virus\r__Tungro_virus (46).jpg,philippines,0.97075826,D:\Rice\data\philippines\tungro_virus\r__Tungro_virus (92).jpg,philippines,False
+D:\Rice\data\philippines\tungro_virus\r__Tungro_virus (54).jpg,philippines,0.9783029,D:\Rice\data\philippines\tungro_virus\r__Tungro_virus (100).jpg,philippines,True
+D:\Rice\data\philippines\tungro_virus\r__Tungro_virus (55).jpg,philippines,0.9770993,D:\Rice\data\philippines\tungro_virus\r__Tungro_virus (1).jpg,philippines,True
+D:\Rice\data\philippines\tungro_virus\r__Tungro_virus (91).jpg,philippines,0.9780176,D:\Rice\data\philippines\tungro_virus\r__Tungro_virus (45).jpg,philippines,True
+D:\Rice\data\riceleafbd\Bacterial Leaf Blight\306374173_668849494858593_3766180290570057808_n.jpg,riceleafbd,0.9889432,D:\Rice\data\riceleafbd\Bacterial Leaf Blight\310068205_818588019449923_3913899021171820655_n.jpg,riceleafbd,False
+D:\Rice\data\riceleafbd\Bacterial Leaf Blight\310646560_492327916186305_3033082180337223512_n.jpg,riceleafbd,0.99059844,D:\Rice\data\riceleafbd\Bacterial Leaf Blight\311441515_1079990362543994_6288708335709485111_n.jpg,riceleafbd,False
+D:\Rice\data\riceleafbd\Bacterial Leaf Blight\312468370_5637100656380348_703247384194259115_n.jpg,riceleafbd,0.982098,D:\Rice\data\riceleafbd\Bacterial Leaf Blight\310853518_1159479021645279_1488304423547265573_n.jpg,riceleafbd,False
+D:\Rice\data\riceleafbd\Bacterial Leaf Blight\314635055_786524529119140_9186089258053961087_n.jpg,riceleafbd,0.99847513,D:\Rice\data\riceleafbd\Bacterial Leaf Blight\314029427_1474908556324251_8704600103163320252_n (1).jpg,riceleafbd,False
+D:\Rice\data\riceleafbd\Brown Spot\315310250_1257634864795249_3192148898317066974_n.jpg,riceleafbd,0.9732839,D:\Rice\data\riceleafbd\Brown Spot\314493944_434540202166130_6724789783015710950_n.jpg,riceleafbd,False
+D:\Rice\data\riceleafbd\Tungro Virus\20231027_092729.jpg,riceleafbd,0.9733058,D:\Rice\data\riceleafbd\Tungro Virus\20231027_092741.jpg,riceleafbd,False
+D:\Rice\data\riceleafbd\Tungro Virus\309926485_661575525361211_8667938868942051720_n.jpg,riceleafbd,0.998232,D:\Rice\data\riceleafbd\Tungro Virus\310832534_2182558585286556_3064366352706517468_n.jpg,riceleafbd,True
+D:\Rice\data\sethy\Bacterialblight\BACTERAILBLIGHT3_004.jpg,sethy,0.9724788,D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT1_228.JPG,sethy,False
+D:\Rice\data\sethy\Bacterialblight\BACTERAILBLIGHT3_017.jpg,sethy,0.974939,D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT1_228.JPG,sethy,False
+D:\Rice\data\sethy\Bacterialblight\BACTERAILBLIGHT3_075.jpg,sethy,0.97911704,D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT1_228.JPG,sethy,False
+D:\Rice\data\sethy\Bacterialblight\BACTERAILBLIGHT3_185.jpg,sethy,0.9797412,D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT1_228.JPG,sethy,False
+D:\Rice\data\sethy\Bacterialblight\BACTERAILBLIGHT4_089.jpg,sethy,0.975585,D:\Rice\data\sethy\Bacterialblight\BACTERAILBLIGHT4_228.JPG,sethy,False
+D:\Rice\data\sethy\Bacterialblight\BACTERAILBLIGHT5_075.jpg,sethy,0.9750248,D:\Rice\data\sethy\Bacterialblight\BACTERAILBLIGHT4_228.JPG,sethy,False
+D:\Rice\data\sethy\Bacterialblight\BACTERAILBLIGHT5_185.jpg,sethy,0.9742136,D:\Rice\data\sethy\Bacterialblight\BACTERAILBLIGHT4_228.JPG,sethy,False
+D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT1_003.jpg,sethy,0.9726099,D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT1_228.JPG,sethy,False
+D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT1_018.jpg,sethy,0.9750525,D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT1_228.JPG,sethy,False
+D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT1_089.jpg,sethy,0.97936875,D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT1_228.JPG,sethy,False
+D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT2_003.jpg,sethy,0.9748544,D:\Rice\data\sethy\Bacterialblight\BACTERAILBLIGHT4_228.JPG,sethy,False
+D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT2_018.jpg,sethy,0.9747734,D:\Rice\data\sethy\Bacterialblight\BACTERAILBLIGHT4_228.JPG,sethy,False
+D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT2_089.jpg,sethy,0.97320634,D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT2_228.JPG,sethy,False
+D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT_004.jpg,sethy,0.97238857,D:\Rice\data\sethy\Bacterialblight\BACTERAILBLIGHT4_228.JPG,sethy,False
+D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT_017.jpg,sethy,0.9758892,D:\Rice\data\sethy\Bacterialblight\BACTERAILBLIGHT4_228.JPG,sethy,False
+D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT_075.jpg,sethy,0.97135,D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT_132.JPG,sethy,False
+D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT_185.jpg,sethy,0.9715897,D:\Rice\data\sethy\Bacterialblight\BACTERIALBLIGHT_132.JPG,sethy,False
+D:\Rice\data\sethy\Brownspot\BROWNSPOT1_148.jpg,sethy,0.99037164,D:\Rice\data\philippines\brown_spot\x__Brown_spot (117).jpg,philippines,True
+D:\Rice\data\sethy\Brownspot\brownspot_orig_049.jpg,sethy,0.9967334,D:\Rice\data\philippines\brown_spot\x__Brown_spot (117).jpg,philippines,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_008.jpg,sethy,0.97876453,D:\Rice\data\sethy\Tungro\TUNGRO1_009.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO1_012.jpg,sethy,0.9846773,D:\Rice\data\sethy\Tungro\TUNGRO1_013.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO1_017.jpg,sethy,0.97023886,D:\Rice\data\sethy\Tungro\TUNGRO1_018.jpg,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_044.jpg,sethy,0.9893357,D:\Rice\data\sethy\Tungro\TUNGRO1_045.jpg,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_049.jpg,sethy,0.988839,D:\Rice\data\sethy\Tungro\TUNGRO1_048.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO1_078.jpg,sethy,0.9837382,D:\Rice\data\sethy\Tungro\TUNGRO1_077.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO1_084.jpg,sethy,0.9826808,D:\Rice\data\sethy\Tungro\TUNGRO1_083.jpg,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_095.JPG,sethy,0.99409235,D:\Rice\data\sethy\Tungro\TUNGRO1_094.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_099.JPG,sethy,0.9874387,D:\Rice\data\sethy\Tungro\TUNGRO1_100.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_114.JPG,sethy,0.9932588,D:\Rice\data\sethy\Tungro\TUNGRO1_112.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_115.JPG,sethy,0.99094313,D:\Rice\data\sethy\Tungro\TUNGRO1_112.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_116.JPG,sethy,0.9927583,D:\Rice\data\sethy\Tungro\TUNGRO1_112.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_124.JPG,sethy,0.9880477,D:\Rice\data\sethy\Tungro\TUNGRO1_123.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_129.JPG,sethy,0.98384947,D:\Rice\data\sethy\Tungro\TUNGRO1_130.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_136.JPG,sethy,0.99479526,D:\Rice\data\sethy\Tungro\TUNGRO1_135.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_137.JPG,sethy,0.976516,D:\Rice\data\sethy\Tungro\TUNGRO1_134.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO1_144.JPG,sethy,0.9709916,D:\Rice\data\sethy\Tungro\TUNGRO1_149.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO1_146.JPG,sethy,0.9750388,D:\Rice\data\sethy\Tungro\TUNGRO1_150.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO1_147.JPG,sethy,0.972237,D:\Rice\data\sethy\Tungro\TUNGRO1_151.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO1_148.JPG,sethy,0.9749342,D:\Rice\data\sethy\Tungro\TUNGRO1_150.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO1_187.JPG,sethy,0.9925329,D:\Rice\data\sethy\Tungro\TUNGRO1_185.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_188.JPG,sethy,0.9915072,D:\Rice\data\sethy\Tungro\TUNGRO1_185.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_194.JPG,sethy,0.9820748,D:\Rice\data\sethy\Tungro\TUNGRO1_193.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_202.JPG,sethy,0.9933178,D:\Rice\data\sethy\Tungro\TUNGRO1_203.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_222.JPG,sethy,0.98611224,D:\Rice\data\sethy\Tungro\TUNGRO1_228.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_227.JPG,sethy,0.98722446,D:\Rice\data\sethy\Tungro\TUNGRO1_230.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO1_235.JPG,sethy,0.9928668,D:\Rice\data\sethy\Tungro\TUNGRO4_236.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_241.JPG,sethy,0.9895129,D:\Rice\data\sethy\Tungro\TUNGRO1_249.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO1_242.JPG,sethy,0.9890985,D:\Rice\data\sethy\Tungro\TUNGRO1_249.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO1_243.JPG,sethy,0.989915,D:\Rice\data\sethy\Tungro\TUNGRO1_249.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO1_244.JPG,sethy,0.9889982,D:\Rice\data\sethy\Tungro\TUNGRO1_249.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO1_245.JPG,sethy,0.9867209,D:\Rice\data\sethy\Tungro\TUNGRO1_249.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_246.JPG,sethy,0.98751885,D:\Rice\data\sethy\Tungro\TUNGRO1_249.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_247.JPG,sethy,0.9881189,D:\Rice\data\sethy\Tungro\TUNGRO1_249.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_248.JPG,sethy,0.98977923,D:\Rice\data\sethy\Tungro\TUNGRO1_249.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO1_257.JPG,sethy,0.97870636,D:\Rice\data\sethy\Tungro\TUNGRO1_269.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_008.jpg,sethy,0.98432374,D:\Rice\data\sethy\Tungro\TUNGRO2_009.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO2_012.jpg,sethy,0.9711541,D:\Rice\data\sethy\Tungro\TUNGRO2_013.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO2_017.jpg,sethy,0.97741383,D:\Rice\data\sethy\Tungro\TUNGRO2_019.jpg,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_044.jpg,sethy,0.983054,D:\Rice\data\sethy\Tungro\TUNGRO2_045.jpg,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_066.jpg,sethy,0.9722077,D:\Rice\data\sethy\Tungro\TUNGRO2_067.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO2_078.jpg,sethy,0.9814186,D:\Rice\data\sethy\Tungro\TUNGRO2_077.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO2_084.jpg,sethy,0.9774104,D:\Rice\data\sethy\Tungro\TUNGRO2_083.jpg,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_095.JPG,sethy,0.9883418,D:\Rice\data\sethy\Tungro\TUNGRO2_094.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_099.JPG,sethy,0.9733955,D:\Rice\data\sethy\Tungro\TUNGRO2_101.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_114.JPG,sethy,0.99096096,D:\Rice\data\sethy\Tungro\TUNGRO2_112.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_115.JPG,sethy,0.9872769,D:\Rice\data\sethy\Tungro\TUNGRO2_112.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_116.JPG,sethy,0.99071366,D:\Rice\data\sethy\Tungro\TUNGRO2_112.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_124.JPG,sethy,0.98424566,D:\Rice\data\sethy\Tungro\TUNGRO2_123.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_129.JPG,sethy,0.9851611,D:\Rice\data\sethy\Tungro\TUNGRO2_130.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_136.JPG,sethy,0.98990047,D:\Rice\data\sethy\Tungro\TUNGRO2_135.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_137.JPG,sethy,0.9841972,D:\Rice\data\sethy\Tungro\TUNGRO2_135.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO2_143.JPG,sethy,0.9702598,D:\Rice\data\sethy\Tungro\TUNGRO2_150.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO2_144.JPG,sethy,0.97122705,D:\Rice\data\sethy\Tungro\TUNGRO2_150.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO2_148.JPG,sethy,0.97679424,D:\Rice\data\sethy\Tungro\TUNGRO2_149.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO2_187.JPG,sethy,0.99289244,D:\Rice\data\sethy\Tungro\TUNGRO2_185.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_188.JPG,sethy,0.9907732,D:\Rice\data\sethy\Tungro\TUNGRO2_185.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_194.JPG,sethy,0.97484803,D:\Rice\data\sethy\Tungro\TUNGRO2_193.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_202.JPG,sethy,0.98780376,D:\Rice\data\sethy\Tungro\TUNGRO2_203.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_222.JPG,sethy,0.9857813,D:\Rice\data\sethy\Tungro\TUNGRO2_223.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_227.JPG,sethy,0.98378193,D:\Rice\data\sethy\Tungro\TUNGRO2_230.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO2_235.JPG,sethy,0.9916654,D:\Rice\data\sethy\Tungro\TUNGRO1_236.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_242.JPG,sethy,0.9744674,D:\Rice\data\sethy\Tungro\TUNGRO2_249.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO2_243.JPG,sethy,0.974926,D:\Rice\data\sethy\Tungro\TUNGRO2_249.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO2_246.JPG,sethy,0.9738066,D:\Rice\data\sethy\Tungro\TUNGRO2_249.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_247.JPG,sethy,0.9779023,D:\Rice\data\sethy\Tungro\TUNGRO2_249.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_248.JPG,sethy,0.9803739,D:\Rice\data\sethy\Tungro\TUNGRO2_249.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO2_257.JPG,sethy,0.98752886,D:\Rice\data\sethy\Tungro\TUNGRO2_268.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_008.jpg,sethy,0.9855274,D:\Rice\data\sethy\Tungro\TUNGRO3_009.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO3_012.jpg,sethy,0.9754397,D:\Rice\data\sethy\Tungro\TUNGRO3_013.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO3_017.jpg,sethy,0.98616034,D:\Rice\data\sethy\Tungro\TUNGRO1_019.jpg,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_044.jpg,sethy,0.98781735,D:\Rice\data\sethy\Tungro\TUNGRO3_045.jpg,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_049.jpg,sethy,0.98799574,D:\Rice\data\sethy\Tungro\TUNGRO3_048.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO3_078.jpg,sethy,0.9834705,D:\Rice\data\sethy\Tungro\TUNGRO1_077.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO3_084.jpg,sethy,0.9840013,D:\Rice\data\sethy\Tungro\TUNGRO3_083.jpg,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_095.JPG,sethy,0.9881019,D:\Rice\data\sethy\Tungro\TUNGRO3_094.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_099.JPG,sethy,0.98268884,D:\Rice\data\sethy\Tungro\TUNGRO3_100.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_114.JPG,sethy,0.9938275,D:\Rice\data\sethy\Tungro\TUNGRO3_112.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_115.JPG,sethy,0.9931418,D:\Rice\data\sethy\Tungro\TUNGRO3_112.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_116.JPG,sethy,0.9925182,D:\Rice\data\sethy\Tungro\TUNGRO3_112.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_124.JPG,sethy,0.99338144,D:\Rice\data\sethy\Tungro\TUNGRO3_123.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_129.JPG,sethy,0.98956025,D:\Rice\data\sethy\Tungro\TUNGRO3_131.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_136.JPG,sethy,0.98996747,D:\Rice\data\sethy\Tungro\TUNGRO3_134.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_137.JPG,sethy,0.97845316,D:\Rice\data\sethy\Tungro\TUNGRO3_134.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO3_146.JPG,sethy,0.9750842,D:\Rice\data\sethy\Tungro\TUNGRO3_149.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO3_148.JPG,sethy,0.97788703,D:\Rice\data\sethy\Tungro\TUNGRO3_149.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO3_187.JPG,sethy,0.9955764,D:\Rice\data\sethy\Tungro\TUNGRO3_185.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_188.JPG,sethy,0.99251395,D:\Rice\data\sethy\Tungro\TUNGRO3_185.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_194.JPG,sethy,0.98330677,D:\Rice\data\sethy\Tungro\TUNGRO3_193.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_202.JPG,sethy,0.9929332,D:\Rice\data\sethy\Tungro\TUNGRO3_203.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_222.JPG,sethy,0.990774,D:\Rice\data\sethy\Tungro\TUNGRO3_223.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_227.JPG,sethy,0.9892235,D:\Rice\data\sethy\Tungro\TUNGRO3_229.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO3_235.JPG,sethy,0.9901666,D:\Rice\data\sethy\Tungro\TUNGRO3_234.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_241.JPG,sethy,0.987216,D:\Rice\data\sethy\Tungro\TUNGRO3_249.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO3_242.JPG,sethy,0.9877041,D:\Rice\data\sethy\Tungro\TUNGRO3_249.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO3_243.JPG,sethy,0.98764026,D:\Rice\data\sethy\Tungro\TUNGRO3_249.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO3_244.JPG,sethy,0.988046,D:\Rice\data\sethy\Tungro\TUNGRO3_249.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO3_245.JPG,sethy,0.98579067,D:\Rice\data\sethy\Tungro\TUNGRO3_249.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_246.JPG,sethy,0.98304516,D:\Rice\data\sethy\Tungro\TUNGRO3_249.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_247.JPG,sethy,0.98908377,D:\Rice\data\sethy\Tungro\TUNGRO3_249.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_248.JPG,sethy,0.9886937,D:\Rice\data\sethy\Tungro\TUNGRO3_249.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO3_257.JPG,sethy,0.98576355,D:\Rice\data\sethy\Tungro\TUNGRO3_267.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_008.jpg,sethy,0.97753793,D:\Rice\data\sethy\Tungro\TUNGRO4_009.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO4_012.jpg,sethy,0.97078127,D:\Rice\data\sethy\Tungro\TUNGRO4_013.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO4_017.jpg,sethy,0.97384894,D:\Rice\data\sethy\Tungro\TUNGRO4_019.jpg,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_044.jpg,sethy,0.9876438,D:\Rice\data\sethy\Tungro\TUNGRO4_045.jpg,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_049.jpg,sethy,0.97844976,D:\Rice\data\sethy\Tungro\TUNGRO4_050.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO4_078.jpg,sethy,0.9803259,D:\Rice\data\sethy\Tungro\TUNGRO4_077.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO4_084.jpg,sethy,0.9728389,D:\Rice\data\sethy\Tungro\TUNGRO4_080.jpg,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_095.JPG,sethy,0.99017686,D:\Rice\data\sethy\Tungro\TUNGRO4_094.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_099.JPG,sethy,0.98268867,D:\Rice\data\sethy\Tungro\TUNGRO4_100.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_114.JPG,sethy,0.98783326,D:\Rice\data\sethy\Tungro\TUNGRO4_112.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_115.JPG,sethy,0.98891664,D:\Rice\data\sethy\Tungro\TUNGRO4_112.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_116.JPG,sethy,0.9874871,D:\Rice\data\sethy\Tungro\TUNGRO4_113.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_124.JPG,sethy,0.98590356,D:\Rice\data\sethy\Tungro\TUNGRO4_125.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_129.JPG,sethy,0.98242164,D:\Rice\data\sethy\Tungro\TUNGRO4_128.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_136.JPG,sethy,0.9918189,D:\Rice\data\sethy\Tungro\TUNGRO4_135.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_137.JPG,sethy,0.9753146,D:\Rice\data\sethy\Tungro\TUNGRO4_135.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO4_144.JPG,sethy,0.9742015,D:\Rice\data\sethy\Tungro\TUNGRO4_149.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO4_145.JPG,sethy,0.9811421,D:\Rice\data\sethy\Tungro\TUNGRO4_149.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO4_146.JPG,sethy,0.9782419,D:\Rice\data\sethy\Tungro\TUNGRO4_149.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO4_148.JPG,sethy,0.9750466,D:\Rice\data\sethy\Tungro\TUNGRO4_150.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO4_187.JPG,sethy,0.9905561,D:\Rice\data\sethy\Tungro\TUNGRO4_185.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_188.JPG,sethy,0.9857415,D:\Rice\data\sethy\Tungro\TUNGRO4_182.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_194.JPG,sethy,0.971478,D:\Rice\data\sethy\Tungro\TUNGRO4_193.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_202.JPG,sethy,0.98787415,D:\Rice\data\sethy\Tungro\TUNGRO4_203.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_222.JPG,sethy,0.9805381,D:\Rice\data\sethy\Tungro\TUNGRO4_228.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_235.JPG,sethy,0.99340385,D:\Rice\data\sethy\Tungro\TUNGRO4_233.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_241.JPG,sethy,0.984261,D:\Rice\data\sethy\Tungro\TUNGRO4_249.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO4_242.JPG,sethy,0.97896135,D:\Rice\data\sethy\Tungro\TUNGRO4_249.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO4_243.JPG,sethy,0.98771816,D:\Rice\data\sethy\Tungro\TUNGRO4_249.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO4_244.JPG,sethy,0.9821264,D:\Rice\data\sethy\Tungro\TUNGRO4_249.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO4_245.JPG,sethy,0.9861476,D:\Rice\data\sethy\Tungro\TUNGRO4_249.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_246.JPG,sethy,0.9894978,D:\Rice\data\sethy\Tungro\TUNGRO4_249.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_247.JPG,sethy,0.9842431,D:\Rice\data\sethy\Tungro\TUNGRO4_249.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_248.JPG,sethy,0.9860329,D:\Rice\data\sethy\Tungro\TUNGRO4_249.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO4_257.JPG,sethy,0.9805843,D:\Rice\data\sethy\Tungro\TUNGRO4_267.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO5_116.jpg,sethy,0.97548264,D:\Rice\data\sethy\Tungro\TUNGRO5_115.jpg,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO5_118.JPG,sethy,0.98420274,D:\Rice\data\sethy\Tungro\TUNGRO5_117.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO5_145.JPG,sethy,0.9857008,D:\Rice\data\sethy\Tungro\TUNGRO5_146.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO5_171.JPG,sethy,0.9797851,D:\Rice\data\sethy\Tungro\TUNGRO2_112.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO5_172.JPG,sethy,0.98110497,D:\Rice\data\sethy\Tungro\TUNGRO2_112.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO5_175.JPG,sethy,0.9798654,D:\Rice\data\sethy\Tungro\TUNGRO2_134.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO5_176.JPG,sethy,0.97194576,D:\Rice\data\sethy\Tungro\TUNGRO2_135.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO5_178.JPG,sethy,0.9728601,D:\Rice\data\sethy\Tungro\TUNGRO2_149.JPG,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO5_187.JPG,sethy,0.9909729,D:\Rice\data\sethy\Tungro\TUNGRO5_188.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO5_193.JPG,sethy,0.9840528,D:\Rice\data\sethy\Tungro\TUNGRO3_236.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO5_197.JPG,sethy,0.98362494,D:\Rice\data\sethy\Tungro\TUNGRO5_199.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO5_34.JPG,sethy,0.98653364,D:\Rice\data\sethy\Tungro\TUNGRO5_33.JPG,sethy,True
+D:\Rice\data\sethy\Tungro\TUNGRO5_51.jpg,sethy,0.9785811,D:\Rice\data\sethy\Tungro\TUNGRO5_52.jpg,sethy,False
+D:\Rice\data\sethy\Tungro\TUNGRO5_73.JPG,sethy,0.97306114,D:\Rice\data\sethy\Tungro\TUNGRO5_74.JPG,sethy,True
